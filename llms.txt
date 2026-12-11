@@ -2,13 +2,13 @@
 
 > The world's premier web game portal showcasing games 100% crafted & coded end-to-end by Claude Fable 5.2. Instant play directly in any modern browser with zero installation, zero latency, and silky 60FPS WebGL / HTML5 performance.
 
-Awesome Fable 5.2 Games is a curated next-generation gaming hub celebrating the autonomous software engineering capabilities of Anthropic's Claude Fable 5.2. The platform aggregates 60 verified web mini-games spanning 3A open-world exploration, realistic 3D racing, competitive FPS combat, dungeon RPGs, nostalgic retro arcades, and calming indie simulations. Every single title in this catalog was conceived, programmed, and debugged without manual code intervention.
+Awesome Fable 5.2 Games is a curated next-generation gaming hub celebrating the autonomous software engineering capabilities of Anthropic's Claude Fable 5.2. The platform aggregates 171 verified web mini-games spanning 3A open-world exploration, realistic 3D racing, competitive FPS combat, dungeon RPGs, nostalgic retro arcades, and calming indie simulations. Every single title in this catalog was conceived, programmed, and debugged without manual code intervention.
 
 ## Platform Metadata
 - Platform Name: Awesome Fable 5.2 Games
 - Live Production URL: https://fablegames.vercel.app/
 - Open Source Repository: https://github.com/xinayida/fablegames
-- Total Verified Games: 60
+- Total Verified Games: 171
 - Primary AI Engine: Claude Fable 5.2 (Anthropic)
 - Core Runtime Architecture: Pure Client-Side WebGL, Three.js, Canvas2D, WebAudio, Vanilla ES6+
 - Deployment: Zero-backend, edge-hosted on Vercel
@@ -22,12 +22,12 @@ Awesome Fable 5.2 Games is a curated next-generation gaming hub celebrating the 
 - **Embedded Arena Player**: Built-in theater mode, hardware fullscreen, reload controls, keybinding cheatsheets, and one-click GitHub source inspection.
 
 ## Game Categories
-- [Action & Shooting](https://fablegames.vercel.app/#/category/action): 16 games available.
-- [Racing & Speed](https://fablegames.vercel.app/#/category/racing): 6 games available.
-- [3A Adventure](https://fablegames.vercel.app/#/category/adventure): 14 games available.
-- [RPG & MOBA](https://fablegames.vercel.app/#/category/rpg): 3 games available.
-- [Casual & Relaxing](https://fablegames.vercel.app/#/category/casual): 12 games available.
-- [Arcade Classics](https://fablegames.vercel.app/#/category/arcade): 9 games available.
+- [Action & Shooting](https://fablegames.vercel.app/#/category/action): 31 games available.
+- [Racing & Speed](https://fablegames.vercel.app/#/category/racing): 30 games available.
+- [3A Adventure](https://fablegames.vercel.app/#/category/adventure): 22 games available.
+- [Casual & Relaxing](https://fablegames.vercel.app/#/category/casual): 29 games available.
+- [Arcade Classics](https://fablegames.vercel.app/#/category/arcade): 46 games available.
+- [RPG & MOBA](https://fablegames.vercel.app/#/category/rpg): 13 games available.
 
 ## Featured Games
 
@@ -54,18 +54,6 @@ Awesome Fable 5.2 Games is a curated next-generation gaming hub celebrating the 
 - **Summary**: 3D Journey to the West action RPG crafted by Claude Fable 5.2. Play as the Destined One with fluid staff arts and spells.
 - **Direct Play**: [Launch Arena](https://fablegames.vercel.app/?game=black-myth-wukong) | [Source File](https://wukong.cnmwx.com/)
 - **GitHub Repository**: https://github.com/oneoyn
-
-### [Black Myth: Guan Yu](https://fablegames.vercel.app/?game=black-myth-guanyu)
-- **Category**: 3A Adventure (★ 4.9)
-- **Summary**: Hardcore 3D action web game crafted by Claude Fable 5.2 featuring martial saint Guan Yu.
-- **Direct Play**: [Launch Arena](https://fablegames.vercel.app/?game=black-myth-guanyu) | [Source File](https://ai-native-d9gyz4kr613a26c4f-1344763503.tcloudbaseapp.com/)
-- **GitHub Repository**: https://github.com/xinayida/fablegames
-
-### [League of Legends: Hextech ARAM](https://fablegames.vercel.app/?game=lol-aram)
-- **Category**: RPG & MOBA (★ 4.9)
-- **Summary**: Howling Abyss Hextech ARAM on the icy bridge, 100% crafted & coded by Claude Fable 5.2.
-- **Direct Play**: [Launch Arena](https://fablegames.vercel.app/?game=lol-aram) | [Source File](https://lol.hanyue.io/)
-- **GitHub Repository**: https://github.com/hanyue
 
 ### [Doubao Dance: 3D Rhythm & Beat](https://fablegames.vercel.app/?game=doubao-dance)
 - **Category**: Casual & Relaxing (★ 4.9)
@@ -139,17 +127,11 @@ Awesome Fable 5.2 Games is a curated next-generation gaming hub celebrating the 
 - **Direct Play**: [Launch Arena](https://fablegames.vercel.app/?game=crosstown-nyc) | [Source File](https://nyc.somethingbig.ai/)
 - **GitHub Repository**: https://x.com/mattshumer_
 
-### [Evensong: Souls-like Odyssey](https://fablegames.vercel.app/?game=evensong-souls)
-- **Category**: Action & Shooting (★ 4.9)
-- **Summary**: Hardcore Souls-like action crafted by Kevin Ngo: kindle bonfires, master precise parries, and fell colossal bosses!
-- **Direct Play**: [Launch Arena](https://fablegames.vercel.app/?game=evensong-souls) | [Source File](https://evensong-phi.vercel.app/)
-- **GitHub Repository**: https://x.com/kevin_t_ngo
-
 ### [Mist-Locked Mountain Gate 3D](https://fablegames.vercel.app/?game=mist-mountain-gate)
 - **Category**: Action & Shooting (★ 4.9)
-- **Summary**: Viral masterpiece by op7418 using 4.5B tokens: a full 30MB single-file 3D Wuxia action game with custom models and combat!
+- **Summary**: Viral masterpiece by op7418 using 450M tokens: a full 33MB single-file 3D Wuxia action game with custom models and combat!
 - **Direct Play**: [Launch Arena](https://fablegames.vercel.app/?game=mist-mountain-gate) | [Source File](https://op7418.github.io/guizang-game-skill/)
-- **GitHub Repository**: https://x.com/op7418
+- **GitHub Repository**: https://github.com/op7418/guizang-game-skill
 
 ### [Lumina Zombies Survival](https://fablegames.vercel.app/?game=lumina-zombies)
 - **Category**: Action & Shooting (★ 4.9)
@@ -157,7 +139,7 @@ Awesome Fable 5.2 Games is a curated next-generation gaming hub celebrating the 
 - **Direct Play**: [Launch Arena](https://fablegames.vercel.app/?game=lumina-zombies) | [Source File](https://luminazombies.com/)
 - **GitHub Repository**: https://x.com/LuminaBench
 
-## Complete Games Catalog (60 Games)
+## Complete Games Catalog (171 Games)
 
 01. **[Saltline · 盐线 (3A第一人称射击) (Saltline: 3A Web FPS)](https://fablegames.vercel.app/?game=saltline)**
    - **Category**: Action & Shooting | **Developer/Credit**: Claude Fable 5.2 (Anthropic)
@@ -179,285 +161,840 @@ Awesome Fable 5.2 Games is a curated next-generation gaming hub celebrating the 
    - **Description**: 3D Journey to the West action RPG crafted by Claude Fable 5.2. Play as the Destined One with fluid staff arts and spells.
    - **URL**: https://fablegames.vercel.app/?game=black-myth-wukong
 
-05. **[黑神话 · 关羽 (Black Myth: Guan Yu)](https://fablegames.vercel.app/?game=black-myth-guanyu)**
-   - **Category**: 3A Adventure | **Developer/Credit**: Claude Fable 5.2 Studio
-   - **Description**: Hardcore 3D action web game crafted by Claude Fable 5.2 featuring martial saint Guan Yu.
-   - **URL**: https://fablegames.vercel.app/?game=black-myth-guanyu
-
-06. **[英雄联盟 · 海克斯大乱斗 (League of Legends: Hextech ARAM)](https://fablegames.vercel.app/?game=lol-aram)**
-   - **Category**: RPG & MOBA | **Developer/Credit**: Claude Fable 5.2 Studio
-   - **Description**: Howling Abyss Hextech ARAM on the icy bridge, 100% crafted & coded by Claude Fable 5.2.
-   - **URL**: https://fablegames.vercel.app/?game=lol-aram
-
-07. **[鹈鹕骑单车 · 沿海追鱼 (Pelican on a Bike: Coastline Cruise)](https://fablegames.vercel.app/?game=pelican-bike)**
+05. **[鹈鹕骑单车 · 沿海追鱼 (Pelican on a Bike: Coastline Cruise)](https://fablegames.vercel.app/?game=pelican-bike)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: Claude Fable 5.2 Studio
    - **Description**: Pure zen 3D coastline cruising 100% crafted & coded by Claude Fable 5.2.
    - **URL**: https://fablegames.vercel.app/?game=pelican-bike
 
-08. **[元素法师 · 火球与闪电 (Elemental Mage: Fire & Lightning)](https://fablegames.vercel.app/?game=elemental-mage)**
+06. **[元素法师 · 火球与闪电 (Elemental Mage: Fire & Lightning)](https://fablegames.vercel.app/?game=elemental-mage)**
    - **Category**: Action & Shooting | **Developer/Credit**: Claude Fable 5.2 Studio
    - **Description**: High-octane top-down magic shooter 100% crafted & coded by Claude Fable 5.2.
    - **URL**: https://fablegames.vercel.app/?game=elemental-mage
 
-09. **[豆包炫舞 · 3D节奏竞舞 (Doubao Dance: 3D Rhythm & Beat)](https://fablegames.vercel.app/?game=doubao-dance)**
+07. **[豆包炫舞 · 3D节奏竞舞 (Doubao Dance: 3D Rhythm & Beat)](https://fablegames.vercel.app/?game=doubao-dance)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: Claude Fable 5.2 (riba2534)
    - **Description**: 3D rhythm dance game generated end-to-end by Claude Fable 5.2. Hit arrows, catch the heavy beat and outdance three opponents!
    - **URL**: https://fablegames.vercel.app/?game=doubao-dance
 
-10. **[像素侠盗猎车手 · 城市漫游 (Fable Theft Auto: Voxel City)](https://fablegames.vercel.app/?game=voxel-gta)**
+08. **[像素侠盗猎车手 · 城市漫游 (Fable Theft Auto: Voxel City)](https://fablegames.vercel.app/?game=voxel-gta)**
    - **Category**: Action & Shooting | **Developer/Credit**: Claude Fable 5.1+ (sorrycc)
    - **Description**: Voxel GTA clone generated one-shot by Claude Fable. Steal cars, cruise blocky streets, and complete the downtown snitch hit mission!
    - **URL**: https://fablegames.vercel.app/?game=voxel-gta
 
-11. **[霜线卡丁车 · 极地冰雪竞速 (Frostline Kart: Snow Circuit)](https://fablegames.vercel.app/?game=frostline-kart)**
+09. **[霜线卡丁车 · 极地冰雪竞速 (Frostline Kart: Snow Circuit)](https://fablegames.vercel.app/?game=frostline-kart)**
    - **Category**: Racing & Speed | **Developer/Credit**: Claude Fable 5.1+ (sorrycc)
    - **Description**: Low-poly 3D snow circuit kart racer generated one-shot by Claude Fable. Battle 7 AI racers across 3 thrilling laps!
    - **URL**: https://fablegames.vercel.app/?game=frostline-kart
 
-12. **[机器人网球 · 3D竞技场 (Robo Tennis: 3D Robot Match)](https://fablegames.vercel.app/?game=robo-tennis)**
+10. **[机器人网球 · 3D竞技场 (Robo Tennis: 3D Robot Match)](https://fablegames.vercel.app/?game=robo-tennis)**
    - **Category**: Arcade Classics | **Developer/Credit**: Claude Fable 5.1+ (sorrycc)
    - **Description**: Third-person 3D robot tennis game generated one-shot by Claude Fable. Master positioning and timing against a challenging AI CPU!
    - **URL**: https://fablegames.vercel.app/?game=robo-tennis
 
-13. **[铁道跑酷 · 极速冲锋 (Rail Rush: Subway Runner 3D)](https://fablegames.vercel.app/?game=rail-rush)**
+11. **[铁道跑酷 · 极速冲锋 (Rail Rush: Subway Runner 3D)](https://fablegames.vercel.app/?game=rail-rush)**
    - **Category**: Arcade Classics | **Developer/Credit**: Claude Fable 5.1+ (sorrycc)
    - **Description**: Endless 3D subway runner generated one-shot by Claude Fable. Dodge oncoming express trains, jump barriers and collect coins!
    - **URL**: https://fablegames.vercel.app/?game=rail-rush
 
-14. **[疯狂农场斑马线 · 冲出重围 (Crossy Farm: You Are the Car)](https://fablegames.vercel.app/?game=crossy-farm)**
+12. **[疯狂农场斑马线 · 冲出重围 (Crossy Farm: You Are the Car)](https://fablegames.vercel.app/?game=crossy-farm)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: Claude Fable 5.1+ (sorrycc)
    - **Description**: Crossy Road inverted! You are the car dodging stampeding herds of cows, sheep and chickens across endless countryside lanes.
    - **URL**: https://fablegames.vercel.app/?game=crossy-farm
 
-15. **[超级马里奥 · 经典1-1关卡 (World 1-1: Super Mario Bros Classic)](https://fablegames.vercel.app/?game=mario-world)**
+13. **[超级马里奥 · 经典1-1关卡 (World 1-1: Super Mario Bros Classic)](https://fablegames.vercel.app/?game=mario-world)**
    - **Category**: Arcade Classics | **Developer/Credit**: Claude Fable 5.1+ (sorrycc)
    - **Description**: Pixel-perfect standalone Canvas 2D recreation of Super Mario Bros. World 1-1, coded one-shot by Claude Fable.
    - **URL**: https://fablegames.vercel.app/?game=mario-world
 
-16. **[空洞之境 · 泰拉瑞亚沙盒生存 (Hollowmere: 2D Sandbox Survival)](https://fablegames.vercel.app/?game=hollowmere)**
+14. **[空洞之境 · 泰拉瑞亚沙盒生存 (Hollowmere: 2D Sandbox Survival)](https://fablegames.vercel.app/?game=hollowmere)**
    - **Category**: 3A Adventure | **Developer/Credit**: Claude Fable 5.1+ (sorrycc)
    - **Description**: Terraria-style 2D sandbox survival game coded one-shot by Claude Fable. Mine ores, craft gear, build shelter, and summon the ancient Eye boss!
    - **URL**: https://fablegames.vercel.app/?game=hollowmere
 
-17. **[像素小鸟 · 晴空翱翔 (Flappy Skies: High-Flying Classic)](https://fablegames.vercel.app/?game=flappy-skies)**
+15. **[像素小鸟 · 晴空翱翔 (Flappy Skies: High-Flying Classic)](https://fablegames.vercel.app/?game=flappy-skies)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: Claude Fable 5.1+ (sorrycc)
    - **Description**: Polished browser recreation of Flappy Bird built one-shot by Claude Fable. Master delicate flap aerodynamics to clear endless pipe gates!
    - **URL**: https://fablegames.vercel.app/?game=flappy-skies
 
-18. **[矢量月球着陆器 · 1970复古CRT (Descent: Vector Lunar Lander)](https://fablegames.vercel.app/?game=vector-descent)**
+16. **[矢量月球着陆器 · 1970复古CRT (Descent: Vector Lunar Lander)](https://fablegames.vercel.app/?game=vector-descent)**
    - **Category**: Arcade Classics | **Developer/Credit**: Claude Fable 5.2 (Anthropic)
    - **Description**: Playable lunar lander drawn as a 1970s glowing vector CRT monitor with beam phosphor persistence, crafted by Claude Fable 5.2.
    - **URL**: https://fablegames.vercel.app/?game=vector-descent
 
-19. **[悲伤岩灯塔守夜人 · 怒海孤舟 (Night Watch at Sorrow Rock)](https://fablegames.vercel.app/?game=sorrow-rock)**
+17. **[悲伤岩灯塔守夜人 · 怒海孤舟 (Night Watch at Sorrow Rock)](https://fablegames.vercel.app/?game=sorrow-rock)**
    - **Category**: 3A Adventure | **Developer/Credit**: Claude Fable 5.2 (Anthropic)
    - **Description**: Deeply atmospheric lighthouse keeper survival arcade game crafted by Claude Fable 5.2. Keep the flame alive through stormy maritime nights.
    - **URL**: https://fablegames.vercel.app/?game=sorrow-rock
 
-20. **[阿里阿德涅之线 · 希腊陶画迷宫 (Ariadne's Thread: Ancient Greek Labyrinth)](https://fablegames.vercel.app/?game=ariadnes-thread)**
+18. **[阿里阿德涅之线 · 希腊陶画迷宫 (Ariadne's Thread: Ancient Greek Labyrinth)](https://fablegames.vercel.app/?game=ariadnes-thread)**
    - **Category**: 3A Adventure | **Developer/Credit**: Claude Fable 5.2 (Anthropic)
    - **Description**: Labyrinth game rendered in the authentic style of ancient Greek black-figure pottery. Follow the thread home before the Minotaur catches you!
    - **URL**: https://fablegames.vercel.app/?game=ariadnes-thread
 
-21. **[密室金库破译 · 听声辨位开锁 (The Combination: Vintage Safe Cracker)](https://fablegames.vercel.app/?game=the-combination)**
+19. **[密室金库破译 · 听声辨位开锁 (The Combination: Vintage Safe Cracker)](https://fablegames.vercel.app/?game=the-combination)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: Claude Fable 5.2 (Anthropic)
    - **Description**: Tactile audio-driven safe-cracking puzzle game crafted by Claude Fable 5.2. Rotate the heavy brass dial and listen for microscopic tumbler clicks.
    - **URL**: https://fablegames.vercel.app/?game=the-combination
 
-22. **[意式雪糕叠叠乐 · 一键高塔 (Torre di Gelato: One-Button Scoop Stacker)](https://fablegames.vercel.app/?game=gelato-tower)**
+20. **[意式雪糕叠叠乐 · 一键高塔 (Torre di Gelato: One-Button Scoop Stacker)](https://fablegames.vercel.app/?game=gelato-tower)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: Claude Fable 5.2 (Anthropic)
    - **Description**: One-button physics gelato stacking game by Claude Fable 5.2. Time your drops from the swinging spade to build an enormous wobbly tower!
    - **URL**: https://fablegames.vercel.app/?game=gelato-tower
 
-23. **[Three Games · 三合一神作合集 (Saltline / 钟表匠 / Tidewright) (Three Games: Fable 5.2 Trio)](https://fablegames.vercel.app/?game=three-games)**
+21. **[Three Games · 三合一神作合集 (Saltline / 钟表匠 / Tidewright) (Three Games: Fable 5.2 Trio)](https://fablegames.vercel.app/?game=three-games)**
    - **Category**: Arcade Classics | **Developer/Credit**: felixrieseberg (Claude Fable 5.2)
    - **Description**: Legendary trilogy published by Felix Rieseberg featuring Saltline, The Clockmaker's Heart and Tidewright.
    - **URL**: https://fablegames.vercel.app/?game=three-games
 
-24. **[Mirror Earth · 镜像地球 (实时天气全境破坏模拟) (Mirror Earth: Destructible Planet)](https://fablegames.vercel.app/?game=mirror-earth)**
+22. **[Mirror Earth · 镜像地球 (实时天气全境破坏模拟) (Mirror Earth: Destructible Planet)](https://fablegames.vercel.app/?game=mirror-earth)**
    - **Category**: 3A Adventure | **Developer/Credit**: mattshumer_ (Claude Fable 5.2)
    - **Description**: The entire planet modeled as an interactive destructible sandbox, synced with real-time global weather.
    - **URL**: https://fablegames.vercel.app/?game=mirror-earth
 
-25. **[Voxel Engine · 纯原生 3D 体素方块沙盒 (Voxel Engine 3D Sandbox)](https://fablegames.vercel.app/?game=voxel-engine)**
+23. **[Voxel Engine · 纯原生 3D 体素方块沙盒 (Voxel Engine 3D Sandbox)](https://fablegames.vercel.app/?game=voxel-engine)**
    - **Category**: 3A Adventure | **Developer/Credit**: mattshumer_ (Claude Fable 5.2)
    - **Description**: Browser-native voxel sandbox engine by Fable 5.2 with infinite procedural terrain, dynamic lighting and block building.
    - **URL**: https://fablegames.vercel.app/?game=voxel-engine
 
-26. **[Hogwarts Royale · 霍格沃茨魔法吃鸡大逃杀 (Hogwarts Royale: Magic Battle Royale)](https://fablegames.vercel.app/?game=hogwarts-royale)**
+24. **[Hogwarts Royale · 霍格沃茨魔法吃鸡大逃杀 (Hogwarts Royale: Magic Battle Royale)](https://fablegames.vercel.app/?game=hogwarts-royale)**
    - **Category**: Action & Shooting | **Developer/Credit**: mattshumer_ (Claude Fable 5.2)
    - **Description**: Wand-slinging battle royale in a mystical castle courtyard: shrinking ring, ancient spell pickups, and broomstick maneuvers.
    - **URL**: https://fablegames.vercel.app/?game=hogwarts-royale
 
-27. **[Portals: Endless Worlds · 传送门无尽异界穿梭 (Portals: Endless Worlds)](https://fablegames.vercel.app/?game=portals-worlds)**
+25. **[Portals: Endless Worlds · 传送门无尽异界穿梭 (Portals: Endless Worlds)](https://fablegames.vercel.app/?game=portals-worlds)**
    - **Category**: 3A Adventure | **Developer/Credit**: emollick (Claude Fable 5.2)
    - **Description**: Prompted by Prof. Ethan Mollick: step through glowing portals to seamlessly traverse infinite procedural dimensions.
    - **URL**: https://fablegames.vercel.app/?game=portals-worlds
 
-28. **[I Would Have Gotten Away · 逆向解谜捉迷藏侦探 (I Would Have Gotten Away With It)](https://fablegames.vercel.app/?game=scooby-reverse)**
+26. **[I Would Have Gotten Away · 逆向解谜捉迷藏侦探 (I Would Have Gotten Away With It)](https://fablegames.vercel.app/?game=scooby-reverse)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: emollick (Claude Fable 5.2)
    - **Description**: Scooby-Doo mystery turned upside down: play the haunted villain and orchestrate traps before the sleuths unmask you!
    - **URL**: https://fablegames.vercel.app/?game=scooby-reverse
 
-29. **[What the Water Keeps · 水之秘境深渊叙事冒险 (What the Water Keeps: Deep Narrative)](https://fablegames.vercel.app/?game=what-water-keeps)**
+27. **[What the Water Keeps · 水之秘境深渊叙事冒险 (What the Water Keeps: Deep Narrative)](https://fablegames.vercel.app/?game=what-water-keeps)**
    - **Category**: 3A Adventure | **Developer/Credit**: kevin_t_ngo (Claude Fable 5.2)
    - **Description**: A haunting poetic dive created by Kevin Ngo: delve into murky ocean depths to dredge up buried memories.
    - **URL**: https://fablegames.vercel.app/?game=what-water-keeps
 
-30. **[Turbo Tails · 涡轮尾迹狂飙竞速 (Turbo Tails Arcade Racer)](https://fablegames.vercel.app/?game=turbo-tails)**
+28. **[Turbo Tails · 涡轮尾迹狂飙竞速 (Turbo Tails Arcade Racer)](https://fablegames.vercel.app/?game=turbo-tails)**
    - **Category**: Racing & Speed | **Developer/Credit**: petergyang (Claude Fable 5.2)
    - **Description**: High-octane arcade 3D racer by Peter Yang: leave vibrant particle trails and chain corner drifts for nitrous.
    - **URL**: https://fablegames.vercel.app/?game=turbo-tails
 
-31. **[Childhood Rug Racer · 地毯童年小汽车怀旧竞速 (Childhood Rug Racer)](https://fablegames.vercel.app/?game=rug-racer)**
+29. **[Childhood Rug Racer · 地毯童年小汽车怀旧竞速 (Childhood Rug Racer)](https://fablegames.vercel.app/?game=rug-racer)**
    - **Category**: Racing & Speed | **Developer/Credit**: noclipepe (Claude Fable 5.2)
    - **Description**: Whimsical nostalgia trip: pilot micro toy cars directly across the iconic childhood city traffic play rug!
    - **URL**: https://fablegames.vercel.app/?game=rug-racer
 
-32. **[Rambo Dino · 兰博恐龙热血横版街机扫射 (Rambo Dino 2D Action)](https://fablegames.vercel.app/?game=rambo-dino)**
+30. **[Rambo Dino · 兰博恐龙热血横版街机扫射 (Rambo Dino 2D Action)](https://fablegames.vercel.app/?game=rambo-dino)**
    - **Category**: Arcade Classics | **Developer/Credit**: noclipepe (Claude Fable 5.2)
    - **Description**: A red-bandana T-Rex packing a heavy Gatling gun: relive the classic Metal Slug arcade run-and-gun ecstasy!
    - **URL**: https://fablegames.vercel.app/?game=rambo-dino
 
-33. **[Frontline Warfare · 前线战争殊死对决 (Frontline Warfare Deathmatch)](https://fablegames.vercel.app/?game=frontline-warfare)**
+31. **[Frontline Warfare · 前线战争殊死对决 (Frontline Warfare Deathmatch)](https://fablegames.vercel.app/?game=frontline-warfare)**
    - **Category**: Action & Shooting | **Developer/Credit**: alightinastorm (Claude Fable 5.2)
    - **Description**: Tactical 3D team deathmatch arena: maneuver through war-torn industrial frontlines using cover and precise marksmanship.
    - **URL**: https://fablegames.vercel.app/?game=frontline-warfare
 
-34. **[Feed the Backrooms · 喂养后室恐怖逃脱 (Feed the Backrooms)](https://fablegames.vercel.app/?game=feed-backrooms)**
+32. **[Feed the Backrooms · 喂养后室恐怖逃脱 (Feed the Backrooms)](https://fablegames.vercel.app/?game=feed-backrooms)**
    - **Category**: Action & Shooting | **Developer/Credit**: LexnLin (Claude Fable 5.2)
    - **Description**: Lost in the infinite mono-yellow hallways of the Backrooms: collect sacrifices to appease entities and find the exit!
    - **URL**: https://fablegames.vercel.app/?game=feed-backrooms
 
-35. **[Cloud Stunt 3D · 云端特技飞行竞速 (Cloud Stunt 3D)](https://fablegames.vercel.app/?game=cloud-stunt-3d)**
+33. **[Cloud Stunt 3D · 云端特技飞行竞速 (Cloud Stunt 3D)](https://fablegames.vercel.app/?game=cloud-stunt-3d)**
    - **Category**: Racing & Speed | **Developer/Credit**: jev_chat (Claude Fable 5.2)
    - **Description**: Pilot an agile stunt monoplane through breathtaking cloudscapes: thread mid-air rings and pull barrel rolls for records!
    - **URL**: https://fablegames.vercel.app/?game=cloud-stunt-3d
 
-36. **[Worm Rider · 沙虫骑手沙漠冒险 (Worm Rider: Dune Odyssey)](https://fablegames.vercel.app/?game=worm-rider)**
+34. **[Worm Rider · 沙虫骑手沙漠冒险 (Worm Rider: Dune Odyssey)](https://fablegames.vercel.app/?game=worm-rider)**
    - **Category**: 3A Adventure | **Developer/Credit**: AmirMushich (Claude Fable 5.2)
    - **Description**: Epic desert odyssey inspired by Dune: summon and ride a hundred-meter ancient sandworm across roaring sand seas!
    - **URL**: https://fablegames.vercel.app/?game=worm-rider
 
-37. **[Roost · 泥地越野摩托冲刺 (Roost Dirt Bike Stunt)](https://fablegames.vercel.app/?game=roost-moto)**
+35. **[Roost · 泥地越野摩托冲刺 (Roost Dirt Bike Stunt)](https://fablegames.vercel.app/?game=roost-moto)**
    - **Category**: Racing & Speed | **Developer/Credit**: tejas3732 (Claude Fable 5.2)
    - **Description**: Screaming two-stroke engines and roosting mud: control a lightweight dirt bike across rugged dirt jumps and air flips!
    - **URL**: https://fablegames.vercel.app/?game=roost-moto
 
-38. **[Stray Cat · 流浪猫城市模拟 (Stray Cat City Simulator)](https://fablegames.vercel.app/?game=stray-cat)**
+36. **[Stray Cat · 流浪猫城市模拟 (Stray Cat City Simulator)](https://fablegames.vercel.app/?game=stray-cat)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: aimikoda (Claude Fable 5.2)
    - **Description**: Become an agile kitten exploring city rooftops and alleys: leap onto AC units, knock cups over, and enjoy feline life!
    - **URL**: https://fablegames.vercel.app/?game=stray-cat
 
-39. **[Tilt Labyrinth · 重力倾斜迷宫 (Tilt Labyrinth)](https://fablegames.vercel.app/?game=tilt-labyrinth)**
+37. **[Tilt Labyrinth · 重力倾斜迷宫 (Tilt Labyrinth)](https://fablegames.vercel.app/?game=tilt-labyrinth)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: mylifcc (Claude Fable 5.2)
    - **Description**: Classic wooden tilt-board puzzle re-engineered: tilt the table to guide a polished steel ball around treacherous pitfalls!
    - **URL**: https://fablegames.vercel.app/?game=tilt-labyrinth
 
-40. **[Silicon Seduction · 硅基诱惑黑客RPG (Silicon Seduction Cyber RPG)](https://fablegames.vercel.app/?game=silicon-seduction)**
+38. **[Silicon Seduction · 硅基诱惑黑客RPG (Silicon Seduction Cyber RPG)](https://fablegames.vercel.app/?game=silicon-seduction)**
    - **Category**: RPG & MOBA | **Developer/Credit**: ZryMiller (Claude Fable 5.2)
    - **Description**: Cyberpunk noir role-playing in a neon rain cityscape: breach megacorp mainframes and decide the fate of humanity and AI!
    - **URL**: https://fablegames.vercel.app/?game=silicon-seduction
 
-41. **[Vippi · 极简霓虹快节奏射击 (Vippi Neon Arena Shooter)](https://fablegames.vercel.app/?game=vippi-fps)**
+39. **[Vippi · 极简霓虹快节奏射击 (Vippi Neon Arena Shooter)](https://fablegames.vercel.app/?game=vippi-fps)**
    - **Category**: Action & Shooting | **Developer/Credit**: Shrit1401 (Claude Fable 5.2)
    - **Description**: Hyper-kinetic neon vector arena shooter: glide across a pitch-black abyss blasting geometric invaders with lasers!
    - **URL**: https://fablegames.vercel.app/?game=vippi-fps
 
-42. **[Four-character Fight · 声控格斗四字乱斗 (Four-Character Fighting Game)](https://fablegames.vercel.app/?game=voice-fighter)**
+40. **[Four-character Fight · 声控格斗四字乱斗 (Four-Character Fighting Game)](https://fablegames.vercel.app/?game=voice-fighter)**
    - **Category**: Arcade Classics | **Developer/Credit**: promodenstudio (Claude Fable 5.2)
    - **Description**: Hard-hitting 2D arcade fighter by Promoden: four legendary masters clashing with combo inputs and super specials!
    - **URL**: https://fablegames.vercel.app/?game=voice-fighter
 
-43. **[VOWLORN · 破誓者全代码奇幻RPG (VOWLORN Fantasy Code RPG)](https://fablegames.vercel.app/?game=vowlorn-rpg)**
+41. **[VOWLORN · 破誓者全代码奇幻RPG (VOWLORN Fantasy Code RPG)](https://fablegames.vercel.app/?game=vowlorn-rpg)**
    - **Category**: RPG & MOBA | **Developer/Credit**: higgsfield_ai (Claude Fable 5.2)
    - **Description**: Viral landmark by Higgsfield: 100% pure code generated by Fable 5.2 featuring dark fantasy dungeon crawling and deep loot builds!
    - **URL**: https://fablegames.vercel.app/?game=vowlorn-rpg
 
-44. **[Oil Paint · 油画质感沉浸探索 (Oil Paint: Hand-Painted World)](https://fablegames.vercel.app/?game=oil-paint-game)**
+42. **[Oil Paint · 油画质感沉浸探索 (Oil Paint: Hand-Painted World)](https://fablegames.vercel.app/?game=oil-paint-game)**
    - **Category**: 3A Adventure | **Developer/Credit**: BlendiByl (Claude Fable 5.2)
    - **Description**: Step inside a living impressionist oil painting: thick expressive brushstrokes sway gently as you uncover painted secrets!
    - **URL**: https://fablegames.vercel.app/?game=oil-paint-game
 
-45. **[CROSSTOWN · 纽约开放世界极速穿行 (CROSSTOWN: Open-World NYC)](https://fablegames.vercel.app/?game=crosstown-nyc)**
+43. **[CROSSTOWN · 纽约开放世界极速穿行 (CROSSTOWN: Open-World NYC)](https://fablegames.vercel.app/?game=crosstown-nyc)**
    - **Category**: Action & Shooting | **Developer/Credit**: mattshumer_ (Claude Fable 5.2)
    - **Description**: Matt Shumer's viral open-world epic: towering Manhattan skyscrapers, traffic simulation, and urban traversal built in days!
    - **URL**: https://fablegames.vercel.app/?game=crosstown-nyc
 
-46. **[Evensong · 暮歌暗黑魂系地牢 (Evensong: Souls-like Odyssey)](https://fablegames.vercel.app/?game=evensong-souls)**
-   - **Category**: Action & Shooting | **Developer/Credit**: kevin_t_ngo (Claude Fable 5.2)
-   - **Description**: Hardcore Souls-like action crafted by Kevin Ngo: kindle bonfires, master precise parries, and fell colossal bosses!
-   - **URL**: https://fablegames.vercel.app/?game=evensong-souls
-
-47. **[Gilt & Gutter · 镀金与阴沟黑帮巷战 (Gilt & Gutter Noir Action)](https://fablegames.vercel.app/?game=gilt-and-gutter)**
-   - **Category**: Action & Shooting | **Developer/Credit**: kevin_t_ngo (Claude Fable 5.2)
-   - **Description**: 1940s vintage film noir crime drama: duel syndicate mobsters in rain-soaked back alleys with classic Tommy guns!
-   - **URL**: https://fablegames.vercel.app/?game=gilt-and-gutter
-
-48. **[LANTERNFALL · 提灯骤降暗影生存 (LANTERNFALL: Shadow Descent)](https://fablegames.vercel.app/?game=lanternfall)**
+44. **[LANTERNFALL · 提灯骤降暗影生存 (LANTERNFALL: Shadow Descent)](https://fablegames.vercel.app/?game=lanternfall)**
    - **Category**: 3A Adventure | **Developer/Credit**: loktar00 (Claude Fable 5.2)
    - **Description**: A chilling dungeon descent by Loktar00: your oil lantern is your only lifeline; keep the flame fed to ward off shadows!
    - **URL**: https://fablegames.vercel.app/?game=lanternfall
 
-49. **[Rooftop Rally · 屋顶匹克球竞技 (Rooftop Rally: Skyline Pickleball)](https://fablegames.vercel.app/?game=rooftop-rally)**
+45. **[Rooftop Rally · 屋顶匹克球竞技 (Rooftop Rally: Skyline Pickleball)](https://fablegames.vercel.app/?game=rooftop-rally)**
    - **Category**: Arcade Classics | **Developer/Credit**: chongdashu (Claude Fable 5.2)
    - **Description**: Play high-stakes pickleball on skyscraper rooftops! Master drop shots, kitchen volleys, and smashes above the clouds!
    - **URL**: https://fablegames.vercel.app/?game=rooftop-rally
 
-50. **[Dread & District · 恐惧街区悬疑解谜 (Dread & District Mystery)](https://fablegames.vercel.app/?game=dread-district)**
+46. **[Dread & District · 恐惧街区悬疑解谜 (Dread & District Mystery)](https://fablegames.vercel.app/?game=dread-district)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: emollick (Claude Fable 5.2)
    - **Description**: Navigate fog-shrouded Victorian alleys: discover clues, decipher antique lockboxes, and solve a chilling urban mystery!
    - **URL**: https://fablegames.vercel.app/?game=dread-district
 
-51. **[Mist-Locked Mountain · 雾锁山门国风硬核3D动作 (Mist-Locked Mountain Gate 3D)](https://fablegames.vercel.app/?game=mist-mountain-gate)**
+47. **[Mist-Locked Mountain · 雾锁山门国风硬核3D动作 (Mist-Locked Mountain Gate 3D)](https://fablegames.vercel.app/?game=mist-mountain-gate)**
    - **Category**: Action & Shooting | **Developer/Credit**: op7418 (Claude Fable 5.2)
-   - **Description**: Viral masterpiece by op7418 using 4.5B tokens: a full 30MB single-file 3D Wuxia action game with custom models and combat!
+   - **Description**: Viral masterpiece by op7418 using 450M tokens: a full 33MB single-file 3D Wuxia action game with custom models and combat!
    - **URL**: https://fablegames.vercel.app/?game=mist-mountain-gate
 
-52. **[The Waking River · 苏醒之河唯美漂流之旅 (The Waking River)](https://fablegames.vercel.app/?game=waking-river)**
+48. **[The Waking River · 苏醒之河唯美漂流之旅 (The Waking River)](https://fablegames.vercel.app/?game=waking-river)**
    - **Category**: 3A Adventure | **Developer/Credit**: flxrnc (Claude Fable 5.2)
    - **Description**: Drift down a tranquil river on a gentle wooden canoe: take in morning mists, riverside wildlife, and shimmering waters.
    - **URL**: https://fablegames.vercel.app/?game=waking-river
 
-53. **[First Crush · 初见心动青春互动模拟 (First Crush Romance Sim)](https://fablegames.vercel.app/?game=first-crush)**
+49. **[First Crush · 初见心动青春互动模拟 (First Crush Romance Sim)](https://fablegames.vercel.app/?game=first-crush)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: kieranklaassen (Claude Fable 5.2)
    - **Description**: Relive the flutter of youth: an intimate interactive romantic story where subtle gestures and dialogue steer destinies!
    - **URL**: https://fablegames.vercel.app/?game=first-crush
 
-54. **[Starry Nightrider · 星夜骑士赛博巡航 (Starry Nightrider Cyber Cruise)](https://fablegames.vercel.app/?game=starry-nightrider)**
+50. **[Starry Nightrider · 星夜骑士赛博巡航 (Starry Nightrider Cyber Cruise)](https://fablegames.vercel.app/?game=starry-nightrider)**
    - **Category**: 3A Adventure | **Developer/Credit**: ebbyamir (Claude Fable 5.2)
    - **Description**: A dreamy synthwave cruise by Ebbyamir: pilot a retro-futuristic ride across star-strewn purple-haze highways!
    - **URL**: https://fablegames.vercel.app/?game=starry-nightrider
 
-55. **[YARDCLASH · 庭院冲突多人对撞 (YARDCLASH Arena Brawler)](https://fablegames.vercel.app/?game=yardclash)**
+51. **[YARDCLASH · 庭院冲突多人对撞 (YARDCLASH Arena Brawler)](https://fablegames.vercel.app/?game=yardclash)**
    - **Category**: Arcade Classics | **Developer/Credit**: AugustCastilIo (Claude Fable 5.2)
    - **Description**: Hilarious backyard ragdoll party brawler: grab lawnmowers, BBQ grills, and pool noodles to knock rivals out of the yard!
    - **URL**: https://fablegames.vercel.app/?game=yardclash
 
-56. **[Fable 5.2 FPS Repro · 工业射击纯净复现 (Fable 5.2 FPS Repro)](https://fablegames.vercel.app/?game=fable52-fps-repro)**
+52. **[Fable 5.2 FPS Repro · 工业射击纯净复现 (Fable 5.2 FPS Repro)](https://fablegames.vercel.app/?game=fable52-fps-repro)**
    - **Category**: Action & Shooting | **Developer/Credit**: wquguru (Claude Fable 5.2)
    - **Description**: Developer wquguru's clean independent reproduction of the historic launch FPS: photorealistic port and shooting mechanics!
    - **URL**: https://fablegames.vercel.app/?game=fable52-fps-repro
 
-57. **[Lumina Zombies · 卢米娜丧尸无尽狂潮 (Lumina Zombies Survival)](https://fablegames.vercel.app/?game=lumina-zombies)**
+53. **[Lumina Zombies · 卢米娜丧尸无尽狂潮 (Lumina Zombies Survival)](https://fablegames.vercel.app/?game=lumina-zombies)**
    - **Category**: Action & Shooting | **Developer/Credit**: LuminaBench (Claude Fable 5.2)
    - **Description**: Nightmarish zombie horde survival by LuminaBench: mow down swarms of relentless undead and upgrade your arsenal!
    - **URL**: https://fablegames.vercel.app/?game=lumina-zombies
 
-58. **[SKYWAKE · 天际尾流战斗飞行 (SKYWAKE Aerial Combat)](https://fablegames.vercel.app/?game=skywake-flight)**
+54. **[SKYWAKE · 天际尾流战斗飞行 (SKYWAKE Aerial Combat)](https://fablegames.vercel.app/?game=skywake-flight)**
    - **Category**: Action & Shooting | **Developer/Credit**: aniketjart (Claude Fable 5.2)
    - **Description**: Modern aerial dogfight thriller by Aniket: pilot fifth-gen stealth fighters, shatter Mach speeds, and lock Sidewinders!
    - **URL**: https://fablegames.vercel.app/?game=skywake-flight
 
-59. **[Ringfall · 环形陨落太空射击 (Ringfall Orbital Strike)](https://fablegames.vercel.app/?game=ringfall-fps)**
+55. **[Ringfall · 环形陨落太空射击 (Ringfall Orbital Strike)](https://fablegames.vercel.app/?game=ringfall-fps)**
    - **Category**: Action & Shooting | **Developer/Credit**: rehan_shei (Claude Fable 5.2)
    - **Description**: Rehan Shei's colossal orbital ring FPS: leap through zero-g habitats and blast rogue synthetic squads with plasma guns!
    - **URL**: https://fablegames.vercel.app/?game=ringfall-fps
 
-60. **[Chairmageddon · 椅子大狂欢物理浩劫 (Chairmageddon Physics Havoc)](https://fablegames.vercel.app/?game=chairmageddon)**
+56. **[Chairmageddon · 椅子大狂欢物理浩劫 (Chairmageddon Physics Havoc)](https://fablegames.vercel.app/?game=chairmageddon)**
    - **Category**: Casual & Relaxing | **Developer/Credit**: argofowl (Claude Fable 5.2)
    - **Description**: Ultimate office stress relief by Fowl Labs: send hundreds of rolling swivel chairs into chaotic chain collisions!
    - **URL**: https://fablegames.vercel.app/?game=chairmageddon
+
+57. **[Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道 (Uno com Escada: a Fiat Uno with a ladder on a race circuit)](https://fablegames.vercel.app/?game=uno-com-escada-a)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @ViktorKav (Claude Fable 5.2)
+   - **Description**: Drive a 1996 Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file with no engine, 3D library or textures; the car, forest, sky and engine sound all come from code.
+   - **URL**: https://fablegames.vercel.app/?game=uno-com-escada-a
+
+58. **[Emberwick 像素银河恶魔城 (Emberwick — a pixel metroidvania)](https://fablegames.vercel.app/?game=emberwick-a-pixel-metroidvania)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @xikhar (Claude Fable 5.2)
+   - **Description**: A playable pixel metroidvania demo made in a day with Fable 5.2 and fal MCP. It runs in the browser with no game engine, no libraries and no sprites: everything is procedural and rendered as pixels in real time with WebGL2.
+   - **URL**: https://fablegames.vercel.app/?game=emberwick-a-pixel-metroidvania
+
+59. **[Small Magic 巫师沙盒 (Small Magic — wizard sandbox)](https://fablegames.vercel.app/?game=small-magic-wizard-sandbox)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @BlendiByl (Claude Fable 5.2)
+   - **Description**: Built in one day: 7 spells, about 1,800 destructible physics pieces, no models or textures, open source.
+   - **URL**: https://fablegames.vercel.app/?game=small-magic-wizard-sandbox
+
+60. **[omw 油画笔触的城堡山谷 (omw: a castle valley in oil brush strokes)](https://fablegames.vercel.app/?game=omw-a-castle-valley)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @__morse (Claude Fable 5.2)
+   - **Description**: The "omw" pixel-art post by @de5imulate rebuilt as a playable three.js game in the browser, rendered like an oil painting.
+   - **URL**: https://fablegames.vercel.app/?game=omw-a-castle-valley
+
+61. **[Serpent's Sun 青铜时代大型网游世界 (Serpent's Sun — a huge Bronze Age MMORPG world)](https://fablegames.vercel.app/?game=serpent-s-sun-a)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @Izkimar (Claude Fable 5.2)
+   - **Description**: An MMORPG world so big its author has explored it for 10+ hours and barely scratched the surface: Morrowind meets Conan in a Bronze Age world built on a fallen star-age civilization, with no rails and no handholding. Built with Fable 5.2 + Spawn, playable in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=serpent-s-sun-a
+
+62. **[Tennis：让它放开做，结果是个 Pong (Tennis)](https://fablegames.vercel.app/?game=tennis)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @photonstorm (Claude Fable 5.2)
+   - **Description**: Asked to "go wild" making a game, it returned what looks like a Pong clone — until you play it.
+   - **URL**: https://fablegames.vercel.app/?game=tennis
+
+63. **[Brushwild 程序化开放世界 RPG (Brushwild: a procedural open-world RPG)](https://fablegames.vercel.app/?game=brushwild-a-procedural-open)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: A procedural open-world action RPG in a single ~300kB HTML file. Every pixel is drawn by shaders in a pen and coloured-pencil style. Three classes, skill trees, loot, towns and dungeons, playable on desktop or phone.
+   - **URL**: https://fablegames.vercel.app/?game=brushwild-a-procedural-open
+
+64. **[Cinderwatch 单文件塔防 (Cinderwatch: a tower defense in a single HTML file)](https://fablegames.vercel.app/?game=cinderwatch-a-tower-defense)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: A 3D isometric tower defense that fits in one HTML file. A built-in AI commander can run the defense for you. Open source and playable in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=cinderwatch-a-tower-defense
+
+65. **[8848 珠峰生存游戏 (8848 — a survival game on Everest)](https://fablegames.vercel.app/?game=8848-a-survival-game)**
+   - **Category**: 3A Adventure | **Developer/Credit**: @AravSrinivas (Claude Fable 5.2)
+   - **Description**: A browser survival game set on Mount Everest, built by Perplexity in multi-agent mode with Fable 5.2 as the orchestrator and Gemini Neon subagents. Total cost was about $1,160.
+   - **URL**: https://fablegames.vercel.app/?game=8848-a-survival-game
+
+66. **[Neon Coast 海滨小镇警匪追车 (Neon Coast — a cop-chase racer in a seaside town)](https://fablegames.vercel.app/?game=neon-coast-a-cop)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @IndieRoom_ (Claude Fable 5.2)
+   - **Description**: A cop-chase racer made after GTA 6 came out: a seaside town, 12 cars, cops on your tail and 3 timed laps. Built with Fable 5.2 and Meshy Agent in about 10 hours for $170, with no hand modeling.
+   - **URL**: https://fablegames.vercel.app/?game=neon-coast-a-cop
+
+67. **[Goku: Four-Star Road 悟空：四星之路 (Goku: Four-Star Road)](https://fablegames.vercel.app/?game=goku-four-star-road)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @aniketjart (Claude Fable 5.2)
+   - **Description**: A fan action game based on Dragon Ball's Red Ribbon Army saga, built with three.js. A work in progress; the first two maps are playable.
+   - **URL**: https://fablegames.vercel.app/?game=goku-four-star-road
+
+68. **[VICE '86 霓虹 1986 迈阿密开放世界驾驶 (VICE '86: open-world driving in a neon 1986 Miami)](https://fablegames.vercel.app/?game=vice-86-open-world)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @AravSrinivas (Claude Fable 5.2)
+   - **Description**: An open-world driving game that runs in the browser. No game engine and no three.js: it has its own WebGL2 renderer, and the city, cars, rain and engine sounds are all generated by code, about 63,000 lines of JavaScript.
+   - **URL**: https://fablegames.vercel.app/?game=vice-86-open-world
+
+69. **[Voidlight Depths 太空地牢探险 (Voidlight Depths — a space dungeon crawler in one HTML file)](https://fablegames.vercel.app/?game=voidlight-depths-a-space)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: A space dungeon crawler that fits in a single 164 kB HTML file. No assets: every texture, model and sound is generated in code.
+   - **URL**: https://fablegames.vercel.app/?game=voidlight-depths-a-space
+
+70. **[HOLLOWCORE 程序化关卡的动漫弹幕射击 (HOLLOWCORE — an anime bullet-hell shooter)](https://fablegames.vercel.app/?game=hollowcore-an-anime-bullet)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: An anime bullet-hell shooter with procedural levels, made with fal and Fable 5.2. Every run is different; play it in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=hollowcore-an-anime-bullet
+
+71. **[Little City 手绘小城建造 (Little City: a hand-drawn city builder)](https://fablegames.vercel.app/?game=little-city-a-hand)**
+   - **Category**: 3A Adventure | **Developer/Credit**: @sprezzyyy (Claude Fable 5.2)
+   - **Description**: A sandbox city builder inspired by Townscaper. Place a few blocks, watch them turn into a hand-drawn town, then watch it come to life. Plays in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=little-city-a-hand
+
+72. **[GTA Shenzhen GTA 版深圳全城 (GTA Shenzhen)](https://fablegames.vercel.app/?game=gta-shenzhen)**
+   - **Category**: 3A Adventure | **Developer/Credit**: @KinGao476942 (Claude Fable 5.2)
+   - **Description**: The whole city of Shenzhen built from OpenStreetMap data: 83,182 buildings and 62,088 roads. Fly over it, land and drive a car, search for any place, and set off a city-wide light show at night. Made with Fable 5.2 and Tripo in three days.
+   - **URL**: https://fablegames.vercel.app/?game=gta-shenzhen
+
+73. **[Ramayana: The Sacred Fires 罗摩衍那动作冒险 (Ramayana: The Sacred Fires)](https://fablegames.vercel.app/?game=ramayana-the-sacred-fires)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @Thaxnay (Claude Fable 5.2)
+   - **Description**: A third-person action-adventure where you play as Rama, cross an open valley, protect the sages and find secrets. Runs in the browser on desktop and mobile.
+   - **URL**: https://fablegames.vercel.app/?game=ramayana-the-sacred-fires
+
+74. **[Red Clay Chase 红土路上的警匪追车 (Red Clay Chase: a police chase on red dirt roads)](https://fablegames.vercel.app/?game=red-clay-chase-a)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @noclipepe (Claude Fable 5.2)
+   - **Description**: A GTA-style police chase that plays in the browser. No game engine and zero assets. The author says Fable 5.2 spent 2.5 hours and $115 on it.
+   - **URL**: https://fablegames.vercel.app/?game=red-clay-chase-a
+
+75. **[Solar 可以飞来飞去的迷你太阳系 (Solar: a tiny solar system you can fly around)](https://fablegames.vercel.app/?game=solar-a-tiny-solar)**
+   - **Category**: 3A Adventure | **Developer/Credit**: @BlendiByl (Claude Fable 5.2)
+   - **Description**: Inspired by Outer Wilds: real orbits and gravity, unbroken flights between planets, and every world drawn by code. Open source.
+   - **URL**: https://fablegames.vercel.app/?game=solar-a-tiny-solar
+
+76. **[Coloured Pencil 彩铅风游戏 (Coloured Pencil)](https://fablegames.vercel.app/?game=coloured-pencil)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @BlendiByl (Claude Fable 5.2)
+   - **Description**: A colored-pencil game slice; every surface's shading and the whole town are code. Open source.
+   - **URL**: https://fablegames.vercel.app/?game=coloured-pencil
+
+77. **[EBB 变形水滴物理平台解谜 (EBB — a shapeshifting water platformer)](https://fablegames.vercel.app/?game=ebb-a-shapeshifting-water)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @Rubzem (Claude Fable 5.2)
+   - **Description**: A physics platformer where you play as water that melts, freezes and floats to solve puzzles. Entirely procedural, 190 KB, built in one hour.
+   - **URL**: https://fablegames.vercel.app/?game=ebb-a-shapeshifting-water
+
+78. **[Aphelion Station 空间站竞技场射击 (Aphelion Station — a Quake 3-inspired arena shooter)](https://fablegames.vercel.app/?game=aphelion-station-a-quake)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @AravSrinivas (Claude Fable 5.2)
+   - **Description**: A browser arena shooter: fight armed guards through a space station and out onto its open decks with four energy weapons. Plasma bolts, a rail beam, rocket trails, arc lightning and glowing scorch marks are all real-time shaders. Built on Perplexity in multi-agent mode with Fable 5.2 as orchestrator and Gemini Neon subagents, for about $1240.
+   - **URL**: https://fablegames.vercel.app/?game=aphelion-station-a-quake
+
+79. **[Patchwork Quilt 拼布定格风 (Patchwork Quilt)](https://fablegames.vercel.app/?game=patchwork-quilt)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @BlendiByl (Claude Fable 5.2)
+   - **Description**: A patchwork, stop-motion style game slice. The whole map is code. Open source.
+   - **URL**: https://fablegames.vercel.app/?game=patchwork-quilt
+
+80. **[The Last Lantern 90 年代卡通风塔防 (The Last Lantern — a tower defense game in 90s cartoon style)](https://fablegames.vercel.app/?game=the-last-lantern-a)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: A tower defense game that looks like a 90s cartoon, playable in the browser. Made with fal and Fable 5.2; the prompt is published in the repo.
+   - **URL**: https://fablegames.vercel.app/?game=the-last-lantern-a
+
+81. **[Siege Wing 直升机攻城 (Siege Wing — a helicopter in a medieval war)](https://fablegames.vercel.app/?game=siege-wing-a-helicopter)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @builderjaydub (Claude Fable 5.2)
+   - **Description**: Fly a chopper with cannon, rockets and missiles, dodge Roman ballistae and bring down the castle.
+   - **URL**: https://fablegames.vercel.app/?game=siege-wing-a-helicopter
+
+82. **[Snowdrift 高速漂移赛车 (Snowdrift — a high-speed drifting game)](https://fablegames.vercel.app/?game=snowdrift-a-high-speed)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @ExponentLabs_ (Claude Fable 5.2)
+   - **Description**: A high-speed racing and drifting game on snowy tracks that runs in desktop and mobile browsers. Built with Claude Code and Fable 5.2.
+   - **URL**: https://fablegames.vercel.app/?game=snowdrift-a-high-speed
+
+83. **[BLIGHT 魂系 Boss 战试玩 (BLIGHT — a soulslike boss fight demo)](https://fablegames.vercel.app/?game=blight-a-soulslike-boss)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @xikhar (Claude Fable 5.2)
+   - **Description**: A soulslike action demo that runs in the browser on Three.js. The assets came from Tripo H3.5 and other models on fal, and Fable 5.2 rigged and animated the characters in Blender.
+   - **URL**: https://fablegames.vercel.app/?game=blight-a-soulslike-boss
+
+84. **[Dawnlings 倾斜山谷滚团子 (Dawnlings — tilt the valley, roll the blobs)](https://fablegames.vercel.app/?game=dawnlings-tilt-the-valley)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: A browser game inspired by LocoRoco: you tilt the land so sleepy blobs roll, split and merge, waking the valley into color. Sound effects and concept art were generated on fal.
+   - **URL**: https://fablegames.vercel.app/?game=dawnlings-tilt-the-valley
+
+85. **[Getting There 小孩和狗的回家路 (Getting There — a storybook game about a kid, a dog and a long way home)](https://fablegames.vercel.app/?game=getting-there-a-storybook)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @Rubzem (Claude Fable 5.2)
+   - **Description**: A calm 2D game with a hand-painted feel, made from scratch in 5 hours. 11 new chapters include Machu Picchu, the Taj Mahal, the Great Wall, the pyramids, Rio, a butterfly forest and a Christmas market. Everything you see and hear was made with AI.
+   - **URL**: https://fablegames.vercel.app/?game=getting-there-a-storybook
+
+86. **[The World of Hoodcraft 兜帽工艺世界 (The World of Hoodcraft)](https://fablegames.vercel.app/?game=the-world-of-hoodcraft)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @Izkimar (Claude Fable 5.2)
+   - **Description**: World of Warcraft meets GTA in the browser: hijack wagons, hit 5-star heat until battlemages turn you into a sheep. 6,000 networked NPCs, fully multiplayer with open PvP.
+   - **URL**: https://fablegames.vercel.app/?game=the-world-of-hoodcraft
+
+87. **[CRASHTERRA 一句提示词做出的外星生存射击 (CRASHTERRA — an alien survival shooter from a single prompt)](https://fablegames.vercel.app/?game=crashterra-an-alien-survival)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @iamchuck504 (Claude Fable 5.2)
+   - **Description**: A stylized first-person shooter about surviving a crash on an alien planet, built from one prompt in 2 hours 40 minutes. Terrain, ship, creatures, weapons, music and sound are all generated in code with no asset files. Fable 5.2 orchestrated, with Opus 5.5 and Astra 6.2 working alongside it.
+   - **URL**: https://fablegames.vercel.app/?game=crashterra-an-alien-survival
+
+88. **[HADAL 下潜马里亚纳海沟 (HADAL: a dive into the Mariana Trench)](https://fablegames.vercel.app/?game=hadal-a-dive-into)**
+   - **Category**: 3A Adventure | **Developer/Credit**: @AravSrinivas (Claude Fable 5.2)
+   - **Description**: Start on a sunlit reef, board a submarine and descend past shipwrecks and a whale fall to Challenger Deep, scanning 18 discoveries. A hand-written WebGPU renderer with no engine or assets, in one 373 KB HTML file.
+   - **URL**: https://fablegames.vercel.app/?game=hadal-a-dive-into
+
+89. **[Valle Morta 丧尸生存射击 (Valle Morta)](https://fablegames.vercel.app/?game=valle-morta)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @LexnLin (Claude Fable 5.2)
+   - **Description**: A first-person zombie survival shooter in a war-torn alpine valley, built in two days. No premade 3D assets; every visual is generated in code.
+   - **URL**: https://fablegames.vercel.app/?game=valle-morta
+
+90. **[Unsung Vale 开放世界 RPG (Unsung Vale — open-world RPG)](https://fablegames.vercel.app/?game=unsung-vale-open-world)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @LexnLin (Claude Fable 5.2)
+   - **Description**: A third-person open-world RPG demo. No assets: everything on screen is made with code.
+   - **URL**: https://fablegames.vercel.app/?game=unsung-vale-open-world
+
+91. **[Cayley 浏览器飞行模拟 (Cayley flight simulator)](https://fablegames.vercel.app/?game=cayley-flight-simulator)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @lionel_mora (Claude Fable 5.2)
+   - **Description**: One-shot overnight: real wing physics that computes lift and drag for each part of the wing.
+   - **URL**: https://fablegames.vercel.app/?game=cayley-flight-simulator
+
+92. **[Voidlight VFX 太空特效对战演示 (Voidlight VFX — a playable spell-effects demo)](https://fablegames.vercel.app/?game=voidlight-vfx-a-playable)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: Pick a character such as Selvage, Star Knight or Vesper and try out their ability effects in the browser. Made with Fable 5.2 and fal MCP.
+   - **URL**: https://fablegames.vercel.app/?game=voidlight-vfx-a-playable
+
+93. **[Fall Line 山地车速降 (Fall Line: downhill MTB)](https://fablegames.vercel.app/?game=fall-line-downhill-mtb)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @BananaOfMercy (Claude Fable 5.2)
+   - **Description**: A downhill mountain bike game in three.js, playable in the browser with a keyboard. The author spent 7 days riding every build and telling Fable what felt wrong.
+   - **URL**: https://fablegames.vercel.app/?game=fall-line-downhill-mtb
+
+94. **[Lumenwake 浮空岛动作 RPG (Lumenwake — a sky-island action RPG in one HTML file)](https://fablegames.vercel.app/?game=lumenwake-a-sky-island)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: An entire action RPG in a single 802 kB HTML file, with no asset files or runtime dependencies. Go on missions through procedural worlds, fight mobs and battle bosses for loot. Plays in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=lumenwake-a-sky-island
+
+95. **[Pocketling 2 可定制口袋宠物机 (Pocketling 2 — a customizable pocket pet)](https://fablegames.vercel.app/?game=pocketling-2-a-customizable)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: A customizable pocket pet with a wide pixel screen, twelve action buttons and a charm chain. Made with fal, Fable 5.2 and three.js, open source.
+   - **URL**: https://fablegames.vercel.app/?game=pocketling-2-a-customizable
+
+96. **[星陨战纪：网页版类王者荣耀 (Starfall — a browser MOBA)](https://fablegames.vercel.app/?game=starfall-a-browser-moba)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @FuSheng_0306 (Claude Fable 5.2)
+   - **Description**: One prompt, about 20 hours of Fable 5.2: five heroes, one human player and NPCs.
+   - **URL**: https://fablegames.vercel.app/?game=starfall-a-browser-moba
+
+97. **[MAAD MAXXING (MAAD MAXXING)](https://fablegames.vercel.app/?game=maad-maxxing)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @Andrew_Blumson (Claude Fable 5.2)
+   - **Description**: 100% code, no assets. First 3 stages playable; audio by ElevenLabs.
+   - **URL**: https://fablegames.vercel.app/?game=maad-maxxing
+
+98. **[Market Order 股价说了算的开放世界 (Market Order)](https://fablegames.vercel.app/?game=market-order)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @emollick (Claude Fable 5.2)
+   - **Description**: An open-world driving game where you steal cars and run missions. Everything from your wanted level to the weather is driven by Anthropic's ANT stock price.
+   - **URL**: https://fablegames.vercel.app/?game=market-order
+
+99. **[Pocketling 电子宠物 (Pocketling — a Tamagotchi-inspired virtual pet)](https://fablegames.vercel.app/?game=pocketling-a-tamagotchi-inspired)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: A Tamagotchi-inspired pet you raise right in the browser. Made with Fable 5.2 and three.js, open source.
+   - **URL**: https://fablegames.vercel.app/?game=pocketling-a-tamagotchi-inspired
+
+100. **[Cozy Lisbon 飞越里斯本 (Cozy Lisbon)](https://fablegames.vercel.app/?game=cozy-lisbon)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @goncalo_canhoto (Claude Fable 5.2)
+   - **Description**: A one-prompt cozy game about a little plane flying over Lisbon.
+   - **URL**: https://fablegames.vercel.app/?game=cozy-lisbon
+
+101. **[Templo do Véu 面纱神殿 浏览器魂系动作游戏 (Templo do Véu — a browser soulslike)](https://fablegames.vercel.app/?game=templo-do-veu-a)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @ViktorKav (Claude Fable 5.2)
+   - **Description**: A soulslike made in one day: cross an underground temple and fight a 12-meter guardian, with rolls, parries, blocking and potions. Plays in the browser with mouse and keyboard or an Xbox controller. Astra 6.2 made the 3D in Blender, Sol 6.2 coded it in Godot, and Fable 5.2 coordinated; models generated with Tripo.
+   - **URL**: https://fablegames.vercel.app/?game=templo-do-veu-a
+
+102. **[Thread Ripper 漫画风肉鸽 (Thread Ripper — a manga-style roguelike)](https://fablegames.vercel.app/?game=thread-ripper-a-manga)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @aniketjart (Claude Fable 5.2)
+   - **Description**: A manga-style roguelike action game inspired by the new season of Black Clover. Made with Fable 5.2, Gemini Neon, Crayon and three.js.
+   - **URL**: https://fablegames.vercel.app/?game=thread-ripper-a-manga
+
+103. **[Banana Mine Rush 矿洞卡丁车 (Banana Mine Rush)](https://fablegames.vercel.app/?game=banana-mine-rush)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @0xChuckstock (Claude Fable 5.2)
+   - **Description**: A 3D kart racer on Remix: plays instantly in the browser with no account, with multiplayer and leaderboards.
+   - **URL**: https://fablegames.vercel.app/?game=banana-mine-rush
+
+104. **[KICKOFF 浏览器里的火箭联盟 (KICKOFF — a Rocket League that runs in the browser)](https://fablegames.vercel.app/?game=kickoff-a-rocket-league)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @BlendiByl (Claude Fable 5.2)
+   - **Description**: A Rocket-League-style car-soccer game made with Fable 5.2 that runs in the browser. The feel is remarkably convincing, and it is open source.
+   - **URL**: https://fablegames.vercel.app/?game=kickoff-a-rocket-league
+
+105. **[Reelbound 浏览器里玩的动作 RPG (Reelbound — an action RPG you play in the browser)](https://fablegames.vercel.app/?game=reelbound-an-action-rpg)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: An action RPG two people made in four days with fal, Fable 5.2 and Unreal Engine 5.9, playable in a desktop browser. A separate page logs how it was made.
+   - **URL**: https://fablegames.vercel.app/?game=reelbound-an-action-rpg
+
+106. **[Tachyon Sprint WebGPU 赛车 (Tachyon Sprint)](https://fablegames.vercel.app/?game=tachyon-sprint)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @_satyam_ai (Claude Fable 5.2)
+   - **Description**: A racing game running entirely in Chrome on WebGPU, on an engine the author is writing from scratch. Most assets, including the car, were made by Fable 5.2 and GPT-6.2 Astra.
+   - **URL**: https://fablegames.vercel.app/?game=tachyon-sprint
+
+107. **[Ashgate 科幻回合制 RPG (Ashgate — a sci-fi turn-based RPG)](https://fablegames.vercel.app/?game=ashgate-a-sci-fi)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @kevin_t_ngo (Claude Fable 5.2)
+   - **Description**: A sci-fi turn-based RPG you can play in the browser, made with fal and Fable 5.2.
+   - **URL**: https://fablegames.vercel.app/?game=ashgate-a-sci-fi
+
+108. **[Firefly Jar 天黑前捉萤火虫 (Firefly Jar — catch fireflies before night falls)](https://fablegames.vercel.app/?game=firefly-jar-catch-fireflies)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @prasenx (Claude Fable 5.2)
+   - **Description**: A summer evening when you were eight: wander the meadow, catch twenty fireflies in a glass jar before dark, then let them go. Plays in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=firefly-jar-catch-fireflies
+
+109. **[Fly-In Kit 给咖啡店做的飞行小游戏 (Fly-In Kit: a flying mini-game for a café)](https://fablegames.vercel.app/?game=fly-in-kit-a)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @AmirMushich (Claude Fable 5.2)
+   - **Description**: It rebuilds the real streets around a coffee shop, 7,970 buildings: fly, collect 5 beans and land on the roof to win a free coffee. Works for any business on the map.
+   - **URL**: https://fablegames.vercel.app/?game=fly-in-kit-a
+
+110. **[Thunder Valley 恐龙追逐 (Thunder Valley dino chase)](https://fablegames.vercel.app/?game=thunder-valley-dino-chase)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @loktar00 (Claude Fable 5.2)
+   - **Description**: Vanilla JS with its own WebGL renderer; dinos, trees and terrain are stacked 2D pixel slices.
+   - **URL**: https://fablegames.vercel.app/?game=thunder-valley-dino-chase
+
+111. **[KUZUSHI 崩し (KUZUSHI — an open-source game written by Fable and Opus)](https://fablegames.vercel.app/?game=kuzushi-an-open-source)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @PixiJS (Claude Fable 5.2)
+   - **Description**: An open-source game PixiJS released, written entirely by Fable and Opus. Built on Ritmo, the agent-first ECS runtime, with PixiJS 3D. Plays in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=kuzushi-an-open-source
+
+112. **[DRIFT: Veresk-9 小行星带空间站解谜 (DRIFT: Veresk-9)](https://fablegames.vercel.app/?game=drift-veresk-9)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @Rencrypta (Claude Fable 5.2)
+   - **Description**: A first-person 3D space puzzle game in the browser. Fly to a dead mining station in the asteroid belt to silence its beacon, and find the crew never evacuated.
+   - **URL**: https://fablegames.vercel.app/?game=drift-veresk-9
+
+113. **[Ink Flight 飞过速写本的纸飞机 (Ink Flight)](https://fablegames.vercel.app/?game=ink-flight)**
+   - **Category**: 3A Adventure | **Developer/Credit**: @prasenx (Claude Fable 5.2)
+   - **Description**: Fly a folded paper plane through a world drawn entirely in code. No images, no 3D models, playable in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=ink-flight
+
+114. **[Age of Epochs 假期做的策略游戏 (Age of Epochs — a holiday-break game)](https://fablegames.vercel.app/?game=age-of-epochs-a)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @sokrypton (Claude Fable 5.2)
+   - **Description**: A holiday-break project that plays in the browser. The game was developed with Opus 5.5 and Fable 5.2, with a Suno music cover and a Gemini logo animation.
+   - **URL**: https://fablegames.vercel.app/?game=age-of-epochs-a
+
+115. **[ASHEN VIGIL 余烬守夜 (ASHEN VIGIL)](https://fablegames.vercel.app/?game=ashen-vigil)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @CapyCola (Claude Fable 5.2)
+   - **Description**: A 3D survivors-like made from a single message: last 5 minutes in a rainy ruined abbey with 5 weapons, 7 upgrades, 4 enemy types and a boss. About 6,900 lines of code, with every visual and sound generated in code.
+   - **URL**: https://fablegames.vercel.app/?game=ashen-vigil
+
+116. **[KUMOKIRI 水墨武士 (KUMOKIRI)](https://fablegames.vercel.app/?game=kumokiri)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @aniketjart (Claude Fable 5.2)
+   - **Description**: A painterly samurai game made with Fable 5.2, Crayon and three.js.
+   - **URL**: https://fablegames.vercel.app/?game=kumokiri
+
+117. **[Leonida Springs GTA 风开船游戏 (Leonida Springs — a GTA-style boating game)](https://fablegames.vercel.app/?game=leonida-springs-a-gta)**
+   - **Category**: 3A Adventure | **Developer/Credit**: @notjazii (Claude Fable 5.2)
+   - **Description**: A GTA-style boating game made in one day. Fable 5.2 used Tripo for the 3D models, Blender for the animations and Three.js for rendering.
+   - **URL**: https://fablegames.vercel.app/?game=leonida-springs-a-gta
+
+118. **[Small Zero: Racing Evolved 赛车游戏 (Small Zero: Racing Evolved — a racing game on Spawn)](https://fablegames.vercel.app/?game=small-zero-racing-evolved)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @Smallzero (Claude Fable 5.2)
+   - **Description**: A 3D racing game made with Fable 5.2 on Spawn. The author builds a racing game as a benchmark for every new model and calls this one the peak so far.
+   - **URL**: https://fablegames.vercel.app/?game=small-zero-racing-evolved
+
+119. **[Pogo Riot 弹跳杆射击 (Pogo Riot)](https://fablegames.vercel.app/?game=pogo-riot)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @Pumpnasterr (Claude Fable 5.2)
+   - **Description**: A free-for-all FPS where you bounce on a pogo stick and aim at the same time.
+   - **URL**: https://fablegames.vercel.app/?game=pogo-riot
+
+120. **[Save the World 拯救世界 (Save the World)](https://fablegames.vercel.app/?game=save-the-world)**
+   - **Category**: 3A Adventure | **Developer/Credit**: @global_techgirl (Claude Fable 5.2)
+   - **Description**: It built the street, found the 3D models and sounds, and played the game itself to record the trailer. Best on a laptop.
+   - **URL**: https://fablegames.vercel.app/?game=save-the-world
+
+121. **[SKEIN 浏览器里的动作战斗小型 MMO (SKEIN — an action combat micro-MMO in the browser)](https://fablegames.vercel.app/?game=skein-an-action-combat)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @Pumpnasterr (Claude Fable 5.2)
+   - **Description**: Built in Spawn 7 with Fable 5.2, ten hours a day: 500+ pieces of modular gear, combo combat, handwritten quests, and two races fighting over a broken world. Live in early access.
+   - **URL**: https://fablegames.vercel.app/?game=skein-an-action-combat
+
+122. **[西游X 西游题材塔防 (Xiyou X: a Journey to the West tower defense)](https://fablegames.vercel.app/?game=xiyou-x-a-journey)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @PhyrexNi (Claude Fable 5.2)
+   - **Description**: A tower defense test build with eight levels, five difficulties and special character cards to draw. Runs in desktop and mobile browsers, best in landscape.
+   - **URL**: https://fablegames.vercel.app/?game=xiyou-x-a-journey
+
+123. **[Kestrel Head 赛车（Solstice 引擎） (Kestrel Head — Solstice racing)](https://fablegames.vercel.app/?game=kestrel-head-solstice-racing)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @SamGCoder (Claude Fable 5.2)
+   - **Description**: Built on the author's own Rust + WebGPU engine: a Porsche 992 GT3 R modeled in Blender and a 3 km island circuit. Controller support.
+   - **URL**: https://fablegames.vercel.app/?game=kestrel-head-solstice-racing
+
+124. **[HITOFUDE 一筆 水墨动作游戏 (HITOFUDE)](https://fablegames.vercel.app/?game=hitofude)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @positronx_ (Claude Fable 5.2)
+   - **Description**: Every frame brushed in code as sumi ink on paper. The boss erases the level; your sword is a paintbrush.
+   - **URL**: https://fablegames.vercel.app/?game=hitofude
+
+125. **[Paper Snow 纸片小镇的下雪天 (Paper Snow — a snow day game in one HTML file)](https://fablegames.vercel.app/?game=paper-snow-a-snow)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @prasenx (Claude Fable 5.2)
+   - **Description**: A cozy snow day game set in a paper town. The whole thing is a single 98 KB HTML file with no images, 3D models or sound files.
+   - **URL**: https://fablegames.vercel.app/?game=paper-snow-a-snow
+
+126. **[UNWRITTEN 全用文字字符画的开放世界 (UNWRITTEN: an open world drawn entirely in text characters)](https://fablegames.vercel.app/?game=unwritten-an-open-world)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @Tetriss112 (Claude Fable 5.2)
+   - **Description**: An ASCII open-world action game. Something is deleting the world one word at a time, and you are the last Scribe who can write it back. Five lands, horseback combat, three weapons, fire and lightning, and a final boss called THE EDITOR. No image files, 2,737 lines of code.
+   - **URL**: https://fablegames.vercel.app/?game=unwritten-an-open-world
+
+127. **[Midnight Pass 山路漂移 (Midnight Pass)](https://fablegames.vercel.app/?game=midnight-pass)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @andreysuperior (Claude Fable 5.2)
+   - **Description**: One HTML file, 603 lines, zero assets: real drift physics, a generated mountain, synthesized engine and tyres.
+   - **URL**: https://fablegames.vercel.app/?game=midnight-pass
+
+128. **[Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏 (Zhiying · Red Dragon — a shadow-puppet action game)](https://fablegames.vercel.app/?game=zhiying-red-dragon-a)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @gkxspace (Claude Fable 5.2)
+   - **Description**: A 3D action game in a Chinese paper-cut shadow-puppet style, with ink-lacquer reflections, shockwave ripples, arrow parries and shield-breaking heavy slashes. Orchestrated by Fable 5.2 and executed by Opus 5.5, with models from Tripo; playable in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=zhiying-red-dragon-a
+
+129. **[Turbo Stack 精灵堆叠赛车 (Turbo Stack)](https://fablegames.vercel.app/?game=turbo-stack)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @blueemi99 (Claude Fable 5.2)
+   - **Description**: A racing game drawn with sprite stacking, where layers of pixel art are stacked so a car can be seen from any angle.
+   - **URL**: https://fablegames.vercel.app/?game=turbo-stack
+
+130. **[Farewell Light (Farewell Light)](https://fablegames.vercel.app/?game=farewell-light)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @RyanSael (Claude Fable 5.2)
+   - **Description**: A gameplay demo made overnight.
+   - **URL**: https://fablegames.vercel.app/?game=farewell-light
+
+131. **[Knock It Off 猫咪推东西 (Knock It Off)](https://fablegames.vercel.app/?game=knock-it-off)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @argofowl (Claude Fable 5.2)
+   - **Description**: You're a cat at 3am, swatting everything off the desk without waking the human. A single HTML file with no 3D models.
+   - **URL**: https://fablegames.vercel.app/?game=knock-it-off
+
+132. **[Survivors 吸血鬼幸存者 + 魔兽式装备 (Survivors)](https://fablegames.vercel.app/?game=survivors)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @BLACKST0CK (Claude Fable 5.2)
+   - **Description**: Vampire Survivors with WoW-style leveling and loot. Solo or co-op for up to 4.
+   - **URL**: https://fablegames.vercel.app/?game=survivors
+
+133. **[Thermal 滑翔伞 (Thermal)](https://fablegames.vercel.app/?game=thermal)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @loktar00 (Claude Fable 5.2)
+   - **Description**: A little hang glider game: ride the thermals and reach the target.
+   - **URL**: https://fablegames.vercel.app/?game=thermal
+
+134. **[Pot-Hat Penguin 戴锅帽的企鹅横版平台跳跃 (Pot-Hat Penguin — a cozy side-scrolling platformer)](https://fablegames.vercel.app/?game=pot-hat-penguin-a)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @0xRishi (Claude Fable 5.2)
+   - **Description**: Neon and Fable 5.2 turned an animation by kevin_t_ngo into a cozy side-scrolling platformer built with PixiJS. Plays in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=pot-hat-penguin-a
+
+135. **[Thimble Knights 动物卡牌对战 (Thimble Knights)](https://fablegames.vercel.app/?game=thimble-knights)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @_nilni (Claude Fable 5.2)
+   - **Description**: A real-time animal card battle game.
+   - **URL**: https://fablegames.vercel.app/?game=thimble-knights
+
+136. **[Harbor Lights Grand Prix 港口大奖赛 (Harbor Lights Grand Prix)](https://fablegames.vercel.app/?game=harbor-lights-grand-prix)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @Tetriss112 (Claude Fable 5.2)
+   - **Description**: One HTML file: 20 pixel cars on a 22-corner street circuit, with a betting window before each race (play money).
+   - **URL**: https://fablegames.vercel.app/?game=harbor-lights-grand-prix
+
+137. **[格斗游戏（手机浏览器可玩） (Fighting game (plays on phones))](https://fablegames.vercel.app/?game=fighting-game-plays-on)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @s_shigel (Claude Fable 5.2)
+   - **Description**: A fighting game iterated overnight, playable in a mobile browser.
+   - **URL**: https://fablegames.vercel.app/?game=fighting-game-plays-on
+
+138. **[Aussie Outback 4x4 澳洲越野 (Aussie Outback 4x4)](https://fablegames.vercel.app/?game=aussie-outback-4x4)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @SamGCoder (Claude Fable 5.2)
+   - **Description**: Off-roading in the Australian bush on the author's own Rust + WebGPU engine: mud, creek crossings, rock crawling, diff locks, tyre pressure and dynamic weather.
+   - **URL**: https://fablegames.vercel.app/?game=aussie-outback-4x4
+
+139. **[The Vast Horizon 文字冲浪 (The Vast Horizon)](https://fablegames.vercel.app/?game=the-vast-horizon)**
+   - **Category**: 3A Adventure | **Developer/Credit**: @OdinLovis (Claude Fable 5.2)
+   - **Description**: A multiplayer surf game on a shared lake; type a word and the world changes.
+   - **URL**: https://fablegames.vercel.app/?game=the-vast-horizon
+
+140. **[Midnight Grid 午夜城市飙车 (Midnight Grid)](https://fablegames.vercel.app/?game=midnight-grid)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @mikenevermiss (Claude Fable 5.2)
+   - **Description**: An open-world driving game from one prompt: race through the city, crash into traffic and get chased by the cops. Every car, building, texture and sound is generated in code.
+   - **URL**: https://fablegames.vercel.app/?game=midnight-grid
+
+141. **[Monster Math 怪兽数学 (Monster Math)](https://fablegames.vercel.app/?game=monster-math)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @AIandDesign (Claude Fable 5.2)
+   - **Description**: A Pokémon-inspired K-5 math practice and tutoring game. Open source under MIT; play it online or run it locally.
+   - **URL**: https://fablegames.vercel.app/?game=monster-math
+
+142. **[Hoppy Meadow 跳跳草地 (Hoppy Meadow)](https://fablegames.vercel.app/?game=hoppy-meadow)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @0xChuckstock (Claude Fable 5.2)
+   - **Description**: Looks like a simple platformer until you reach the flagpole.
+   - **URL**: https://fablegames.vercel.app/?game=hoppy-meadow
+
+143. **[BRIX '84 打砖块 (BRIX '84)](https://fablegames.vercel.app/?game=brix-84)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @0xChuckstock (Claude Fable 5.2)
+   - **Description**: Block breaker that gets wild after the second power-up.
+   - **URL**: https://fablegames.vercel.app/?game=brix-84
+
+144. **[Shark Riders 骑鲨鱼射击 (Shark Riders)](https://fablegames.vercel.app/?game=shark-riders)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @Pumpnasterr (Claude Fable 5.2)
+   - **Description**: A first-person shooter where you ride a great white: shoot from its back, bite, harpoon enemies and dive to hide. Runs in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=shark-riders
+
+145. **[开放世界冒险卡丁车 (Open-world kart adventure)](https://fablegames.vercel.app/?game=open-world-kart-adventure)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @realWeZZard (Claude Fable 5.2)
+   - **Description**: One-shot in three hours; the main quest takes about half an hour.
+   - **URL**: https://fablegames.vercel.app/?game=open-world-kart-adventure
+
+146. **[Babushka 冰封城市里的 MMO 射击游戏 (Babushka — an MMO shooter in a frozen city)](https://fablegames.vercel.app/?game=babushka-an-mmo-shooter)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @BabushkaEnjoyer (Claude Fable 5.2)
+   - **Description**: The author wrote whole novels set in this world and is now building it on Spawn with Claude Fable 5.2: ride the metro, steal a bike, take quests, and run when the Black Wolves come.
+   - **URL**: https://fablegames.vercel.app/?game=babushka-an-mmo-shooter
+
+147. **[Giant Leap 从月球跳回地球 (Giant Leap)](https://fablegames.vercel.app/?game=giant-leap)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @handsher_NGU (Claude Fable 5.2)
+   - **Description**: Jump from the Moon to the Earth. You just jump.
+   - **URL**: https://fablegames.vercel.app/?game=giant-leap
+
+148. **[Cozy Bakery 葡萄牙合作厨房 (Cozy Bakery)](https://fablegames.vercel.app/?game=cozy-bakery)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @goncalo_canhoto (Claude Fable 5.2)
+   - **Description**: An Overcooked-style co-op cooking game around Portugal, 1 to 4 players, works on mobile.
+   - **URL**: https://fablegames.vercel.app/?game=cozy-bakery
+
+149. **[NightClub: Drift & Speed 夜店漂移 (NightClub: Drift & Speed)](https://fablegames.vercel.app/?game=nightclub-drift-speed)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @Story91_ (Claude Fable 5.2)
+   - **Description**: A browser drift racing game with a worldwide leaderboard, built from an empty folder in 72 hours.
+   - **URL**: https://fablegames.vercel.app/?game=nightclub-drift-speed
+
+150. **[IRONDUSK — Yard 7 射击关卡 (IRONDUSK — Yard 7)](https://fablegames.vercel.app/?game=irondusk-yard-7)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @vista8 (Claude Fable 5.2)
+   - **Description**: One prompt asking for a tiny FPS level that can keep up with AAA visuals. A second prompt made a 3D brick breaker with AI and two-player modes.
+   - **URL**: https://fablegames.vercel.app/?game=irondusk-yard-7
+
+151. **[Pattinson-Verse 罗伯特·帕丁森全角色闯关 (Pattinson-Verse)](https://fablegames.vercel.app/?game=pattinson-verse)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @noclipepe (Claude Fable 5.2)
+   - **Description**: An arcade brawler that puts Robert Pattinson's roles in one game: James Bond, Batman, Hogwarts, Twilight and Dune. Built with GPT-6.2 Astra and Fable 5.2.
+   - **URL**: https://fablegames.vercel.app/?game=pattinson-verse
+
+152. **[Poke Dodge 宝可梦躲避球 (Poke Dodge)](https://fablegames.vercel.app/?game=poke-dodge)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @crtvTeknologist (Claude Fable 5.2)
+   - **Description**: A 2v2 Pokemon x dodgeball mashup with NBA Jam flavor: gym ladder, type matchups and held items, on a Three.js stage.
+   - **URL**: https://fablegames.vercel.app/?game=poke-dodge
+
+153. **[Paperwing 纸飞机飞行游戏 (Paperwing — a paper airplane arcade game)](https://fablegames.vercel.app/?game=paperwing-a-paper-airplane)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @trevin (Claude Fable 5.2)
+   - **Description**: A papercraft-style paper airplane flying game built with three.js and the Papercraft skill, iterated with Neon and Fable 5.2. It installs as a PWA and works offline.
+   - **URL**: https://fablegames.vercel.app/?game=paperwing-a-paper-airplane
+
+154. **[DEAD SUMMER 开放世界丧尸游戏 (DEAD SUMMER — an open-world zombie game)](https://fablegames.vercel.app/?game=dead-summer-an-open)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @Tetriss112 (Claude Fable 5.2)
+   - **Description**: A browser zombie game made in 3 hours: an open world with a gas station, store, pharmacy, subway and wheat fields, roofs that lift off when you enter, a day/night cycle, a battery-hungry headlamp and a drivable pickup. Early test build.
+   - **URL**: https://fablegames.vercel.app/?game=dead-summer-an-open
+
+155. **[SUMMER, REWRITTEN 像素风动漫视觉小说 (SUMMER, REWRITTEN — a pixel-art anime visual novel)](https://fablegames.vercel.app/?game=summer-rewritten-a-pixel)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @cryptowluha (Claude Fable 5.2)
+   - **Description**: A tiny pixel-art anime visual novel built from scratch in code in about 15 minutes with Fable 5.2, using Pinterest references. Playable in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=summer-rewritten-a-pixel
+
+156. **[Maple Run 枫叶跑酷 (Maple Run)](https://fablegames.vercel.app/?game=maple-run)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @nan_in_space (Claude Fable 5.2)
+   - **Description**: A Subway Surfers-style runner rebuilt with Fable 5.2 and open sourced. Upload any character image and play as that character; characters are rigged Gaussian splats made from one image with Viggle PINOC.
+   - **URL**: https://fablegames.vercel.app/?game=maple-run
+
+157. **[IGNITION 零界 格斗游戏 (IGNITION fighting game)](https://fablegames.vercel.app/?game=ignition-fighting-game)**
+   - **Category**: Action & Shooting | **Developer/Credit**: @s_shigel (Claude Fable 5.2)
+   - **Description**: A 2D fighting game with generated voices and sound, play logs and replays.
+   - **URL**: https://fablegames.vercel.app/?game=ignition-fighting-game
+
+158. **[Last Light 单个 HTML 文件里的 Godot 灯塔游戏 (Last Light — a Godot game in a single HTML file)](https://fablegames.vercel.app/?game=last-light-a-godot)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @davidpwalter (Claude Fable 5.2)
+   - **Description**: A Godot game packed into one HTML file: WebGPU rendering with a WebGL fallback, about a 10MB download, with the gdscript written right in the page. Fable 5.2 wrote the roughly 1,300-line file.
+   - **URL**: https://fablegames.vercel.app/?game=last-light-a-godot
+
+159. **[Reef Dive 珊瑚潜水 (Reef Dive)](https://fablegames.vercel.app/?game=reef-dive)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @boona11 (Claude Fable 5.2)
+   - **Description**: A three.js diving game the author handed to Fable 5.2 for one day to make it feel like a much bigger game.
+   - **URL**: https://fablegames.vercel.app/?game=reef-dive
+
+160. **[雪境 Snow Realm 3D 圣诞小镇 (Snow Realm — a 3D Christmas town)](https://fablegames.vercel.app/?game=snow-realm-a-3d)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @yanchuanlab (Claude Fable 5.2)
+   - **Description**: Fly a reindeer sleigh through a snowy valley under the aurora, watch a fireworks show, and send a wish as fireworks to a friend. Built in 12 days with Fable 5.2 and Gemini Neon.
+   - **URL**: https://fablegames.vercel.app/?game=snow-realm-a-3d
+
+161. **[Handful 岛屿之神 (Handful: Island God)](https://fablegames.vercel.app/?game=handful-island-god)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @_nilni (Claude Fable 5.2)
+   - **Description**: Play a god and guide the little dots to the light.
+   - **URL**: https://fablegames.vercel.app/?game=handful-island-god
+
+162. **[PaletteRider 骑车进名画 (PaletteRider — cycle through famous paintings)](https://fablegames.vercel.app/?game=paletterider-cycle-through)**
+   - **Category**: Racing & Speed | **Developer/Credit**: @Aashish_Tiwari_ (Claude Fable 5.2)
+   - **Description**: Ride a bicycle through cities from Klee's Castle and Sun and Van Gogh's Café Terrace at Night; the music was made by Fable 5.2 too.
+   - **URL**: https://fablegames.vercel.app/?game=paletterider-cycle-through
+
+163. **[13 号教室 Room 13 读悬疑故事学英语 (Room 13)](https://fablegames.vercel.app/?game=room-13)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @MartinaBuilds (Claude Fable 5.2)
+   - **Description**: An interactive game for learning English through mystery stories: double-click any word to look it up, translate sentences, then clear reading quizzes.
+   - **URL**: https://fablegames.vercel.app/?game=room-13
+
+164. **[GeoPin 每日地理钉图小游戏 (GeoPin — a daily geography game)](https://fablegames.vercel.app/?game=geopin-a-daily-geography)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @devteamdrew (Claude Fable 5.2)
+   - **Description**: Pin 10 cities and countries on the map every day, for up to 10,000 points. Built with Fable 5.2 and hosted on Netlify.
+   - **URL**: https://fablegames.vercel.app/?game=geopin-a-daily-geography
+
+165. **[Napoleon x Locke 骑飞马走完拿破仑的一生 (Napoleon x Locke)](https://fablegames.vercel.app/?game=napoleon-x-locke)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @lockeorca (Claude Fable 5.2)
+   - **Description**: Ride Napoleon's winged horse through Egypt, Italy, Paris and Saint Helena. Claim the crown, fly the roadster, pop the balloons.
+   - **URL**: https://fablegames.vercel.app/?game=napoleon-x-locke
+
+166. **[CRATEFALL 一次成型的 MMO (CRATEFALL — a brand-new MMO one-shot by Fable 5.2)](https://fablegames.vercel.app/?game=cratefall-a-brand-new)**
+   - **Category**: RPG & MOBA | **Developer/Credit**: @Raynos (Claude Fable 5.2)
+   - **Description**: A brand-new MMO that Fable 5.2 one-shot in about 18 hours, using 70 subagents and roughly 60 Fable plus 40 Opus agent-hours. Plays in the browser.
+   - **URL**: https://fablegames.vercel.app/?game=cratefall-a-brand-new
+
+167. **[Bistro School 经营法式小馆 (Bistro School)](https://fablegames.vercel.app/?game=bistro-school)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @WilliamZhu3541 (Claude Fable 5.2)
+   - **Description**: You own a one-Michelin-star French bistro. On a Friday night your staff bring you one problem at a time, and the goal is three stars. A 3D restaurant game.
+   - **URL**: https://fablegames.vercel.app/?game=bistro-school
+
+168. **[Great Wave 神奈川冲浪 (Great Wave)](https://fablegames.vercel.app/?game=great-wave)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @_nilni (Claude Fable 5.2)
+   - **Description**: Surf into Hokusai's Great Wave, row past the wind and thunder gods toward Mount Fuji.
+   - **URL**: https://fablegames.vercel.app/?game=great-wave
+
+169. **[Hello Jello 可以拖着玩的果冻 (Hello Jello — draggable jelly physics)](https://fablegames.vercel.app/?game=hello-jello-draggable-jelly)**
+   - **Category**: Casual & Relaxing | **Developer/Credit**: @photonstorm (Claude Fable 5.2)
+   - **Description**: A cute jelly physics toy: click and drag to stretch and fling a bunch of wobbly jellies.
+   - **URL**: https://fablegames.vercel.app/?game=hello-jello-draggable-jelly
+
+170. **[Go for Launch 从地球到月球驾驶舱 (Go for Launch)](https://fablegames.vercel.app/?game=go-for-launch)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @clockendbader (Claude Fable 5.2)
+   - **Description**: A full cockpit game from Earth to the Moon in one prompt: 1 h 18 min, about $30. Three difficulty levels, live gauges, mission control on the radio; every sound made in code.
+   - **URL**: https://fablegames.vercel.app/?game=go-for-launch
+
+171. **[INFALL 你就是黑洞 (INFALL — you are the black hole)](https://fablegames.vercel.app/?game=infall-you-are-the)**
+   - **Category**: Arcade Classics | **Developer/Credit**: @AugustCastilIo (Claude Fable 5.2)
+   - **Description**: The only instruction was "go crazy and blow my mind"; it went from idea to game in one shot.
+   - **URL**: https://fablegames.vercel.app/?game=infall-you-are-the
 
 ## Machine-Readable Resources & Developer Links
 - [Sitemap XML](https://fablegames.vercel.app/sitemap.xml): Machine-readable index of all homepage, game arena, and standalone files.

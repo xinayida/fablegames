@@ -420,194 +420,6 @@
         "gif": "assets/gifs/black-myth-wukong.gif"
     },
     {
-        "id": "black-myth-guanyu",
-        "slug": "black-myth-guan-yu",
-        "title": "黑神话 · 关羽",
-        "titleEn": "Black Myth: Guan Yu",
-        "category": "3A冒险",
-        "categoryEn": "3A Adventure",
-        "categoryId": "adventure",
-        "tags": [
-            "Claude Fable 5.2",
-            "AI制作",
-            "黑神话",
-            "关羽",
-            "武圣",
-            "三国",
-            "动作RPG",
-            "刀法",
-            "3D"
-        ],
-        "tagsEn": [
-            "Claude Fable 5.2",
-            "AI Crafted",
-            "Black Myth",
-            "Guan Yu",
-            "Action RPG",
-            "Soulslike",
-            "Martial Arts",
-            "God of War"
-        ],
-        "rating": 4.9,
-        "ratingCount": 42100,
-        "plays": "408.6K",
-        "playsNum": 408600,
-        "featured": true,
-        "hot": true,
-        "isNew": true,
-        "releaseDate": "2024-11-11",
-        "developer": "Claude Fable 5.2 Studio",
-        "developerEn": "Claude Fable 5.2 Studio",
-        "aiEngine": "Claude Fable 5.2",
-        "fileUrl": "https://ai-native-d9gyz4kr613a26c4f-1344763503.tcloudbaseapp.com/",
-        "originalUrl": "https://ai-native-d9gyz4kr613a26c4f-1344763503.tcloudbaseapp.com/",
-        "githubUrl": "https://github.com/xinayida/fablegames",
-        "cover": "assets/covers/black-myth-guanyu.webp",
-        "summary": "Claude Fable 5.2 制作的三国武圣关羽写实动作独立微游戏，手握青龙偃月刀，施展破风刀气与龙魂斩击！",
-        "summaryEn": "Hardcore 3D action web game crafted by Claude Fable 5.2 featuring martial saint Guan Yu.",
-        "description": "义薄云天，万夫莫敌！化身三国武圣关云长，在肃杀幽暗的战场中力斩强敌。挥舞青龙偃月重刀，破招反制，感受刀刀入肉的硬核动作打击感与气势磅礴的中华武术神韵！",
-        "descriptionEn": "The Martial Saint stands undefeated. Step into the armored boots of Guan Yu, the legendary Three Kingdoms general. Wield the Green Dragon Crescent Blade with visceral weight, sweeping cleaves, and counter-strikes.",
-        "features": [
-            "厚重写实的冷兵器打击碰撞反馈与刀锋火花特效",
-            "青龙刀气释放、蓄力斩与回身撩刀破防连技",
-            "沉浸式中式古风战役视听呈现"
-        ],
-        "featuresEn": [
-            "Visceral weapon weight, impact sparks and poise break mechanics",
-            "Green dragon blade chi slashes, charge attacks and sweeping parries",
-            "Immersive dark ancient Chinese martial atmosphere and soundscapes"
-        ],
-        "controls": [
-            {
-                "key": "W A S D",
-                "action": "步伐移动与跑位",
-                "actionEn": "Movement"
-            },
-            {
-                "key": "鼠标移动",
-                "action": "调整战场视角",
-                "actionEn": "Camera Orientation"
-            },
-            {
-                "key": "鼠标左键",
-                "action": "偃月刀轻击四段斩",
-                "actionEn": "Light Cleave Combo"
-            },
-            {
-                "key": "鼠标右键",
-                "action": "重刀破阵蓄力斩",
-                "actionEn": "Heavy Blade Strike"
-            },
-            {
-                "key": "空格 Space",
-                "action": "战术滑铲闪避",
-                "actionEn": "Dodge Roll"
-            },
-            {
-                "key": "Q / E / R",
-                "action": "释放武圣破军绝学",
-                "actionEn": "Martial Special Skills"
-            }
-        ],
-        "gif": "assets/gifs/black-myth-guanyu.gif"
-    },
-    {
-        "id": "lol-aram",
-        "slug": "lol-hextech-aram",
-        "title": "英雄联盟 · 海克斯大乱斗",
-        "titleEn": "League of Legends: Hextech ARAM",
-        "category": "角色扮演",
-        "categoryEn": "RPG & MOBA",
-        "categoryId": "rpg",
-        "tags": [
-            "Claude Fable 5.2",
-            "AI制作",
-            "LOL",
-            "英雄联盟",
-            "大乱斗",
-            "嚎哭深渊",
-            "海克斯",
-            "MOBA",
-            "极地乱斗"
-        ],
-        "tagsEn": [
-            "Claude Fable 5.2",
-            "AI Crafted",
-            "League of Legends",
-            "LOL",
-            "Hextech ARAM",
-            "Howling Abyss",
-            "MOBA"
-        ],
-        "rating": 4.9,
-        "ratingCount": 49500,
-        "plays": "489.3K",
-        "playsNum": 489300,
-        "featured": true,
-        "hot": true,
-        "isNew": true,
-        "releaseDate": "2024-11-11",
-        "developer": "Claude Fable 5.2 Studio",
-        "developerEn": "Claude Fable 5.2 Studio",
-        "aiEngine": "Claude Fable 5.2",
-        "fileUrl": "https://lol.hanyue.io/",
-        "originalUrl": "https://lol.hanyue.io/",
-        "githubUrl": "https://github.com/hanyue",
-        "cover": "assets/covers/lol-aram.webp",
-        "summary": "Claude Fable 5.2 制作的嚎哭深渊极地大乱斗！自选英雄、神话装备搭配、抽取海克斯强化符文，极速推塔！",
-        "summaryEn": "Howling Abyss Hextech ARAM on the icy bridge, 100% crafted & coded by Claude Fable 5.2.",
-        "description": "全网爆火的网页端《英雄联盟》同人复刻！在嚎哭深渊冰雪长桥上开启 5v5 爽快推塔对战。不仅完美还原 QWER 英雄核心技能与召唤师闪现雪球，更引入了自走棋式的海克斯强化符文三选一，无限火力极速 CD！",
-        "descriptionEn": "The beloved League of Legends ARAM mode recreated in the browser! Clash on the icy bridge of Howling Abyss. Features faithful champion kits (QWER + Summoner Spells), custom mythic shops, and augment drafting cards with ultra-fast cooldowns.",
-        "features": [
-            "丰富热门英雄自选：亚索、金克丝、劫、阿狸等经典招牌角色",
-            "海克斯强化符文抽卡系统，自由搭配独创流派",
-            "支持国服真人联机房间匹配与智能 AI 人机对决"
-        ],
-        "featuresEn": [
-            "Popular champion roster: Yasuo, Jinx, Zed, Ahri and more",
-            "RNG Hextech augment cards selection for creative build synergies",
-            "Multiplayer lobby matchmaking and offline AI bot skirmishes"
-        ],
-        "controls": [
-            {
-                "key": "鼠标右键",
-                "action": "移动至指定位置 / 攻击敌方单位",
-                "actionEn": "Move / Attack Unit"
-            },
-            {
-                "key": "鼠标左键",
-                "action": "选中单位 / 确认技能指示器释放",
-                "actionEn": "Select / Confirm Ability"
-            },
-            {
-                "key": "Q W E R",
-                "action": "释放英雄核心四个技能",
-                "actionEn": "Champion Abilities"
-            },
-            {
-                "key": "D / F 键",
-                "action": "召唤师技能 (闪现/雪球/疾跑)",
-                "actionEn": "Summoner Spells (Flash/Mark)"
-            },
-            {
-                "key": "P 键",
-                "action": "打开神话装备与海克斯商店",
-                "actionEn": "Open Item Shop"
-            },
-            {
-                "key": "Tab 键",
-                "action": "查看战绩 KDA 与双方出装",
-                "actionEn": "View Scoreboard / KDA"
-            },
-            {
-                "key": "1 ~ 7 键",
-                "action": "使用主动装备道具 (金身/药水)",
-                "actionEn": "Active Item Slots"
-            }
-        ],
-        "gif": "assets/gifs/lol-aram.gif"
-    },
-    {
         "id": "pelican-bike",
         "slug": "pelican-bike-cruise",
         "title": "鹈鹕骑单车 · 沿海追鱼",
@@ -3620,170 +3432,6 @@
         ]
     },
     {
-        "id": "evensong-souls",
-        "slug": "evensong-souls-like",
-        "title": "Evensong · 暮歌暗黑魂系地牢",
-        "titleEn": "Evensong: Souls-like Odyssey",
-        "category": "动作射击",
-        "categoryEn": "Action & Shooting",
-        "categoryId": "action",
-        "tags": [
-            "Claude Fable 5.2",
-            "魂系硬核",
-            "暗黑地牢",
-            "翻滚格挡",
-            "首领对决"
-        ],
-        "tagsEn": [
-            "Claude Fable 5.2",
-            "Souls-like",
-            "Hardcore Action",
-            "Parry",
-            "Kevin Ngo"
-        ],
-        "rating": 4.9,
-        "ratingCount": 31500,
-        "plays": "302.4K",
-        "playsNum": 302400,
-        "featured": true,
-        "hot": true,
-        "isNew": true,
-        "releaseDate": "2024-11-12",
-        "developer": "kevin_t_ngo (Claude Fable 5.2)",
-        "developerEn": "kevin_t_ngo (Claude Fable 5.2)",
-        "aiEngine": "Claude Fable 5.2",
-        "fileUrl": "https://evensong-phi.vercel.app/",
-        "originalUrl": "https://x.com/kevin_t_ngo/status/2120238844754923874",
-        "githubUrl": "https://x.com/kevin_t_ngo",
-        "cover": "assets/covers/evensong-souls.webp",
-        "gif": "assets/gifs/evensong-souls.gif",
-        "summary": "Kevin Ngo 倾力打磨的硬核魂系动作神作：点燃幽暗营火，精准弹反首领重击，在绝望中寻找破晓微光！",
-        "summaryEn": "Hardcore Souls-like action crafted by Kevin Ngo: kindle bonfires, master precise parries, and fell colossal bosses!",
-        "description": "具有纯正魂系血统的 3D 动作冒险游戏。拥有严苛的精力条（Stamina）管理、带有无敌帧的翻滚闪避、致命弹反处决与多阶段首领战，在残垣断壁与幽暗地牢中体验步步惊心的死斗。",
-        "descriptionEn": "A punishing 3D souls-like action challenge by Kevin Ngo via Claude Fable 5.2. Demands strict stamina discipline, iframe dodge rolls, high-risk parry counters, and multi-phase epic boss encounters.",
-        "features": [
-            "经典魂味营火存盘点与怪物刷新机制",
-            "精准判定窗口的盾反处决与断肢破韧系统",
-            "气势磅礴的多阶段守门首领 AI 动作模组",
-            "暗黑中世纪废墟与逼真火把动态光影"
-        ],
-        "featuresEn": [
-            "Authentic bonfire checkpoint mechanics and realm-reset loops",
-            "Strict timing-window parry ripostes and poise-breaking staggered hits",
-            "Formidable multi-phase guardian boss AI with deadly telegraphs",
-            "Atmospheric dark gothic ruin environments with dynamic torchlight"
-        ],
-        "controls": [
-            {
-                "key": "W A S D",
-                "action": "沉稳走位控制战斗距离",
-                "actionEn": "Combat Movement"
-            },
-            {
-                "key": "鼠标左键",
-                "action": "普通斩击与轻武器连招",
-                "actionEn": "Light Attack"
-            },
-            {
-                "key": "鼠标右键",
-                "action": "盾牌格挡或精准弹反",
-                "actionEn": "Block / Parry"
-            },
-            {
-                "key": "空格 Space",
-                "action": "翻滚闪避利用无敌帧化解重击",
-                "actionEn": "Dodge Roll"
-            },
-            {
-                "key": "R 键",
-                "action": "饮用原素瓶恢复生命值",
-                "actionEn": "Drink Estus Flask"
-            }
-        ]
-    },
-    {
-        "id": "gilt-and-gutter",
-        "slug": "gilt-and-gutter-noir",
-        "title": "Gilt & Gutter · 镀金与阴沟黑帮巷战",
-        "titleEn": "Gilt & Gutter Noir Action",
-        "category": "动作射击",
-        "categoryEn": "Action & Shooting",
-        "categoryId": "action",
-        "tags": [
-            "Claude Fable 5.2",
-            "黑色电影",
-            "硬派巷战",
-            "黑白光影",
-            "警匪对决"
-        ],
-        "tagsEn": [
-            "Claude Fable 5.2",
-            "Film Noir",
-            "Cover Shooter",
-            "Black and White",
-            "Kevin Ngo"
-        ],
-        "rating": 4.8,
-        "ratingCount": 22100,
-        "plays": "210.0K",
-        "playsNum": 210000,
-        "featured": false,
-        "hot": true,
-        "isNew": true,
-        "releaseDate": "2024-11-12",
-        "developer": "kevin_t_ngo (Claude Fable 5.2)",
-        "developerEn": "kevin_t_ngo (Claude Fable 5.2)",
-        "aiEngine": "Claude Fable 5.2",
-        "fileUrl": "https://gilt-and-gutter.vercel.app/",
-        "originalUrl": "https://x.com/kevin_t_ngo/status/2119900487688622171",
-        "githubUrl": "https://x.com/kevin_t_ngo",
-        "cover": "assets/covers/gilt-and-gutter.webp",
-        "gif": "assets/gifs/gilt-and-gutter.gif",
-        "summary": "1940 年代黑白诺瓦尔黑色电影风格：在雨夜迷离的罪恶小巷中，手持汤姆逊冲锋枪展开殊死对决！",
-        "summaryEn": "1940s vintage film noir crime drama: duel syndicate mobsters in rain-soaked back alleys with classic Tommy guns!",
-        "description": "Kevin Ngo 带来的高风格化黑色电影动作射击。黑白高对比度光影、被雨水打湿的反光沥青路面、路灯下的长长倒影，搭配爵士乐与雷雨声，为玩家带来身临其境的老式黑帮警匪大片体验。",
-        "descriptionEn": "A stylish film-noir cover shooter by Kevin Ngo using Fable 5.2. Immerses players in high-contrast monochrome cinematography, wet asphalt reflections, moody neon glows, and vintage Tommy gun firefights.",
-        "features": [
-            "老式黑色电影胶片颗粒感与高对比度光影滤镜",
-            "掩体射击系统：翻越垃圾桶与防火梯躲避弹雨",
-            "经典 1940 年代枪械：左轮手枪、泵动式猎枪与冲锋枪",
-            "忧郁醉人的爵士萨克斯与倾盆暴雨环境音效"
-        ],
-        "featuresEn": [
-            "Grainy 35mm film noir post-processing with high-contrast chiaroscuro",
-            "Dynamic cover mechanic: duck behind brick dumpsters and fire escapes",
-            "Period-accurate 1940s firearms: snubbies, pump shotguns, and Tommy guns",
-            "Melancholic jazz saxophone solos woven with driving rain foley"
-        ],
-        "controls": [
-            {
-                "key": "W A S D",
-                "action": "在阴暗巷道中谨慎穿行",
-                "actionEn": "Alley Movement"
-            },
-            {
-                "key": "鼠标左键",
-                "action": "扣动扳机射击黑帮歹徒",
-                "actionEn": "Shoot Weapon"
-            },
-            {
-                "key": "鼠标右键",
-                "action": "举枪精细瞄准",
-                "actionEn": "Aim Down Sights"
-            },
-            {
-                "key": "空格 Space",
-                "action": "滑入掩体避弹或翻越障碍",
-                "actionEn": "Take Cover / Vault"
-            },
-            {
-                "key": "R 键",
-                "action": "填装弹药弹鼓",
-                "actionEn": "Reload Drum"
-            }
-        ]
-    },
-    {
         "id": "lanternfall",
         "slug": "lanternfall-shadow-descent",
         "title": "LANTERNFALL · 提灯骤降暗影生存",
@@ -4049,24 +3697,26 @@
         "aiEngine": "Claude Fable 5.2",
         "fileUrl": "https://op7418.github.io/guizang-game-skill/",
         "originalUrl": "https://x.com/op7418/status/2120694045299327187",
-        "githubUrl": "https://x.com/op7418",
+        "githubUrl": "https://github.com/op7418/guizang-game-skill",
         "cover": "assets/covers/mist-mountain-gate.webp",
         "gif": "assets/gifs/mist-mountain-gate.gif",
-        "summary": "国内顶尖技术博主 op7418 耗费 45 亿 Token 打造：单 HTML 文件打包 30MB 完整国风硬核动作游戏，模型动作光影惊艳！",
-        "summaryEn": "Viral masterpiece by op7418 using 4.5B tokens: a full 30MB single-file 3D Wuxia action game with custom models and combat!",
-        "description": "这是中文互联网上关于 Fable 5.2 讨论度最高的里程碑神作之一。作者在一个下午通过 45 亿 Token 的持续生成，将全部国风 3D 角色模型、山门云海场景、招式动作动画与音效无压缩地打包进单份 30MB HTML 文件中，刀光剑影、凌波微步一气呵成。",
-        "descriptionEn": "One of the most praised community achievements by op7418 using Claude Fable 5.2. Generates an entire 30MB single-HTML 3D martial arts action game containing custom rigged meshes, fluid combat moves, and dramatic swordplay.",
+        "summary": "国内顶尖技术博主 op7418 耗费 4.5 亿 Token 与 6 小时打磨：单 HTML 文件打包 33MB 完整国风硬核动作游戏，模型动作光影惊艳！",
+        "summaryEn": "Viral masterpiece by op7418 using 450M tokens: a full 33MB single-file 3D Wuxia action game with custom models and combat!",
+        "description": "这是中文互联网上关于 Fable 5.2 讨论度最高的里程碑神作之一。作者在一个下午通过 4.5 亿 Token 的持续迭代与专业反馈（7轮调优、即梦生图、Tripo生成与骨骼绑定、Three.js自研渲染），将 5 个带骨骼 3D 角色、2 把武器、12 种道具、8 条配音与完整动作打击感打包进单份约 33MB HTML 中，刀光剑影、万剑归宗一气呵成。",
+        "descriptionEn": "One of the most praised community achievements by op7418 using Claude Fable 5.2. Iterated over 450M tokens and 6 hours into a 33MB self-contained single-HTML 3D martial arts action game with rigged meshes, fluid combat moves, Boss phases, and voice acting.",
         "features": [
-            "极罕见的单文件 30MB 完整嵌入式 3D 国风动作游戏架构",
-            "行云流水的武侠剑术连招、御剑飞天与破招击飞",
-            "气势磅礴的仙侠云海、青石山门与落叶飘零特效",
-            "国风古筝与琵琶激昂交织的战斗背景音乐"
+            "极罕见的单文件约 33MB 完整嵌入式 3D 国风动作游戏架构（断网亦可畅玩）",
+            "5个带骨骼3D角色、2把武器、12种场景道具与5种掉落物",
+            "三段连招、闪避、格挡、弹反、处决、饮药、御剑与全屏大招「万剑归宗」",
+            "具有二阶段狂暴与过场台词的 Boss 战，搭配 8 条真实声优配音",
+            "Three.js 自建分层雪景远山雾效、随风摇曳草地与水光青石台渲染"
         ],
         "featuresEn": [
-            "Historic 30MB self-contained single-file 3D browser action game architecture",
-            "Fluid martial arts sword stances, flying sword flourishes, and air-juggle combos",
-            "Breathtaking misty mountain gates with falling autumn leaves and cloud sea",
-            "Thunderous traditional guzheng and pipa combat music tracks"
+            "Historic 33MB self-contained single-file 3D browser action game architecture",
+            "5 rigged 3D characters, 2 weapons, 12 scene props, and 5 drop items",
+            "3-hit combos, dodge, parry, execution, potion drinking, flying swords, and 'Ten Thousand Swords' ultimate",
+            "Two-phase epic Boss battle with cinematic dialogue and 8 voice acting lines",
+            "Custom Three.js layered snow/fog distant mountains, dynamic wind-blown grass, and wet stone reflections"
         ],
         "controls": [
             {
@@ -4806,6 +4456,7572 @@
                 "key": "R 键",
                 "action": "重新摆满整整齐齐的椅子群",
                 "actionEn": "Reset Room"
+            }
+        ]
+    },
+    {
+        "id": "uno-com-escada-a",
+        "slug": "uno-com-escada-a-fiat-uno-with-a",
+        "title": "Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道",
+        "titleEn": "Uno com Escada: a Fiat Uno with a ladder on a race circuit",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "3D",
+            "ViktorKav"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "3D",
+            "ViktorKav"
+        ],
+        "rating": 4.9,
+        "ratingCount": 29816,
+        "plays": "269.0K",
+        "playsNum": 268956,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-18",
+        "developer": "@ViktorKav (Claude Fable 5.2)",
+        "developerEn": "@ViktorKav (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
+        "originalUrl": "https://x.com/ViktorKav/status/2122647483281015155",
+        "githubUrl": "https://github.com/viktorkav/uno-com-escada",
+        "cover": "assets/covers/uno-com-escada-a.webp",
+        "gif": "assets/gifs/uno-com-escada-a.gif",
+        "summary": "开着车顶绑梯子的 96 款 Uno Mille 跑赛道；一个 603 KB 的 HTML，没用引擎、3D 库和贴图，车、树林、天空和 1.0 发动机的声音全由代码生成",
+        "summaryEn": "Drive a 1996 Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file with no engine, 3D library or textures; the car, forest, sky and engine sound all come from code.",
+        "description": "《Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道》是由 @ViktorKav 使用 Claude Fable 5.2 制作的网页游戏。开着车顶绑梯子的 96 款 Uno Mille 跑赛道；一个 603 KB 的 HTML，没用引擎、3D 库和贴图，车、树林、天空和 1.0 发动机的声音全由代码生成",
+        "descriptionEn": "Uno com Escada: a Fiat Uno with a ladder on a race circuit is a browser game created by @ViktorKav with Claude Fable 5.2. Drive a 1996 Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file with no engine, 3D library or textures; the car, forest, sky and engine sound all come from code.",
+        "features": [
+            "由 @ViktorKav 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "开着车顶绑梯子的 96 款 Uno Mille 跑赛道；一个 603 KB 的 HTML，没用引擎、3D 库和贴图，车、树林、天空和 1.0 发动机的声音全由代码生成",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @ViktorKav with Claude Fable 5.2",
+            "Drive a 1996 Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file with no engine, 3D library or textures; the car, forest, sky and engine sound all come from code.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "emberwick-a-pixel-metroidvania",
+        "slug": "emberwick-a-pixel-metroidvania",
+        "title": "Emberwick 像素银河恶魔城",
+        "titleEn": "Emberwick — a pixel metroidvania",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "WebGL",
+            "像素风",
+            "程序化生成",
+            "银河恶魔城"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "WebGL",
+            "Pixel Art",
+            "Procedural",
+            "Metroidvania"
+        ],
+        "rating": 4.9,
+        "ratingCount": 20654,
+        "plays": "188.8K",
+        "playsNum": 188792,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-12-01",
+        "developer": "@xikhar (Claude Fable 5.2)",
+        "developerEn": "@xikhar (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://xikhar.github.io/emberwick-demo/",
+        "originalUrl": "https://x.com/xikhar/status/2127443467651747840",
+        "githubUrl": "https://x.com/xikhar",
+        "cover": "assets/covers/emberwick-a-pixel-metroidvania.webp",
+        "gif": "assets/gifs/emberwick-a-pixel-metroidvania.gif",
+        "summary": "一天做出的像素风银河恶魔城试玩版：浏览器里跑，没有游戏引擎、没有库、没有精灵图，全部程序化生成，用 WebGL2 实时逐像素渲染；Fable 5.2 + fal MCP",
+        "summaryEn": "A playable pixel metroidvania demo made in a day with Fable 5.2 and fal MCP. It runs in the browser with no game engine, no libraries and no sprites: everything is procedural and rendered as pixels in real time with WebGL2.",
+        "description": "《Emberwick 像素银河恶魔城》是由 @xikhar 使用 Claude Fable 5.2 制作的网页游戏。一天做出的像素风银河恶魔城试玩版：浏览器里跑，没有游戏引擎、没有库、没有精灵图，全部程序化生成，用 WebGL2 实时逐像素渲染；Fable 5.2 + fal MCP",
+        "descriptionEn": "Emberwick — a pixel metroidvania is a browser game created by @xikhar with Claude Fable 5.2. A playable pixel metroidvania demo made in a day with Fable 5.2 and fal MCP. It runs in the browser with no game engine, no libraries and no sprites: everything is procedural and rendered as pixels in real time with WebGL2.",
+        "features": [
+            "由 @xikhar 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一天做出的像素风银河恶魔城试玩版：浏览器里跑，没有游戏引擎、没有库、没有精灵图，全部程序化生成，用 WebGL2 实时逐像素渲染；Fable 5.2 + fal MCP",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @xikhar with Claude Fable 5.2",
+            "A playable pixel metroidvania demo made in a day with Fable 5.2 and fal MCP. It runs in the browser with no game engine, no libraries and no sprites: everything is procedural and rendered as pixels in real time with WebGL2.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "small-magic-wizard-sandbox",
+        "slug": "small-magic-wizard-sandbox",
+        "title": "Small Magic 巫师沙盒",
+        "titleEn": "Small Magic — wizard sandbox",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "物理引擎",
+            "开源",
+            "沙盒",
+            "BlendiByl"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "Physics",
+            "Open Source",
+            "Sandbox",
+            "BlendiByl"
+        ],
+        "rating": 4.9,
+        "ratingCount": 15755,
+        "plays": "145.9K",
+        "playsNum": 145924,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-14",
+        "developer": "@BlendiByl (Claude Fable 5.2)",
+        "developerEn": "@BlendiByl (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://patch.gg/play/blendi/small-magic",
+        "originalUrl": "https://x.com/BlendiByl/status/2121594536153718972",
+        "githubUrl": "https://x.com/BlendiByl",
+        "cover": "assets/covers/small-magic-wizard-sandbox.webp",
+        "gif": "assets/gifs/small-magic-wizard-sandbox.gif",
+        "summary": "一天做出的巫师沙盒：7 种法术、约 1800 块可破坏的物理碎片，零模型零贴图，开源",
+        "summaryEn": "Built in one day: 7 spells, about 1,800 destructible physics pieces, no models or textures, open source.",
+        "description": "《Small Magic 巫师沙盒》是由 @BlendiByl 使用 Claude Fable 5.2 制作的网页游戏。一天做出的巫师沙盒：7 种法术、约 1800 块可破坏的物理碎片，零模型零贴图，开源",
+        "descriptionEn": "Small Magic — wizard sandbox is a browser game created by @BlendiByl with Claude Fable 5.2. Built in one day: 7 spells, about 1,800 destructible physics pieces, no models or textures, open source.",
+        "features": [
+            "由 @BlendiByl 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一天做出的巫师沙盒：7 种法术、约 1800 块可破坏的物理碎片，零模型零贴图，开源",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @BlendiByl with Claude Fable 5.2",
+            "Built in one day: 7 spells, about 1,800 destructible physics pieces, no models or textures, open source.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "omw-a-castle-valley",
+        "slug": "omw-a-castle-valley-in-oil-brush-strokes",
+        "title": "omw 油画笔触的城堡山谷",
+        "titleEn": "omw: a castle valley in oil brush strokes",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "Three.js",
+            "像素风",
+            "__morse"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "Three.js",
+            "Pixel Art",
+            "__morse"
+        ],
+        "rating": 4.9,
+        "ratingCount": 14709,
+        "plays": "136.8K",
+        "playsNum": 136768,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-16",
+        "developer": "@__morse (Claude Fable 5.2)",
+        "developerEn": "@__morse (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://omw-game.kimaki.dev",
+        "originalUrl": "https://x.com/__morse/status/2122013410309153042",
+        "githubUrl": "https://github.com/remorses/castle-valley",
+        "cover": "assets/covers/omw-a-castle-valley.webp",
+        "gif": "assets/gifs/omw-a-castle-valley.gif",
+        "summary": "把 @de5imulate 那张「omw」像素画做成浏览器里能玩的 three.js 游戏，整个画面像油画笔触",
+        "summaryEn": "The \"omw\" pixel-art post by @de5imulate rebuilt as a playable three.js game in the browser, rendered like an oil painting.",
+        "description": "《omw 油画笔触的城堡山谷》是由 @__morse 使用 Claude Fable 5.2 制作的网页游戏。把 @de5imulate 那张「omw」像素画做成浏览器里能玩的 three.js 游戏，整个画面像油画笔触",
+        "descriptionEn": "omw: a castle valley in oil brush strokes is a browser game created by @__morse with Claude Fable 5.2. The \"omw\" pixel-art post by @de5imulate rebuilt as a playable three.js game in the browser, rendered like an oil painting.",
+        "features": [
+            "由 @__morse 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "把 @de5imulate 那张「omw」像素画做成浏览器里能玩的 three.js 游戏，整个画面像油画笔触",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @__morse with Claude Fable 5.2",
+            "The \"omw\" pixel-art post by @de5imulate rebuilt as a playable three.js game in the browser, rendered like an oil painting.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "serpent-s-sun-a",
+        "slug": "serpent-s-sun-a-huge-bronze-age-mmorpg",
+        "title": "Serpent's Sun 青铜时代大型网游世界",
+        "titleEn": "Serpent's Sun — a huge Bronze Age MMORPG world",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "MMO",
+            "Izkimar"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "MMO",
+            "Izkimar"
+        ],
+        "rating": 4.9,
+        "ratingCount": 11112,
+        "plays": "105.3K",
+        "playsNum": 105296,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-12-02",
+        "developer": "@Izkimar (Claude Fable 5.2)",
+        "developerEn": "@Izkimar (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.spawn.co/@izkimar/serpent-s-sun",
+        "originalUrl": "https://x.com/Izkimar/status/2127835103841681724",
+        "githubUrl": "https://x.com/Izkimar",
+        "cover": "assets/covers/serpent-s-sun-a.webp",
+        "gif": "assets/gifs/serpent-s-sun-a.gif",
+        "summary": "大到作者自己逛了 10 多个小时还没走完的 MMORPG：像晨风遇上野蛮人柯南，建在坠落星际文明废墟上的青铜时代世界，没有主线、没有引导，组队挑个方向就出发；Fable 5.2 + Spawn 做的，浏览器里能玩",
+        "summaryEn": "An MMORPG world so big its author has explored it for 10+ hours and barely scratched the surface: Morrowind meets Conan in a Bronze Age world built on a fallen star-age civilization, with no rails and no handholding. Built with Fable 5.2 + Spawn, playable in the browser.",
+        "description": "《Serpent's Sun 青铜时代大型网游世界》是由 @Izkimar 使用 Claude Fable 5.2 制作的网页游戏。大到作者自己逛了 10 多个小时还没走完的 MMORPG：像晨风遇上野蛮人柯南，建在坠落星际文明废墟上的青铜时代世界，没有主线、没有引导，组队挑个方向就出发；Fable 5.2 + Spawn 做的，浏览器里能玩",
+        "descriptionEn": "Serpent's Sun — a huge Bronze Age MMORPG world is a browser game created by @Izkimar with Claude Fable 5.2. An MMORPG world so big its author has explored it for 10+ hours and barely scratched the surface: Morrowind meets Conan in a Bronze Age world built on a fallen star-age civilization, with no rails and no handholding. Built with Fable 5.2 + Spawn, playable in the browser.",
+        "features": [
+            "由 @Izkimar 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "大到作者自己逛了 10 多个小时还没走完的 MMORPG：像晨风遇上野蛮人柯南，建在坠落星际文明废墟上的青铜时代世界，没有主线、没有引导，组队挑个方向就出发；Fable 5.2 + Spawn 做的，浏览器里能玩",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Izkimar with Claude Fable 5.2",
+            "An MMORPG world so big its author has explored it for 10+ hours and barely scratched the surface: Morrowind meets Conan in a Bronze Age world built on a fallen star-age civilization, with no rails and no handholding. Built with Fable 5.2 + Spawn, playable in the browser.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "tennis",
+        "slug": "tennis",
+        "title": "Tennis：让它放开做，结果是个 Pong",
+        "titleEn": "Tennis",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "photonstorm"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "photonstorm"
+        ],
+        "rating": 4.9,
+        "ratingCount": 10459,
+        "plays": "99.6K",
+        "playsNum": 99584,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@photonstorm (Claude Fable 5.2)",
+        "developerEn": "@photonstorm (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://tennis.sixfingerpunch.com/",
+        "originalUrl": "https://x.com/photonstorm/status/2120330010112434313",
+        "githubUrl": "https://x.com/photonstorm",
+        "cover": "assets/covers/tennis.webp",
+        "gif": "assets/gifs/tennis.gif",
+        "summary": "让它「放开做一个游戏」，看着只是个 Pong，玩起来才知道不止于此",
+        "summaryEn": "Asked to \"go wild\" making a game, it returned what looks like a Pong clone — until you play it.",
+        "description": "《Tennis：让它放开做，结果是个 Pong》是由 @photonstorm 使用 Claude Fable 5.2 制作的网页游戏。让它「放开做一个游戏」，看着只是个 Pong，玩起来才知道不止于此",
+        "descriptionEn": "Tennis is a browser game created by @photonstorm with Claude Fable 5.2. Asked to \"go wild\" making a game, it returned what looks like a Pong clone — until you play it.",
+        "features": [
+            "由 @photonstorm 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "让它「放开做一个游戏」，看着只是个 Pong，玩起来才知道不止于此",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @photonstorm with Claude Fable 5.2",
+            "Asked to \"go wild\" making a game, it returned what looks like a Pong clone — until you play it.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "brushwild-a-procedural-open",
+        "slug": "brushwild-a-procedural-open-world-rpg",
+        "title": "Brushwild 程序化开放世界 RPG",
+        "titleEn": "Brushwild: a procedural open-world RPG",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "像素风",
+            "开放世界",
+            "程序化生成",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "Pixel Art",
+            "Open World",
+            "Procedural",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.9,
+        "ratingCount": 9099,
+        "plays": "87.7K",
+        "playsNum": 87684,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-25",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kevintngo.github.io/procedural-rpg/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2125321244686029289",
+        "githubUrl": "https://github.com/kevintngo/procedural-rpg",
+        "cover": "assets/covers/brushwild-a-procedural-open.webp",
+        "gif": "assets/gifs/brushwild-a-procedural-open.gif",
+        "summary": "程序化生成的开放世界动作 RPG，整个游戏是一个约 300kB 的 HTML 文件，每个像素都由着色器画成钢笔加彩铅的手绘风；三种职业、技能树、装备、城镇和地牢，电脑和手机浏览器都能玩",
+        "summaryEn": "A procedural open-world action RPG in a single ~300kB HTML file. Every pixel is drawn by shaders in a pen and coloured-pencil style. Three classes, skill trees, loot, towns and dungeons, playable on desktop or phone.",
+        "description": "《Brushwild 程序化开放世界 RPG》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。程序化生成的开放世界动作 RPG，整个游戏是一个约 300kB 的 HTML 文件，每个像素都由着色器画成钢笔加彩铅的手绘风；三种职业、技能树、装备、城镇和地牢，电脑和手机浏览器都能玩",
+        "descriptionEn": "Brushwild: a procedural open-world RPG is a browser game created by @kevin_t_ngo with Claude Fable 5.2. A procedural open-world action RPG in a single ~300kB HTML file. Every pixel is drawn by shaders in a pen and coloured-pencil style. Three classes, skill trees, loot, towns and dungeons, playable on desktop or phone.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "程序化生成的开放世界动作 RPG，整个游戏是一个约 300kB 的 HTML 文件，每个像素都由着色器画成钢笔加彩铅的手绘风；三种职业、技能树、装备、城镇和地牢，电脑和手机浏览器都能玩",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "A procedural open-world action RPG in a single ~300kB HTML file. Every pixel is drawn by shaders in a pen and coloured-pencil style. Three classes, skill trees, loot, towns and dungeons, playable on desktop or phone.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "cinderwatch-a-tower-defense",
+        "slug": "cinderwatch-a-tower-defense-in-a-single-html",
+        "title": "Cinderwatch 单文件塔防",
+        "titleEn": "Cinderwatch: a tower defense in a single HTML file",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "3D",
+            "塔防",
+            "开源",
+            "单文件HTML"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "3D",
+            "Tower Defense",
+            "Open Source",
+            "Single HTML"
+        ],
+        "rating": 4.9,
+        "ratingCount": 8306,
+        "plays": "80.7K",
+        "playsNum": 80740,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-24",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kevintngo.github.io/cinderwatch/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2125119969109418333",
+        "githubUrl": "https://github.com/kevintngo/cinderwatch",
+        "cover": "assets/covers/cinderwatch-a-tower-defense.webp",
+        "gif": "assets/gifs/cinderwatch-a-tower-defense.gif",
+        "summary": "整个游戏只有一个 HTML 文件的 3D 等距视角塔防，内置 AI 指挥官可以自动布防，浏览器打开就能玩，已开源",
+        "summaryEn": "A 3D isometric tower defense that fits in one HTML file. A built-in AI commander can run the defense for you. Open source and playable in the browser.",
+        "description": "《Cinderwatch 单文件塔防》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。整个游戏只有一个 HTML 文件的 3D 等距视角塔防，内置 AI 指挥官可以自动布防，浏览器打开就能玩，已开源",
+        "descriptionEn": "Cinderwatch: a tower defense in a single HTML file is a browser game created by @kevin_t_ngo with Claude Fable 5.2. A 3D isometric tower defense that fits in one HTML file. A built-in AI commander can run the defense for you. Open source and playable in the browser.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "整个游戏只有一个 HTML 文件的 3D 等距视角塔防，内置 AI 指挥官可以自动布防，浏览器打开就能玩，已开源",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "A 3D isometric tower defense that fits in one HTML file. A built-in AI commander can run the defense for you. Open source and playable in the browser.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "8848-a-survival-game",
+        "slug": "8848-a-survival-game-on-everest",
+        "title": "8848 珠峰生存游戏",
+        "titleEn": "8848 — a survival game on Everest",
+        "category": "3A冒险",
+        "categoryEn": "3A Adventure",
+        "categoryId": "adventure",
+        "tags": [
+            "Claude Fable 5.2",
+            "3A冒险",
+            "生存",
+            "AravSrinivas"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "3A Adventure",
+            "Survival",
+            "AravSrinivas"
+        ],
+        "rating": 4.9,
+        "ratingCount": 7138,
+        "plays": "70.5K",
+        "playsNum": 70520,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-30",
+        "developer": "@AravSrinivas (Claude Fable 5.2)",
+        "developerEn": "@AravSrinivas (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://everest.pplx.app",
+        "originalUrl": "https://x.com/AravSrinivas/status/2126731322123227495",
+        "githubUrl": "https://x.com/AravSrinivas",
+        "cover": "assets/covers/8848-a-survival-game.webp",
+        "gif": "assets/gifs/8848-a-survival-game.gif",
+        "summary": "在珠穆朗玛峰上求生的浏览器游戏；Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1,160 美元",
+        "summaryEn": "A browser survival game set on Mount Everest, built by Perplexity in multi-agent mode with Fable 5.2 as the orchestrator and Gemini Neon subagents. Total cost was about $1,160.",
+        "description": "《8848 珠峰生存游戏》是由 @AravSrinivas 使用 Claude Fable 5.2 制作的网页游戏。在珠穆朗玛峰上求生的浏览器游戏；Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1,160 美元",
+        "descriptionEn": "8848 — a survival game on Everest is a browser game created by @AravSrinivas with Claude Fable 5.2. A browser survival game set on Mount Everest, built by Perplexity in multi-agent mode with Fable 5.2 as the orchestrator and Gemini Neon subagents. Total cost was about $1,160.",
+        "features": [
+            "由 @AravSrinivas 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "在珠穆朗玛峰上求生的浏览器游戏；Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1,160 美元",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @AravSrinivas with Claude Fable 5.2",
+            "A browser survival game set on Mount Everest, built by Perplexity in multi-agent mode with Fable 5.2 as the orchestrator and Gemini Neon subagents. Total cost was about $1,160.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "neon-coast-a-cop",
+        "slug": "neon-coast-a-cop-chase-racer-in-a",
+        "title": "Neon Coast 海滨小镇警匪追车",
+        "titleEn": "Neon Coast — a cop-chase racer in a seaside town",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "IndieRoom_"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "IndieRoom_"
+        ],
+        "rating": 4.8,
+        "ratingCount": 5502,
+        "plays": "56.2K",
+        "playsNum": 56212,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-12-09",
+        "developer": "@IndieRoom_ (Claude Fable 5.2)",
+        "developerEn": "@IndieRoom_ (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://meshy.land/g/neon-coast-diy57ugzvugx",
+        "originalUrl": "https://x.com/IndieRoom_/status/2127679719244181962",
+        "githubUrl": "https://x.com/IndieRoom_",
+        "cover": "assets/covers/neon-coast-a-cop.webp",
+        "gif": "assets/gifs/neon-coast-a-cop.gif",
+        "summary": "GTA 6 发售后做的警匪追车赛车：海滨小镇、12 辆车、警察在后面追、3 圈计时；用 Fable 5.2 和 Meshy Agent 做了约 10 小时、花 170 美元，没有手工建模",
+        "summaryEn": "A cop-chase racer made after GTA 6 came out: a seaside town, 12 cars, cops on your tail and 3 timed laps. Built with Fable 5.2 and Meshy Agent in about 10 hours for $170, with no hand modeling.",
+        "description": "《Neon Coast 海滨小镇警匪追车》是由 @IndieRoom_ 使用 Claude Fable 5.2 制作的网页游戏。GTA 6 发售后做的警匪追车赛车：海滨小镇、12 辆车、警察在后面追、3 圈计时；用 Fable 5.2 和 Meshy Agent 做了约 10 小时、花 170 美元，没有手工建模",
+        "descriptionEn": "Neon Coast — a cop-chase racer in a seaside town is a browser game created by @IndieRoom_ with Claude Fable 5.2. A cop-chase racer made after GTA 6 came out: a seaside town, 12 cars, cops on your tail and 3 timed laps. Built with Fable 5.2 and Meshy Agent in about 10 hours for $170, with no hand modeling.",
+        "features": [
+            "由 @IndieRoom_ 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "GTA 6 发售后做的警匪追车赛车：海滨小镇、12 辆车、警察在后面追、3 圈计时；用 Fable 5.2 和 Meshy Agent 做了约 10 小时、花 170 美元，没有手工建模",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @IndieRoom_ with Claude Fable 5.2",
+            "A cop-chase racer made after GTA 6 came out: a seaside town, 12 cars, cops on your tail and 3 timed laps. Built with Fable 5.2 and Meshy Agent in about 10 hours for $170, with no hand modeling.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "goku-four-star-road",
+        "slug": "goku-four-star-road",
+        "title": "Goku: Four-Star Road 悟空：四星之路",
+        "titleEn": "Goku: Four-Star Road",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "Three.js",
+            "aniketjart"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Three.js",
+            "aniketjart"
+        ],
+        "rating": 4.8,
+        "ratingCount": 4830,
+        "plays": "50.3K",
+        "playsNum": 50332,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-15",
+        "developer": "@aniketjart (Claude Fable 5.2)",
+        "developerEn": "@aniketjart (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
+        "originalUrl": "https://x.com/aniketjart/status/2121793239175119279",
+        "githubUrl": "https://x.com/aniketjart",
+        "cover": "assets/covers/goku-four-star-road.webp",
+        "gif": "assets/gifs/goku-four-star-road.gif",
+        "summary": "照着龙珠红缎带军篇做的同人动作游戏，three.js 写的，目前能玩前两张地图",
+        "summaryEn": "A fan action game based on Dragon Ball's Red Ribbon Army saga, built with three.js. A work in progress; the first two maps are playable.",
+        "description": "《Goku: Four-Star Road 悟空：四星之路》是由 @aniketjart 使用 Claude Fable 5.2 制作的网页游戏。照着龙珠红缎带军篇做的同人动作游戏，three.js 写的，目前能玩前两张地图",
+        "descriptionEn": "Goku: Four-Star Road is a browser game created by @aniketjart with Claude Fable 5.2. A fan action game based on Dragon Ball's Red Ribbon Army saga, built with three.js. A work in progress; the first two maps are playable.",
+        "features": [
+            "由 @aniketjart 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "照着龙珠红缎带军篇做的同人动作游戏，three.js 写的，目前能玩前两张地图",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @aniketjart with Claude Fable 5.2",
+            "A fan action game based on Dragon Ball's Red Ribbon Army saga, built with three.js. A work in progress; the first two maps are playable.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "vice-86-open-world",
+        "slug": "vice-86-open-world-driving-in-a-neon",
+        "title": "VICE '86 霓虹 1986 迈阿密开放世界驾驶",
+        "titleEn": "VICE '86: open-world driving in a neon 1986 Miami",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "Three.js",
+            "WebGL",
+            "开放世界",
+            "AravSrinivas"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Three.js",
+            "WebGL",
+            "Open World",
+            "AravSrinivas"
+        ],
+        "rating": 4.8,
+        "ratingCount": 4507,
+        "plays": "47.5K",
+        "playsNum": 47504,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-17",
+        "developer": "@AravSrinivas (Claude Fable 5.2)",
+        "developerEn": "@AravSrinivas (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://heat.pplx.app",
+        "originalUrl": "https://x.com/AravSrinivas/status/2122338465648103676",
+        "githubUrl": "https://x.com/AravSrinivas",
+        "cover": "assets/covers/vice-86-open-world.webp",
+        "gif": "assets/gifs/vice-86-open-world.gif",
+        "summary": "浏览器里跑的开放世界驾驶游戏，没用游戏引擎和 three.js，自己写的 WebGL2 渲染器，城市、车、雨和引擎声全是代码生成，约 6.3 万行 JavaScript",
+        "summaryEn": "An open-world driving game that runs in the browser. No game engine and no three.js: it has its own WebGL2 renderer, and the city, cars, rain and engine sounds are all generated by code, about 63,000 lines of JavaScript.",
+        "description": "《VICE '86 霓虹 1986 迈阿密开放世界驾驶》是由 @AravSrinivas 使用 Claude Fable 5.2 制作的网页游戏。浏览器里跑的开放世界驾驶游戏，没用游戏引擎和 three.js，自己写的 WebGL2 渲染器，城市、车、雨和引擎声全是代码生成，约 6.3 万行 JavaScript",
+        "descriptionEn": "VICE '86: open-world driving in a neon 1986 Miami is a browser game created by @AravSrinivas with Claude Fable 5.2. An open-world driving game that runs in the browser. No game engine and no three.js: it has its own WebGL2 renderer, and the city, cars, rain and engine sounds are all generated by code, about 63,000 lines of JavaScript.",
+        "features": [
+            "由 @AravSrinivas 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "浏览器里跑的开放世界驾驶游戏，没用游戏引擎和 three.js，自己写的 WebGL2 渲染器，城市、车、雨和引擎声全是代码生成，约 6.3 万行 JavaScript",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @AravSrinivas with Claude Fable 5.2",
+            "An open-world driving game that runs in the browser. No game engine and no three.js: it has its own WebGL2 renderer, and the city, cars, rain and engine sounds are all generated by code, about 63,000 lines of JavaScript.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "voidlight-depths-a-space",
+        "slug": "voidlight-depths-a-space-dungeon-crawler-in-one",
+        "title": "Voidlight Depths 太空地牢探险",
+        "titleEn": "Voidlight Depths — a space dungeon crawler in one HTML file",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.8,
+        "ratingCount": 4200,
+        "plays": "44.8K",
+        "playsNum": 44816,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-27",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kevintngo.github.io/voidlight/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2125982976483975534",
+        "githubUrl": "https://github.com/kevintngo/voidlight",
+        "cover": "assets/covers/voidlight-depths-a-space.webp",
+        "gif": "assets/gifs/voidlight-depths-a-space.gif",
+        "summary": "太空题材的地牢探险游戏，整个游戏是一个 164kB 的 HTML 文件，没有任何素材，贴图、模型和音效全由代码生成",
+        "summaryEn": "A space dungeon crawler that fits in a single 164 kB HTML file. No assets: every texture, model and sound is generated in code.",
+        "description": "《Voidlight Depths 太空地牢探险》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。太空题材的地牢探险游戏，整个游戏是一个 164kB 的 HTML 文件，没有任何素材，贴图、模型和音效全由代码生成",
+        "descriptionEn": "Voidlight Depths — a space dungeon crawler in one HTML file is a browser game created by @kevin_t_ngo with Claude Fable 5.2. A space dungeon crawler that fits in a single 164 kB HTML file. No assets: every texture, model and sound is generated in code.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "太空题材的地牢探险游戏，整个游戏是一个 164kB 的 HTML 文件，没有任何素材，贴图、模型和音效全由代码生成",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "A space dungeon crawler that fits in a single 164 kB HTML file. No assets: every texture, model and sound is generated in code.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "hollowcore-an-anime-bullet",
+        "slug": "hollowcore-an-anime-bullet-hell-shooter",
+        "title": "HOLLOWCORE 程序化关卡的动漫弹幕射击",
+        "titleEn": "HOLLOWCORE — an anime bullet-hell shooter",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "程序化生成",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "Procedural",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.8,
+        "ratingCount": 4014,
+        "plays": "43.2K",
+        "playsNum": 43192,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-12-07",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kevintngo.github.io/hollowcore/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2129620714445844975",
+        "githubUrl": "https://github.com/kevintngo/hollowcore",
+        "cover": "assets/covers/hollowcore-an-anime-bullet.webp",
+        "gif": "assets/gifs/hollowcore-an-anime-bullet.gif",
+        "summary": "用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩",
+        "summaryEn": "An anime bullet-hell shooter with procedural levels, made with fal and Fable 5.2. Every run is different; play it in the browser.",
+        "description": "《HOLLOWCORE 程序化关卡的动漫弹幕射击》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩",
+        "descriptionEn": "HOLLOWCORE — an anime bullet-hell shooter is a browser game created by @kevin_t_ngo with Claude Fable 5.2. An anime bullet-hell shooter with procedural levels, made with fal and Fable 5.2. Every run is different; play it in the browser.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "An anime bullet-hell shooter with procedural levels, made with fal and Fable 5.2. Every run is different; play it in the browser.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "little-city-a-hand",
+        "slug": "little-city-a-hand-drawn-city-builder",
+        "title": "Little City 手绘小城建造",
+        "titleEn": "Little City: a hand-drawn city builder",
+        "category": "3A冒险",
+        "categoryEn": "3A Adventure",
+        "categoryId": "adventure",
+        "tags": [
+            "Claude Fable 5.2",
+            "3A冒险",
+            "沙盒",
+            "sprezzyyy"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "3A Adventure",
+            "Sandbox",
+            "sprezzyyy"
+        ],
+        "rating": 4.8,
+        "ratingCount": 3765,
+        "plays": "41.0K",
+        "playsNum": 41008,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-25",
+        "developer": "@sprezzyyy (Claude Fable 5.2)",
+        "developerEn": "@sprezzyyy (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://littlecity.io",
+        "originalUrl": "https://x.com/sprezzyyy/status/2125321545665192054",
+        "githubUrl": "https://github.com/yaoderek/littlecity.io",
+        "cover": "assets/covers/little-city-a-hand.webp",
+        "gif": "assets/gifs/little-city-a-hand.gif",
+        "summary": "受 Townscaper 启发的沙盒造城游戏：放下几个方块，它们自己变成手绘风的小镇并活起来，浏览器打开就能玩",
+        "summaryEn": "A sandbox city builder inspired by Townscaper. Place a few blocks, watch them turn into a hand-drawn town, then watch it come to life. Plays in the browser.",
+        "description": "《Little City 手绘小城建造》是由 @sprezzyyy 使用 Claude Fable 5.2 制作的网页游戏。受 Townscaper 启发的沙盒造城游戏：放下几个方块，它们自己变成手绘风的小镇并活起来，浏览器打开就能玩",
+        "descriptionEn": "Little City: a hand-drawn city builder is a browser game created by @sprezzyyy with Claude Fable 5.2. A sandbox city builder inspired by Townscaper. Place a few blocks, watch them turn into a hand-drawn town, then watch it come to life. Plays in the browser.",
+        "features": [
+            "由 @sprezzyyy 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "受 Townscaper 启发的沙盒造城游戏：放下几个方块，它们自己变成手绘风的小镇并活起来，浏览器打开就能玩",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @sprezzyyy with Claude Fable 5.2",
+            "A sandbox city builder inspired by Townscaper. Place a few blocks, watch them turn into a hand-drawn town, then watch it come to life. Plays in the browser.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "gta-shenzhen",
+        "slug": "gta-shenzhen",
+        "title": "GTA Shenzhen GTA 版深圳全城",
+        "titleEn": "GTA Shenzhen",
+        "category": "3A冒险",
+        "categoryEn": "3A Adventure",
+        "categoryId": "adventure",
+        "tags": [
+            "Claude Fable 5.2",
+            "3A冒险",
+            "KinGao476942"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "3A Adventure",
+            "KinGao476942"
+        ],
+        "rating": 4.8,
+        "ratingCount": 3691,
+        "plays": "40.4K",
+        "playsNum": 40364,
+        "featured": false,
+        "hot": true,
+        "isNew": true,
+        "releaseDate": "2026-11-22",
+        "developer": "@KinGao476942 (Claude Fable 5.2)",
+        "developerEn": "@KinGao476942 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://gtashenzhen.com",
+        "originalUrl": "https://x.com/KinGao476942/status/2123967104601014521",
+        "githubUrl": "https://x.com/KinGao476942",
+        "cover": "assets/covers/gta-shenzhen.webp",
+        "gif": "assets/gifs/gta-shenzhen.gif",
+        "summary": "按 OSM 实景数据建出的深圳全城：8.3 万栋楼、6.2 万条路，能在天上飞、落地开车、搜地点导航，晚上还能开全城灯光秀；Fable 5.2 加 Tripo 做了三天",
+        "summaryEn": "The whole city of Shenzhen built from OpenStreetMap data: 83,182 buildings and 62,088 roads. Fly over it, land and drive a car, search for any place, and set off a city-wide light show at night. Made with Fable 5.2 and Tripo in three days.",
+        "description": "《GTA Shenzhen GTA 版深圳全城》是由 @KinGao476942 使用 Claude Fable 5.2 制作的网页游戏。按 OSM 实景数据建出的深圳全城：8.3 万栋楼、6.2 万条路，能在天上飞、落地开车、搜地点导航，晚上还能开全城灯光秀；Fable 5.2 加 Tripo 做了三天",
+        "descriptionEn": "GTA Shenzhen is a browser game created by @KinGao476942 with Claude Fable 5.2. The whole city of Shenzhen built from OpenStreetMap data: 83,182 buildings and 62,088 roads. Fly over it, land and drive a car, search for any place, and set off a city-wide light show at night. Made with Fable 5.2 and Tripo in three days.",
+        "features": [
+            "由 @KinGao476942 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "按 OSM 实景数据建出的深圳全城：8.3 万栋楼、6.2 万条路，能在天上飞、落地开车、搜地点导航，晚上还能开全城灯光秀；Fable 5.2 加 Tripo 做了三天",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @KinGao476942 with Claude Fable 5.2",
+            "The whole city of Shenzhen built from OpenStreetMap data: 83,182 buildings and 62,088 roads. Fly over it, land and drive a car, search for any place, and set off a city-wide light show at night. Made with Fable 5.2 and Tripo in three days.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "ramayana-the-sacred-fires",
+        "slug": "ramayana-the-sacred-fires",
+        "title": "Ramayana: The Sacred Fires 罗摩衍那动作冒险",
+        "titleEn": "Ramayana: The Sacred Fires",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "Thaxnay"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "Thaxnay"
+        ],
+        "rating": 4.8,
+        "ratingCount": 3589,
+        "plays": "39.5K",
+        "playsNum": 39468,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-23",
+        "developer": "@Thaxnay (Claude Fable 5.2)",
+        "developerEn": "@Thaxnay (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://thaxnay.com/ramayana/",
+        "originalUrl": "https://x.com/Thaxnay/status/2124574054296219939",
+        "githubUrl": "https://x.com/Thaxnay",
+        "cover": "assets/covers/ramayana-the-sacred-fires.webp",
+        "gif": "assets/gifs/ramayana-the-sacred-fires.gif",
+        "summary": "扮演罗摩在开阔山谷里守护修行的仙人、找隐藏彩蛋的第三人称动作游戏，电脑和手机浏览器都能玩",
+        "summaryEn": "A third-person action-adventure where you play as Rama, cross an open valley, protect the sages and find secrets. Runs in the browser on desktop and mobile.",
+        "description": "《Ramayana: The Sacred Fires 罗摩衍那动作冒险》是由 @Thaxnay 使用 Claude Fable 5.2 制作的网页游戏。扮演罗摩在开阔山谷里守护修行的仙人、找隐藏彩蛋的第三人称动作游戏，电脑和手机浏览器都能玩",
+        "descriptionEn": "Ramayana: The Sacred Fires is a browser game created by @Thaxnay with Claude Fable 5.2. A third-person action-adventure where you play as Rama, cross an open valley, protect the sages and find secrets. Runs in the browser on desktop and mobile.",
+        "features": [
+            "由 @Thaxnay 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "扮演罗摩在开阔山谷里守护修行的仙人、找隐藏彩蛋的第三人称动作游戏，电脑和手机浏览器都能玩",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Thaxnay with Claude Fable 5.2",
+            "A third-person action-adventure where you play as Rama, cross an open valley, protect the sages and find secrets. Runs in the browser on desktop and mobile.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "red-clay-chase-a",
+        "slug": "red-clay-chase-a-police-chase-on-red",
+        "title": "Red Clay Chase 红土路上的警匪追车",
+        "titleEn": "Red Clay Chase: a police chase on red dirt roads",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "noclipepe"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "noclipepe"
+        ],
+        "rating": 4.8,
+        "ratingCount": 3224,
+        "plays": "36.3K",
+        "playsNum": 36276,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-25",
+        "developer": "@noclipepe (Claude Fable 5.2)",
+        "developerEn": "@noclipepe (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://noclipepe.pages.dev/chase",
+        "originalUrl": "https://x.com/noclipepe/status/2124805085393813586",
+        "githubUrl": "https://github.com/noclipepe/red-clay-chase",
+        "cover": "assets/covers/red-clay-chase-a.webp",
+        "gif": "assets/gifs/red-clay-chase-a.gif",
+        "summary": "GTA 式的浏览器警匪追车：开车在红土路上被警察追，没用游戏引擎，也没用任何素材；作者说 Fable 5.2 花了 2.5 小时、115 美元",
+        "summaryEn": "A GTA-style police chase that plays in the browser. No game engine and zero assets. The author says Fable 5.2 spent 2.5 hours and $115 on it.",
+        "description": "《Red Clay Chase 红土路上的警匪追车》是由 @noclipepe 使用 Claude Fable 5.2 制作的网页游戏。GTA 式的浏览器警匪追车：开车在红土路上被警察追，没用游戏引擎，也没用任何素材；作者说 Fable 5.2 花了 2.5 小时、115 美元",
+        "descriptionEn": "Red Clay Chase: a police chase on red dirt roads is a browser game created by @noclipepe with Claude Fable 5.2. A GTA-style police chase that plays in the browser. No game engine and zero assets. The author says Fable 5.2 spent 2.5 hours and $115 on it.",
+        "features": [
+            "由 @noclipepe 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "GTA 式的浏览器警匪追车：开车在红土路上被警察追，没用游戏引擎，也没用任何素材；作者说 Fable 5.2 花了 2.5 小时、115 美元",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @noclipepe with Claude Fable 5.2",
+            "A GTA-style police chase that plays in the browser. No game engine and zero assets. The author says Fable 5.2 spent 2.5 hours and $115 on it.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "solar-a-tiny-solar",
+        "slug": "solar-a-tiny-solar-system-you-can-fly",
+        "title": "Solar 可以飞来飞去的迷你太阳系",
+        "titleEn": "Solar: a tiny solar system you can fly around",
+        "category": "3A冒险",
+        "categoryEn": "3A Adventure",
+        "categoryId": "adventure",
+        "tags": [
+            "Claude Fable 5.2",
+            "3A冒险",
+            "开源",
+            "BlendiByl"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "3A Adventure",
+            "Open Source",
+            "BlendiByl"
+        ],
+        "rating": 4.8,
+        "ratingCount": 3016,
+        "plays": "34.5K",
+        "playsNum": 34456,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-17",
+        "developer": "@BlendiByl (Claude Fable 5.2)",
+        "developerEn": "@BlendiByl (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://patch.gg/play/blendi/solar",
+        "originalUrl": "https://x.com/BlendiByl/status/2122673770607591855",
+        "githubUrl": "https://x.com/BlendiByl",
+        "cover": "assets/covers/solar-a-tiny-solar.webp",
+        "gif": "assets/gifs/solar-a-tiny-solar.gif",
+        "summary": "受《星际拓荒》启发：真实轨道和引力，行星之间一路连续飞行，星球全由代码画出；开源",
+        "summaryEn": "Inspired by Outer Wilds: real orbits and gravity, unbroken flights between planets, and every world drawn by code. Open source.",
+        "description": "《Solar 可以飞来飞去的迷你太阳系》是由 @BlendiByl 使用 Claude Fable 5.2 制作的网页游戏。受《星际拓荒》启发：真实轨道和引力，行星之间一路连续飞行，星球全由代码画出；开源",
+        "descriptionEn": "Solar: a tiny solar system you can fly around is a browser game created by @BlendiByl with Claude Fable 5.2. Inspired by Outer Wilds: real orbits and gravity, unbroken flights between planets, and every world drawn by code. Open source.",
+        "features": [
+            "由 @BlendiByl 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "受《星际拓荒》启发：真实轨道和引力，行星之间一路连续飞行，星球全由代码画出；开源",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @BlendiByl with Claude Fable 5.2",
+            "Inspired by Outer Wilds: real orbits and gravity, unbroken flights between planets, and every world drawn by code. Open source.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "coloured-pencil",
+        "slug": "coloured-pencil",
+        "title": "Coloured Pencil 彩铅风游戏",
+        "titleEn": "Coloured Pencil",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "开源",
+            "BlendiByl"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "Open Source",
+            "BlendiByl"
+        ],
+        "rating": 4.8,
+        "ratingCount": 2910,
+        "plays": "33.5K",
+        "playsNum": 33532,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@BlendiByl (Claude Fable 5.2)",
+        "developerEn": "@BlendiByl (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://patch.gg/blendi/coloured-pencil",
+        "originalUrl": "https://x.com/BlendiByl/status/2121130385723789637",
+        "githubUrl": "https://x.com/BlendiByl",
+        "cover": "assets/covers/coloured-pencil.webp",
+        "gif": "assets/gifs/coloured-pencil.gif",
+        "summary": "彩色铅笔质感的小镇游戏片段，所有着色和整个小镇都是代码；开源",
+        "summaryEn": "A colored-pencil game slice; every surface's shading and the whole town are code. Open source.",
+        "description": "《Coloured Pencil 彩铅风游戏》是由 @BlendiByl 使用 Claude Fable 5.2 制作的网页游戏。彩色铅笔质感的小镇游戏片段，所有着色和整个小镇都是代码；开源",
+        "descriptionEn": "Coloured Pencil is a browser game created by @BlendiByl with Claude Fable 5.2. A colored-pencil game slice; every surface's shading and the whole town are code. Open source.",
+        "features": [
+            "由 @BlendiByl 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "彩色铅笔质感的小镇游戏片段，所有着色和整个小镇都是代码；开源",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @BlendiByl with Claude Fable 5.2",
+            "A colored-pencil game slice; every surface's shading and the whole town are code. Open source.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "ebb-a-shapeshifting-water",
+        "slug": "ebb-a-shapeshifting-water-platformer",
+        "title": "EBB 变形水滴物理平台解谜",
+        "titleEn": "EBB — a shapeshifting water platformer",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "程序化生成",
+            "物理引擎",
+            "解谜",
+            "Rubzem"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "Procedural",
+            "Physics",
+            "Puzzle",
+            "Rubzem"
+        ],
+        "rating": 4.8,
+        "ratingCount": 2690,
+        "plays": "31.6K",
+        "playsNum": 31600,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-22",
+        "developer": "@Rubzem (Claude Fable 5.2)",
+        "developerEn": "@Rubzem (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://tesana.com/game/ebb",
+        "originalUrl": "https://x.com/Rubzem/status/2124142554371502140",
+        "githubUrl": "https://x.com/Rubzem",
+        "cover": "assets/covers/ebb-a-shapeshifting-water.webp",
+        "gif": "assets/gifs/ebb-a-shapeshifting-water.gif",
+        "summary": "扮演一团能融化、结冰、飘起来的水去解谜的物理平台游戏；全程序化生成，只有 190 KB，一小时做完",
+        "summaryEn": "A physics platformer where you play as water that melts, freezes and floats to solve puzzles. Entirely procedural, 190 KB, built in one hour.",
+        "description": "《EBB 变形水滴物理平台解谜》是由 @Rubzem 使用 Claude Fable 5.2 制作的网页游戏。扮演一团能融化、结冰、飘起来的水去解谜的物理平台游戏；全程序化生成，只有 190 KB，一小时做完",
+        "descriptionEn": "EBB — a shapeshifting water platformer is a browser game created by @Rubzem with Claude Fable 5.2. A physics platformer where you play as water that melts, freezes and floats to solve puzzles. Entirely procedural, 190 KB, built in one hour.",
+        "features": [
+            "由 @Rubzem 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "扮演一团能融化、结冰、飘起来的水去解谜的物理平台游戏；全程序化生成，只有 190 KB，一小时做完",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Rubzem with Claude Fable 5.2",
+            "A physics platformer where you play as water that melts, freezes and floats to solve puzzles. Entirely procedural, 190 KB, built in one hour.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "aphelion-station-a-quake",
+        "slug": "aphelion-station-a-quake-3-inspired-arena-shooter",
+        "title": "Aphelion Station 空间站竞技场射击",
+        "titleEn": "Aphelion Station — a Quake 3-inspired arena shooter",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "AravSrinivas"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "AravSrinivas"
+        ],
+        "rating": 4.8,
+        "ratingCount": 2690,
+        "plays": "31.6K",
+        "playsNum": 31600,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-01",
+        "developer": "@AravSrinivas (Claude Fable 5.2)",
+        "developerEn": "@AravSrinivas (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://aphelion.pplx.app",
+        "originalUrl": "https://x.com/AravSrinivas/status/2127435993674641499",
+        "githubUrl": "https://x.com/AravSrinivas",
+        "cover": "assets/covers/aphelion-station-a-quake.webp",
+        "gif": "assets/gifs/aphelion-station-a-quake.gif",
+        "summary": "受 Quake 3 启发的浏览器竞技场射击：在空间站里一路打到露天甲板，四种能量武器；等离子弹、轨道炮光束、火箭尾焰、闪电和弹痕都是实时着色器。Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1240 美元",
+        "summaryEn": "A browser arena shooter: fight armed guards through a space station and out onto its open decks with four energy weapons. Plasma bolts, a rail beam, rocket trails, arc lightning and glowing scorch marks are all real-time shaders. Built on Perplexity in multi-agent mode with Fable 5.2 as orchestrator and Gemini Neon subagents, for about $1240.",
+        "description": "《Aphelion Station 空间站竞技场射击》是由 @AravSrinivas 使用 Claude Fable 5.2 制作的网页游戏。受 Quake 3 启发的浏览器竞技场射击：在空间站里一路打到露天甲板，四种能量武器；等离子弹、轨道炮光束、火箭尾焰、闪电和弹痕都是实时着色器。Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1240 美元",
+        "descriptionEn": "Aphelion Station — a Quake 3-inspired arena shooter is a browser game created by @AravSrinivas with Claude Fable 5.2. A browser arena shooter: fight armed guards through a space station and out onto its open decks with four energy weapons. Plasma bolts, a rail beam, rocket trails, arc lightning and glowing scorch marks are all real-time shaders. Built on Perplexity in multi-agent mode with Fable 5.2 as orchestrator and Gemini Neon subagents, for about $1240.",
+        "features": [
+            "由 @AravSrinivas 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "受 Quake 3 启发的浏览器竞技场射击：在空间站里一路打到露天甲板，四种能量武器；等离子弹、轨道炮光束、火箭尾焰、闪电和弹痕都是实时着色器。Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1240 美元",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @AravSrinivas with Claude Fable 5.2",
+            "A browser arena shooter: fight armed guards through a space station and out onto its open decks with four energy weapons. Plasma bolts, a rail beam, rocket trails, arc lightning and glowing scorch marks are all real-time shaders. Built on Perplexity in multi-agent mode with Fable 5.2 as orchestrator and Gemini Neon subagents, for about $1240.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "patchwork-quilt",
+        "slug": "patchwork-quilt",
+        "title": "Patchwork Quilt 拼布定格风",
+        "titleEn": "Patchwork Quilt",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "开源",
+            "BlendiByl"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "Open Source",
+            "BlendiByl"
+        ],
+        "rating": 4.8,
+        "ratingCount": 2587,
+        "plays": "30.7K",
+        "playsNum": 30704,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-12",
+        "developer": "@BlendiByl (Claude Fable 5.2)",
+        "developerEn": "@BlendiByl (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://patch.gg/blendi/patchwork-quilt",
+        "originalUrl": "https://x.com/BlendiByl/status/2120746541636047347",
+        "githubUrl": "https://x.com/BlendiByl",
+        "cover": "assets/covers/patchwork-quilt.webp",
+        "gif": "assets/gifs/patchwork-quilt.gif",
+        "summary": "整张地图都是代码；开源",
+        "summaryEn": "A patchwork, stop-motion style game slice. The whole map is code. Open source.",
+        "description": "《Patchwork Quilt 拼布定格风》是由 @BlendiByl 使用 Claude Fable 5.2 制作的网页游戏。整张地图都是代码；开源",
+        "descriptionEn": "Patchwork Quilt is a browser game created by @BlendiByl with Claude Fable 5.2. A patchwork, stop-motion style game slice. The whole map is code. Open source.",
+        "features": [
+            "由 @BlendiByl 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "整张地图都是代码；开源",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @BlendiByl with Claude Fable 5.2",
+            "A patchwork, stop-motion style game slice. The whole map is code. Open source.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "the-last-lantern-a",
+        "slug": "the-last-lantern-a-tower-defense-game-in",
+        "title": "The Last Lantern 90 年代卡通风塔防",
+        "titleEn": "The Last Lantern — a tower defense game in 90s cartoon style",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "塔防",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Tower Defense",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.8,
+        "ratingCount": 2507,
+        "plays": "30.0K",
+        "playsNum": 30004,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-03",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kevintngo.github.io/last-lantern/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2128480691809890782",
+        "githubUrl": "https://github.com/kevintngo/last-lantern",
+        "cover": "assets/covers/the-last-lantern-a.webp",
+        "gif": "assets/gifs/the-last-lantern-a.gif",
+        "summary": "画风像 90 年代动画片的塔防游戏，浏览器里能玩；fal + Fable 5.2 做的，仓库里公开了提示词",
+        "summaryEn": "A tower defense game that looks like a 90s cartoon, playable in the browser. Made with fal and Fable 5.2; the prompt is published in the repo.",
+        "description": "《The Last Lantern 90 年代卡通风塔防》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。画风像 90 年代动画片的塔防游戏，浏览器里能玩；fal + Fable 5.2 做的，仓库里公开了提示词",
+        "descriptionEn": "The Last Lantern — a tower defense game in 90s cartoon style is a browser game created by @kevin_t_ngo with Claude Fable 5.2. A tower defense game that looks like a 90s cartoon, playable in the browser. Made with fal and Fable 5.2; the prompt is published in the repo.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "画风像 90 年代动画片的塔防游戏，浏览器里能玩；fal + Fable 5.2 做的，仓库里公开了提示词",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "A tower defense game that looks like a 90s cartoon, playable in the browser. Made with fal and Fable 5.2; the prompt is published in the repo.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "siege-wing-a-helicopter",
+        "slug": "siege-wing-a-helicopter-in-a-medieval-war",
+        "title": "Siege Wing 直升机攻城",
+        "titleEn": "Siege Wing — a helicopter in a medieval war",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "builderjaydub"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "builderjaydub"
+        ],
+        "rating": 4.8,
+        "ratingCount": 2293,
+        "plays": "28.1K",
+        "playsNum": 28128,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-14",
+        "developer": "@builderjaydub (Claude Fable 5.2)",
+        "developerEn": "@builderjaydub (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://bannerfall.itch.io/siege-wing",
+        "originalUrl": "https://x.com/builderjaydub/status/2120223731520040966",
+        "githubUrl": "https://x.com/builderjaydub",
+        "cover": "assets/covers/siege-wing-a-helicopter.webp",
+        "gif": "assets/gifs/siege-wing-a-helicopter.gif",
+        "summary": "开直升机打中世纪战争：火炮、火箭、导弹三种武器，躲罗马弩炮、拆城堡",
+        "summaryEn": "Fly a chopper with cannon, rockets and missiles, dodge Roman ballistae and bring down the castle.",
+        "description": "《Siege Wing 直升机攻城》是由 @builderjaydub 使用 Claude Fable 5.2 制作的网页游戏。开直升机打中世纪战争：火炮、火箭、导弹三种武器，躲罗马弩炮、拆城堡",
+        "descriptionEn": "Siege Wing — a helicopter in a medieval war is a browser game created by @builderjaydub with Claude Fable 5.2. Fly a chopper with cannon, rockets and missiles, dodge Roman ballistae and bring down the castle.",
+        "features": [
+            "由 @builderjaydub 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "开直升机打中世纪战争：火炮、火箭、导弹三种武器，躲罗马弩炮、拆城堡",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @builderjaydub with Claude Fable 5.2",
+            "Fly a chopper with cannon, rockets and missiles, dodge Roman ballistae and bring down the castle.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "snowdrift-a-high-speed",
+        "slug": "snowdrift-a-high-speed-drifting-game",
+        "title": "Snowdrift 高速漂移赛车",
+        "titleEn": "Snowdrift — a high-speed drifting game",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "漂移",
+            "ExponentLabs_"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Drift",
+            "ExponentLabs_"
+        ],
+        "rating": 4.8,
+        "ratingCount": 2238,
+        "plays": "27.7K",
+        "playsNum": 27652,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-02",
+        "developer": "@ExponentLabs_ (Claude Fable 5.2)",
+        "developerEn": "@ExponentLabs_ (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://benchmarks.zzz.link/drifting-game/2026-11-30/",
+        "originalUrl": "https://x.com/ExponentLabs_/status/2127326828301894088",
+        "githubUrl": "https://x.com/ExponentLabs_",
+        "cover": "assets/covers/snowdrift-a-high-speed.webp",
+        "gif": "assets/gifs/snowdrift-a-high-speed.gif",
+        "summary": "雪地赛道上的高速赛车漂移游戏，电脑和手机浏览器都能玩；Claude Code + Fable 5.2 做的",
+        "summaryEn": "A high-speed racing and drifting game on snowy tracks that runs in desktop and mobile browsers. Built with Claude Code and Fable 5.2.",
+        "description": "《Snowdrift 高速漂移赛车》是由 @ExponentLabs_ 使用 Claude Fable 5.2 制作的网页游戏。雪地赛道上的高速赛车漂移游戏，电脑和手机浏览器都能玩；Claude Code + Fable 5.2 做的",
+        "descriptionEn": "Snowdrift — a high-speed drifting game is a browser game created by @ExponentLabs_ with Claude Fable 5.2. A high-speed racing and drifting game on snowy tracks that runs in desktop and mobile browsers. Built with Claude Code and Fable 5.2.",
+        "features": [
+            "由 @ExponentLabs_ 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "雪地赛道上的高速赛车漂移游戏，电脑和手机浏览器都能玩；Claude Code + Fable 5.2 做的",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @ExponentLabs_ with Claude Fable 5.2",
+            "A high-speed racing and drifting game on snowy tracks that runs in desktop and mobile browsers. Built with Claude Code and Fable 5.2.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "blight-a-soulslike-boss",
+        "slug": "blight-a-soulslike-boss-fight-demo",
+        "title": "BLIGHT 魂系 Boss 战试玩",
+        "titleEn": "BLIGHT — a soulslike boss fight demo",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "Three.js",
+            "xikhar"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "Three.js",
+            "xikhar"
+        ],
+        "rating": 4.8,
+        "ratingCount": 2126,
+        "plays": "26.7K",
+        "playsNum": 26672,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-08",
+        "developer": "@xikhar (Claude Fable 5.2)",
+        "developerEn": "@xikhar (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://xikhar.github.io/blight",
+        "originalUrl": "https://x.com/xikhar/status/2130128573747036616",
+        "githubUrl": "https://x.com/xikhar",
+        "cover": "assets/covers/blight-a-soulslike-boss.webp",
+        "gif": "assets/gifs/blight-a-soulslike-boss.gif",
+        "summary": "浏览器里用 Three.js 跑的魂系动作游戏试玩：素材用 Tripo H3.5 等模型生成，角色的骨骼绑定和动画是 Fable 5.2 在 Blender 里做的",
+        "summaryEn": "A soulslike action demo that runs in the browser on Three.js. The assets came from Tripo H3.5 and other models on fal, and Fable 5.2 rigged and animated the characters in Blender.",
+        "description": "《BLIGHT 魂系 Boss 战试玩》是由 @xikhar 使用 Claude Fable 5.2 制作的网页游戏。浏览器里用 Three.js 跑的魂系动作游戏试玩：素材用 Tripo H3.5 等模型生成，角色的骨骼绑定和动画是 Fable 5.2 在 Blender 里做的",
+        "descriptionEn": "BLIGHT — a soulslike boss fight demo is a browser game created by @xikhar with Claude Fable 5.2. A soulslike action demo that runs in the browser on Three.js. The assets came from Tripo H3.5 and other models on fal, and Fable 5.2 rigged and animated the characters in Blender.",
+        "features": [
+            "由 @xikhar 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "浏览器里用 Three.js 跑的魂系动作游戏试玩：素材用 Tripo H3.5 等模型生成，角色的骨骼绑定和动画是 Fable 5.2 在 Blender 里做的",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @xikhar with Claude Fable 5.2",
+            "A soulslike action demo that runs in the browser on Three.js. The assets came from Tripo H3.5 and other models on fal, and Fable 5.2 rigged and animated the characters in Blender.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "dawnlings-tilt-the-valley",
+        "slug": "dawnlings-tilt-the-valley-roll-the-blobs",
+        "title": "Dawnlings 倾斜山谷滚团子",
+        "titleEn": "Dawnlings — tilt the valley, roll the blobs",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.8,
+        "ratingCount": 2011,
+        "plays": "25.7K",
+        "playsNum": 25664,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-18",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kengoworks.itch.io/dawnlings",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2122969346935017497",
+        "githubUrl": "https://x.com/kevin_t_ngo",
+        "cover": "assets/covers/dawnlings-tilt-the-valley.webp",
+        "gif": "assets/gifs/dawnlings-tilt-the-valley.gif",
+        "summary": "致敬 PSP 上 LocoRoco 的浏览器游戏：不直接控制小团子，而是倾斜整个山谷让它们滚动、分裂、合体，把沉睡的世界一点点唤醒；音效和概念图用 fal 生成",
+        "summaryEn": "A browser game inspired by LocoRoco: you tilt the land so sleepy blobs roll, split and merge, waking the valley into color. Sound effects and concept art were generated on fal.",
+        "description": "《Dawnlings 倾斜山谷滚团子》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。致敬 PSP 上 LocoRoco 的浏览器游戏：不直接控制小团子，而是倾斜整个山谷让它们滚动、分裂、合体，把沉睡的世界一点点唤醒；音效和概念图用 fal 生成",
+        "descriptionEn": "Dawnlings — tilt the valley, roll the blobs is a browser game created by @kevin_t_ngo with Claude Fable 5.2. A browser game inspired by LocoRoco: you tilt the land so sleepy blobs roll, split and merge, waking the valley into color. Sound effects and concept art were generated on fal.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "致敬 PSP 上 LocoRoco 的浏览器游戏：不直接控制小团子，而是倾斜整个山谷让它们滚动、分裂、合体，把沉睡的世界一点点唤醒；音效和概念图用 fal 生成",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "A browser game inspired by LocoRoco: you tilt the land so sleepy blobs roll, split and merge, waking the valley into color. Sound effects and concept art were generated on fal.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "getting-there-a-storybook",
+        "slug": "getting-there-a-storybook-game-about-a-kid",
+        "title": "Getting There 小孩和狗的回家路",
+        "titleEn": "Getting There — a storybook game about a kid, a dog and a long way home",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "Rubzem"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "Rubzem"
+        ],
+        "rating": 4.8,
+        "ratingCount": 1992,
+        "plays": "25.5K",
+        "playsNum": 25496,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-01",
+        "developer": "@Rubzem (Claude Fable 5.2)",
+        "developerEn": "@Rubzem (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://tesana.com/game/getting-there",
+        "originalUrl": "https://x.com/Rubzem/status/2127489547328233732",
+        "githubUrl": "https://x.com/Rubzem",
+        "cover": "assets/covers/getting-there-a-storybook.webp",
+        "gif": "assets/gifs/getting-there-a-storybook.gif",
+        "summary": "手绘绘本感的 2D 治愈小游戏，讲一个小孩和一条狗走很远的路回家；5 小时从零做出，新加 11 章：马丘比丘、泰姬陵、长城、金字塔、里约、蝴蝶森林、圣诞集市等，画面和声音全由 AI 生成",
+        "summaryEn": "A calm 2D game with a hand-painted feel, made from scratch in 5 hours. 11 new chapters include Machu Picchu, the Taj Mahal, the Great Wall, the pyramids, Rio, a butterfly forest and a Christmas market. Everything you see and hear was made with AI.",
+        "description": "《Getting There 小孩和狗的回家路》是由 @Rubzem 使用 Claude Fable 5.2 制作的网页游戏。手绘绘本感的 2D 治愈小游戏，讲一个小孩和一条狗走很远的路回家；5 小时从零做出，新加 11 章：马丘比丘、泰姬陵、长城、金字塔、里约、蝴蝶森林、圣诞集市等，画面和声音全由 AI 生成",
+        "descriptionEn": "Getting There — a storybook game about a kid, a dog and a long way home is a browser game created by @Rubzem with Claude Fable 5.2. A calm 2D game with a hand-painted feel, made from scratch in 5 hours. 11 new chapters include Machu Picchu, the Taj Mahal, the Great Wall, the pyramids, Rio, a butterfly forest and a Christmas market. Everything you see and hear was made with AI.",
+        "features": [
+            "由 @Rubzem 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "手绘绘本感的 2D 治愈小游戏，讲一个小孩和一条狗走很远的路回家；5 小时从零做出，新加 11 章：马丘比丘、泰姬陵、长城、金字塔、里约、蝴蝶森林、圣诞集市等，画面和声音全由 AI 生成",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Rubzem with Claude Fable 5.2",
+            "A calm 2D game with a hand-painted feel, made from scratch in 5 hours. 11 new chapters include Machu Picchu, the Taj Mahal, the Great Wall, the pyramids, Rio, a butterfly forest and a Christmas market. Everything you see and hear was made with AI.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "the-world-of-hoodcraft",
+        "slug": "the-world-of-hoodcraft",
+        "title": "The World of Hoodcraft 兜帽工艺世界",
+        "titleEn": "The World of Hoodcraft",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "多人联机",
+            "Izkimar"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "Multiplayer",
+            "Izkimar"
+        ],
+        "rating": 4.8,
+        "ratingCount": 1960,
+        "plays": "25.2K",
+        "playsNum": 25216,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-19",
+        "developer": "@Izkimar (Claude Fable 5.2)",
+        "developerEn": "@Izkimar (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.spawn.co/@izkimar/the-world-of-hoodcraft",
+        "originalUrl": "https://x.com/Izkimar/status/2123188582836031910",
+        "githubUrl": "https://x.com/Izkimar",
+        "cover": "assets/covers/the-world-of-hoodcraft.webp",
+        "gif": "assets/gifs/the-world-of-hoodcraft.gif",
+        "summary": "把魔兽世界和 GTA 揉在一起的浏览器多人游戏：抢马车、通缉升到五星会被法师变成羊，6000 个联网 NPC，开放 PvP",
+        "summaryEn": "World of Warcraft meets GTA in the browser: hijack wagons, hit 5-star heat until battlemages turn you into a sheep. 6,000 networked NPCs, fully multiplayer with open PvP.",
+        "description": "《The World of Hoodcraft 兜帽工艺世界》是由 @Izkimar 使用 Claude Fable 5.2 制作的网页游戏。把魔兽世界和 GTA 揉在一起的浏览器多人游戏：抢马车、通缉升到五星会被法师变成羊，6000 个联网 NPC，开放 PvP",
+        "descriptionEn": "The World of Hoodcraft is a browser game created by @Izkimar with Claude Fable 5.2. World of Warcraft meets GTA in the browser: hijack wagons, hit 5-star heat until battlemages turn you into a sheep. 6,000 networked NPCs, fully multiplayer with open PvP.",
+        "features": [
+            "由 @Izkimar 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "把魔兽世界和 GTA 揉在一起的浏览器多人游戏：抢马车、通缉升到五星会被法师变成羊，6000 个联网 NPC，开放 PvP",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Izkimar with Claude Fable 5.2",
+            "World of Warcraft meets GTA in the browser: hijack wagons, hit 5-star heat until battlemages turn you into a sheep. 6,000 networked NPCs, fully multiplayer with open PvP.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "crashterra-an-alien-survival",
+        "slug": "crashterra-an-alien-survival-shooter-from-a-single",
+        "title": "CRASHTERRA 一句提示词做出的外星生存射击",
+        "titleEn": "CRASHTERRA — an alien survival shooter from a single prompt",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "生存",
+            "iamchuck504"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "Survival",
+            "iamchuck504"
+        ],
+        "rating": 4.8,
+        "ratingCount": 1813,
+        "plays": "23.9K",
+        "playsNum": 23928,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-04",
+        "developer": "@iamchuck504 (Claude Fable 5.2)",
+        "developerEn": "@iamchuck504 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://crashterra.vercel.app",
+        "originalUrl": "https://x.com/iamchuck504/status/2128353925380080013",
+        "githubUrl": "https://x.com/iamchuck504",
+        "cover": "assets/covers/crashterra-an-alien-survival.webp",
+        "gif": "assets/gifs/crashterra-an-alien-survival.gif",
+        "summary": "一句提示词花 2 小时 40 分钟做出的风格化第一人称射击：坠毁在外星球求生，地形、飞船、怪物、武器和音乐音效全用代码生成，没有一个素材文件；Fable 5.2 编排、Opus 5.5 和 Astra 6.2 一起做",
+        "summaryEn": "A stylized first-person shooter about surviving a crash on an alien planet, built from one prompt in 2 hours 40 minutes. Terrain, ship, creatures, weapons, music and sound are all generated in code with no asset files. Fable 5.2 orchestrated, with Opus 5.5 and Astra 6.2 working alongside it.",
+        "description": "《CRASHTERRA 一句提示词做出的外星生存射击》是由 @iamchuck504 使用 Claude Fable 5.2 制作的网页游戏。一句提示词花 2 小时 40 分钟做出的风格化第一人称射击：坠毁在外星球求生，地形、飞船、怪物、武器和音乐音效全用代码生成，没有一个素材文件；Fable 5.2 编排、Opus 5.5 和 Astra 6.2 一起做",
+        "descriptionEn": "CRASHTERRA — an alien survival shooter from a single prompt is a browser game created by @iamchuck504 with Claude Fable 5.2. A stylized first-person shooter about surviving a crash on an alien planet, built from one prompt in 2 hours 40 minutes. Terrain, ship, creatures, weapons, music and sound are all generated in code with no asset files. Fable 5.2 orchestrated, with Opus 5.5 and Astra 6.2 working alongside it.",
+        "features": [
+            "由 @iamchuck504 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一句提示词花 2 小时 40 分钟做出的风格化第一人称射击：坠毁在外星球求生，地形、飞船、怪物、武器和音乐音效全用代码生成，没有一个素材文件；Fable 5.2 编排、Opus 5.5 和 Astra 6.2 一起做",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @iamchuck504 with Claude Fable 5.2",
+            "A stylized first-person shooter about surviving a crash on an alien planet, built from one prompt in 2 hours 40 minutes. Terrain, ship, creatures, weapons, music and sound are all generated in code with no asset files. Fable 5.2 orchestrated, with Opus 5.5 and Astra 6.2 working alongside it.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "hadal-a-dive-into",
+        "slug": "hadal-a-dive-into-the-mariana-trench",
+        "title": "HADAL 下潜马里亚纳海沟",
+        "titleEn": "HADAL: a dive into the Mariana Trench",
+        "category": "3A冒险",
+        "categoryEn": "3A Adventure",
+        "categoryId": "adventure",
+        "tags": [
+            "Claude Fable 5.2",
+            "3A冒险",
+            "AravSrinivas"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "3A Adventure",
+            "AravSrinivas"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1605,
+        "plays": "22.1K",
+        "playsNum": 22108,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-18",
+        "developer": "@AravSrinivas (Claude Fable 5.2)",
+        "developerEn": "@AravSrinivas (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://mariana.pplx.app",
+        "originalUrl": "https://x.com/AravSrinivas/status/2122713692324384793",
+        "githubUrl": "https://x.com/AravSrinivas",
+        "cover": "assets/covers/hadal-a-dive-into.webp",
+        "gif": "assets/gifs/hadal-a-dive-into.gif",
+        "summary": "从珊瑚礁出发，坐潜艇经过沉船和鲸落一路潜到挑战者深渊，沿途扫描 18 处发现；自己写的 WebGPU 渲染器，没有引擎和素材，整个游戏是一个 373 KB 的 HTML",
+        "summaryEn": "Start on a sunlit reef, board a submarine and descend past shipwrecks and a whale fall to Challenger Deep, scanning 18 discoveries. A hand-written WebGPU renderer with no engine or assets, in one 373 KB HTML file.",
+        "description": "《HADAL 下潜马里亚纳海沟》是由 @AravSrinivas 使用 Claude Fable 5.2 制作的网页游戏。从珊瑚礁出发，坐潜艇经过沉船和鲸落一路潜到挑战者深渊，沿途扫描 18 处发现；自己写的 WebGPU 渲染器，没有引擎和素材，整个游戏是一个 373 KB 的 HTML",
+        "descriptionEn": "HADAL: a dive into the Mariana Trench is a browser game created by @AravSrinivas with Claude Fable 5.2. Start on a sunlit reef, board a submarine and descend past shipwrecks and a whale fall to Challenger Deep, scanning 18 discoveries. A hand-written WebGPU renderer with no engine or assets, in one 373 KB HTML file.",
+        "features": [
+            "由 @AravSrinivas 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "从珊瑚礁出发，坐潜艇经过沉船和鲸落一路潜到挑战者深渊，沿途扫描 18 处发现；自己写的 WebGPU 渲染器，没有引擎和素材，整个游戏是一个 373 KB 的 HTML",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @AravSrinivas with Claude Fable 5.2",
+            "Start on a sunlit reef, board a submarine and descend past shipwrecks and a whale fall to Challenger Deep, scanning 18 discoveries. A hand-written WebGPU renderer with no engine or assets, in one 373 KB HTML file.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "valle-morta",
+        "slug": "valle-morta",
+        "title": "Valle Morta 丧尸生存射击",
+        "titleEn": "Valle Morta",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "3D",
+            "生存",
+            "丧尸",
+            "LexnLin"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "3D",
+            "Survival",
+            "Zombie",
+            "LexnLin"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1486,
+        "plays": "21.1K",
+        "playsNum": 21072,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-16",
+        "developer": "@LexnLin (Claude Fable 5.2)",
+        "developerEn": "@LexnLin (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://valle-morta.vercel.app/",
+        "originalUrl": "https://x.com/LexnLin/status/2121934071429468543",
+        "githubUrl": "https://github.com/Leonxlnx/valle-morta",
+        "cover": "assets/covers/valle-morta.webp",
+        "gif": "assets/gifs/valle-morta.gif",
+        "summary": "两天做出的第一人称丧尸生存射击，战火中的阿尔卑斯山谷，没用任何现成 3D 素材，画面全是代码生成",
+        "summaryEn": "A first-person zombie survival shooter in a war-torn alpine valley, built in two days. No premade 3D assets; every visual is generated in code.",
+        "description": "《Valle Morta 丧尸生存射击》是由 @LexnLin 使用 Claude Fable 5.2 制作的网页游戏。两天做出的第一人称丧尸生存射击，战火中的阿尔卑斯山谷，没用任何现成 3D 素材，画面全是代码生成",
+        "descriptionEn": "Valle Morta is a browser game created by @LexnLin with Claude Fable 5.2. A first-person zombie survival shooter in a war-torn alpine valley, built in two days. No premade 3D assets; every visual is generated in code.",
+        "features": [
+            "由 @LexnLin 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "两天做出的第一人称丧尸生存射击，战火中的阿尔卑斯山谷，没用任何现成 3D 素材，画面全是代码生成",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @LexnLin with Claude Fable 5.2",
+            "A first-person zombie survival shooter in a war-torn alpine valley, built in two days. No premade 3D assets; every visual is generated in code.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "unsung-vale-open-world",
+        "slug": "unsung-vale-open-world-rpg",
+        "title": "Unsung Vale 开放世界 RPG",
+        "titleEn": "Unsung Vale — open-world RPG",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "开放世界",
+            "LexnLin"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "Open World",
+            "LexnLin"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1422,
+        "plays": "20.5K",
+        "playsNum": 20512,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-14",
+        "developer": "@LexnLin (Claude Fable 5.2)",
+        "developerEn": "@LexnLin (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://unsung-vale.vercel.app/",
+        "originalUrl": "https://x.com/LexnLin/status/2121253191748669705",
+        "githubUrl": "https://github.com/Leonxlnx/unsung-vale",
+        "cover": "assets/covers/unsung-vale-open-world.webp",
+        "gif": "assets/gifs/unsung-vale-open-world.gif",
+        "summary": "第三人称开放世界 RPG 试玩版，没用任何素材，画面全是代码生成",
+        "summaryEn": "A third-person open-world RPG demo. No assets: everything on screen is made with code.",
+        "description": "《Unsung Vale 开放世界 RPG》是由 @LexnLin 使用 Claude Fable 5.2 制作的网页游戏。第三人称开放世界 RPG 试玩版，没用任何素材，画面全是代码生成",
+        "descriptionEn": "Unsung Vale — open-world RPG is a browser game created by @LexnLin with Claude Fable 5.2. A third-person open-world RPG demo. No assets: everything on screen is made with code.",
+        "features": [
+            "由 @LexnLin 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "第三人称开放世界 RPG 试玩版，没用任何素材，画面全是代码生成",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @LexnLin with Claude Fable 5.2",
+            "A third-person open-world RPG demo. No assets: everything on screen is made with code.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "cayley-flight-simulator",
+        "slug": "cayley-flight-simulator",
+        "title": "Cayley 浏览器飞行模拟",
+        "titleEn": "Cayley flight simulator",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "物理引擎",
+            "一次成型",
+            "lionel_mora"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Physics",
+            "One-Shot",
+            "lionel_mora"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1403,
+        "plays": "20.3K",
+        "playsNum": 20344,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@lionel_mora (Claude Fable 5.2)",
+        "developerEn": "@lionel_mora (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://lauramionel.github.io/cayley-flight-simulator/",
+        "originalUrl": "https://x.com/lionel_mora/status/2120554787812860294",
+        "githubUrl": "https://x.com/lionel_mora",
+        "cover": "assets/covers/cayley-flight-simulator.webp",
+        "gif": "assets/gifs/cayley-flight-simulator.gif",
+        "summary": "一夜生成，按真实空气动力学逐段计算机翼的升力和阻力",
+        "summaryEn": "One-shot overnight: real wing physics that computes lift and drag for each part of the wing.",
+        "description": "《Cayley 浏览器飞行模拟》是由 @lionel_mora 使用 Claude Fable 5.2 制作的网页游戏。一夜生成，按真实空气动力学逐段计算机翼的升力和阻力",
+        "descriptionEn": "Cayley flight simulator is a browser game created by @lionel_mora with Claude Fable 5.2. One-shot overnight: real wing physics that computes lift and drag for each part of the wing.",
+        "features": [
+            "由 @lionel_mora 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一夜生成，按真实空气动力学逐段计算机翼的升力和阻力",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @lionel_mora with Claude Fable 5.2",
+            "One-shot overnight: real wing physics that computes lift and drag for each part of the wing.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "voidlight-vfx-a-playable",
+        "slug": "voidlight-vfx-a-playable-spell-effects-demo",
+        "title": "Voidlight VFX 太空特效对战演示",
+        "titleEn": "Voidlight VFX — a playable spell-effects demo",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1390,
+        "plays": "20.2K",
+        "playsNum": 20232,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-02",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://voidlight-vfx.vercel.app",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2127801225836130765",
+        "githubUrl": "https://x.com/kevin_t_ngo",
+        "cover": "assets/covers/voidlight-vfx-a-playable.webp",
+        "gif": "assets/gifs/voidlight-vfx-a-playable.gif",
+        "summary": "选一名角色进场看特效的可玩演示，Selvage、Star Knight、Vesper 等角色各有一套技能光效；Fable 5.2 + fal MCP 做的",
+        "summaryEn": "Pick a character such as Selvage, Star Knight or Vesper and try out their ability effects in the browser. Made with Fable 5.2 and fal MCP.",
+        "description": "《Voidlight VFX 太空特效对战演示》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。选一名角色进场看特效的可玩演示，Selvage、Star Knight、Vesper 等角色各有一套技能光效；Fable 5.2 + fal MCP 做的",
+        "descriptionEn": "Voidlight VFX — a playable spell-effects demo is a browser game created by @kevin_t_ngo with Claude Fable 5.2. Pick a character such as Selvage, Star Knight or Vesper and try out their ability effects in the browser. Made with Fable 5.2 and fal MCP.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "选一名角色进场看特效的可玩演示，Selvage、Star Knight、Vesper 等角色各有一套技能光效；Fable 5.2 + fal MCP 做的",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "Pick a character such as Selvage, Star Knight or Vesper and try out their ability effects in the browser. Made with Fable 5.2 and fal MCP.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "fall-line-downhill-mtb",
+        "slug": "fall-line-downhill-mtb",
+        "title": "Fall Line 山地车速降",
+        "titleEn": "Fall Line: downhill MTB",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "Three.js",
+            "BananaOfMercy"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Three.js",
+            "BananaOfMercy"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1387,
+        "plays": "20.2K",
+        "playsNum": 20204,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-19",
+        "developer": "@BananaOfMercy (Claude Fable 5.2)",
+        "developerEn": "@BananaOfMercy (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://fallline-9zo.pages.dev",
+        "originalUrl": "https://x.com/BananaOfMercy/status/2123037856398733438",
+        "githubUrl": "https://x.com/BananaOfMercy",
+        "cover": "assets/covers/fall-line-downhill-mtb.webp",
+        "gif": "assets/gifs/fall-line-downhill-mtb.gif",
+        "summary": "three.js 写的山地车速降游戏，浏览器里用键盘就能玩；作者花 7 天把每一版都骑一遍，告诉它哪里手感不对",
+        "summaryEn": "A downhill mountain bike game in three.js, playable in the browser with a keyboard. The author spent 7 days riding every build and telling Fable what felt wrong.",
+        "description": "《Fall Line 山地车速降》是由 @BananaOfMercy 使用 Claude Fable 5.2 制作的网页游戏。three.js 写的山地车速降游戏，浏览器里用键盘就能玩；作者花 7 天把每一版都骑一遍，告诉它哪里手感不对",
+        "descriptionEn": "Fall Line: downhill MTB is a browser game created by @BananaOfMercy with Claude Fable 5.2. A downhill mountain bike game in three.js, playable in the browser with a keyboard. The author spent 7 days riding every build and telling Fable what felt wrong.",
+        "features": [
+            "由 @BananaOfMercy 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "three.js 写的山地车速降游戏，浏览器里用键盘就能玩；作者花 7 天把每一版都骑一遍，告诉它哪里手感不对",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @BananaOfMercy with Claude Fable 5.2",
+            "A downhill mountain bike game in three.js, playable in the browser with a keyboard. The author spent 7 days riding every build and telling Fable what felt wrong.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "lumenwake-a-sky-island",
+        "slug": "lumenwake-a-sky-island-action-rpg-in-one",
+        "title": "Lumenwake 浮空岛动作 RPG",
+        "titleEn": "Lumenwake — a sky-island action RPG in one HTML file",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "程序化生成",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "Procedural",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1291,
+        "plays": "19.4K",
+        "playsNum": 19364,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-27",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kevintngo.github.io/lumenwake/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2126132754849120655",
+        "githubUrl": "https://x.com/kevin_t_ngo",
+        "cover": "assets/covers/lumenwake-a-sky-island.webp",
+        "gif": "assets/gifs/lumenwake-a-sky-island.gif",
+        "summary": "整个动作 RPG 是一个 802 kB 的 HTML 文件，没有任何素材文件和运行时依赖；在程序生成的世界里做任务、打小怪、斗 Boss 刷装备，浏览器打开就能玩",
+        "summaryEn": "An entire action RPG in a single 802 kB HTML file, with no asset files or runtime dependencies. Go on missions through procedural worlds, fight mobs and battle bosses for loot. Plays in the browser.",
+        "description": "《Lumenwake 浮空岛动作 RPG》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。整个动作 RPG 是一个 802 kB 的 HTML 文件，没有任何素材文件和运行时依赖；在程序生成的世界里做任务、打小怪、斗 Boss 刷装备，浏览器打开就能玩",
+        "descriptionEn": "Lumenwake — a sky-island action RPG in one HTML file is a browser game created by @kevin_t_ngo with Claude Fable 5.2. An entire action RPG in a single 802 kB HTML file, with no asset files or runtime dependencies. Go on missions through procedural worlds, fight mobs and battle bosses for loot. Plays in the browser.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "整个动作 RPG 是一个 802 kB 的 HTML 文件，没有任何素材文件和运行时依赖；在程序生成的世界里做任务、打小怪、斗 Boss 刷装备，浏览器打开就能玩",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "An entire action RPG in a single 802 kB HTML file, with no asset files or runtime dependencies. Go on missions through procedural worlds, fight mobs and battle bosses for loot. Plays in the browser.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "pocketling-2-a-customizable",
+        "slug": "pocketling-2-a-customizable-pocket-pet",
+        "title": "Pocketling 2 可定制口袋宠物机",
+        "titleEn": "Pocketling 2 — a customizable pocket pet",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "Three.js",
+            "像素风",
+            "开源",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Three.js",
+            "Pixel Art",
+            "Open Source",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1266,
+        "plays": "19.1K",
+        "playsNum": 19140,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-10",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kevintngo.github.io/pocketling2/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2130424840687636499",
+        "githubUrl": "https://github.com/kevintngo/pocketling2",
+        "cover": "assets/covers/pocketling-2-a-customizable.webp",
+        "gif": "assets/gifs/pocketling-2-a-customizable.gif",
+        "summary": "可以自己定制的口袋宠物机：宽幅像素屏、十二个动作按键，还挂着一串挂饰；用 fal、Fable 5.2 和 three.js 做的，已开源",
+        "summaryEn": "A customizable pocket pet with a wide pixel screen, twelve action buttons and a charm chain. Made with fal, Fable 5.2 and three.js, open source.",
+        "description": "《Pocketling 2 可定制口袋宠物机》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。可以自己定制的口袋宠物机：宽幅像素屏、十二个动作按键，还挂着一串挂饰；用 fal、Fable 5.2 和 three.js 做的，已开源",
+        "descriptionEn": "Pocketling 2 — a customizable pocket pet is a browser game created by @kevin_t_ngo with Claude Fable 5.2. A customizable pocket pet with a wide pixel screen, twelve action buttons and a charm chain. Made with fal, Fable 5.2 and three.js, open source.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "可以自己定制的口袋宠物机：宽幅像素屏、十二个动作按键，还挂着一串挂饰；用 fal、Fable 5.2 和 three.js 做的，已开源",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "A customizable pocket pet with a wide pixel screen, twelve action buttons and a charm chain. Made with fal, Fable 5.2 and three.js, open source.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "starfall-a-browser-moba",
+        "slug": "starfall-a-browser-moba",
+        "title": "星陨战纪：网页版类王者荣耀",
+        "titleEn": "Starfall — a browser MOBA",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "FuSheng_0306"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "FuSheng_0306"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1253,
+        "plays": "19.0K",
+        "playsNum": 19028,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@FuSheng_0306 (Claude Fable 5.2)",
+        "developerEn": "@FuSheng_0306 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://sanwan.ai/games/xingyun-moba/",
+        "originalUrl": "https://x.com/FuSheng_0306/status/2121237878097207583",
+        "githubUrl": "https://x.com/FuSheng_0306",
+        "cover": "assets/covers/starfall-a-browser-moba.webp",
+        "gif": "assets/gifs/starfall-a-browser-moba.gif",
+        "summary": "一句提示词，Fable 5.2 跑了约 20 小时；5 个英雄，一个真人玩家加 NPC",
+        "summaryEn": "One prompt, about 20 hours of Fable 5.2: five heroes, one human player and NPCs.",
+        "description": "《星陨战纪：网页版类王者荣耀》是由 @FuSheng_0306 使用 Claude Fable 5.2 制作的网页游戏。一句提示词，Fable 5.2 跑了约 20 小时；5 个英雄，一个真人玩家加 NPC",
+        "descriptionEn": "Starfall — a browser MOBA is a browser game created by @FuSheng_0306 with Claude Fable 5.2. One prompt, about 20 hours of Fable 5.2: five heroes, one human player and NPCs.",
+        "features": [
+            "由 @FuSheng_0306 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一句提示词，Fable 5.2 跑了约 20 小时；5 个英雄，一个真人玩家加 NPC",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @FuSheng_0306 with Claude Fable 5.2",
+            "One prompt, about 20 hours of Fable 5.2: five heroes, one human player and NPCs.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "maad-maxxing",
+        "slug": "maad-maxxing",
+        "title": "MAAD MAXXING",
+        "titleEn": "MAAD MAXXING",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "Andrew_Blumson"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Andrew_Blumson"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1250,
+        "plays": "19.0K",
+        "playsNum": 19000,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@Andrew_Blumson (Claude Fable 5.2)",
+        "developerEn": "@Andrew_Blumson (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://maad-maxxing.vercel.app/",
+        "originalUrl": "https://x.com/Andrew_Blumson/status/2120599812512833557",
+        "githubUrl": "https://x.com/Andrew_Blumson",
+        "cover": "assets/covers/maad-maxxing.webp",
+        "gif": "assets/gifs/maad-maxxing.gif",
+        "summary": "纯代码、零素材；前 3 关可玩，音频用 ElevenLabs",
+        "summaryEn": "100% code, no assets. First 3 stages playable; audio by ElevenLabs.",
+        "description": "《MAAD MAXXING》是由 @Andrew_Blumson 使用 Claude Fable 5.2 制作的网页游戏。纯代码、零素材；前 3 关可玩，音频用 ElevenLabs",
+        "descriptionEn": "MAAD MAXXING is a browser game created by @Andrew_Blumson with Claude Fable 5.2. 100% code, no assets. First 3 stages playable; audio by ElevenLabs.",
+        "features": [
+            "由 @Andrew_Blumson 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "纯代码、零素材；前 3 关可玩，音频用 ElevenLabs",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Andrew_Blumson with Claude Fable 5.2",
+            "100% code, no assets. First 3 stages playable; audio by ElevenLabs.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "market-order",
+        "slug": "market-order",
+        "title": "Market Order 股价说了算的开放世界",
+        "titleEn": "Market Order",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "开放世界",
+            "emollick"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Open World",
+            "emollick"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1150,
+        "plays": "18.1K",
+        "playsNum": 18132,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-20",
+        "developer": "@emollick (Claude Fable 5.2)",
+        "developerEn": "@emollick (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://market-order-city.netlify.app/",
+        "originalUrl": "https://x.com/emollick/status/2123520499368263977",
+        "githubUrl": "https://x.com/emollick",
+        "cover": "assets/covers/market-order.webp",
+        "gif": "assets/gifs/market-order.gif",
+        "summary": "偷车、接任务的开放世界驾驶游戏：通缉等级、天气和天际线全由 Anthropic 股票 ANT 的实时行情决定",
+        "summaryEn": "An open-world driving game where you steal cars and run missions. Everything from your wanted level to the weather is driven by Anthropic's ANT stock price.",
+        "description": "《Market Order 股价说了算的开放世界》是由 @emollick 使用 Claude Fable 5.2 制作的网页游戏。偷车、接任务的开放世界驾驶游戏：通缉等级、天气和天际线全由 Anthropic 股票 ANT 的实时行情决定",
+        "descriptionEn": "Market Order is a browser game created by @emollick with Claude Fable 5.2. An open-world driving game where you steal cars and run missions. Everything from your wanted level to the weather is driven by Anthropic's ANT stock price.",
+        "features": [
+            "由 @emollick 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "偷车、接任务的开放世界驾驶游戏：通缉等级、天气和天际线全由 Anthropic 股票 ANT 的实时行情决定",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @emollick with Claude Fable 5.2",
+            "An open-world driving game where you steal cars and run missions. Everything from your wanted level to the weather is driven by Anthropic's ANT stock price.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "pocketling-a-tamagotchi-inspired",
+        "slug": "pocketling-a-tamagotchi-inspired-virtual-pet",
+        "title": "Pocketling 电子宠物",
+        "titleEn": "Pocketling — a Tamagotchi-inspired virtual pet",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "Three.js",
+            "开源",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Three.js",
+            "Open Source",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1022,
+        "plays": "17.0K",
+        "playsNum": 17012,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-10",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kevintngo.github.io/pocketling/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2130233460816248933",
+        "githubUrl": "https://github.com/kevintngo/pocketling",
+        "cover": "assets/covers/pocketling-a-tamagotchi-inspired.webp",
+        "gif": "assets/gifs/pocketling-a-tamagotchi-inspired.gif",
+        "summary": "致敬拓麻歌子的电子宠物，浏览器里直接养；用 Fable 5.2 和 three.js 做的，已开源",
+        "summaryEn": "A Tamagotchi-inspired pet you raise right in the browser. Made with Fable 5.2 and three.js, open source.",
+        "description": "《Pocketling 电子宠物》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。致敬拓麻歌子的电子宠物，浏览器里直接养；用 Fable 5.2 和 three.js 做的，已开源",
+        "descriptionEn": "Pocketling — a Tamagotchi-inspired virtual pet is a browser game created by @kevin_t_ngo with Claude Fable 5.2. A Tamagotchi-inspired pet you raise right in the browser. Made with Fable 5.2 and three.js, open source.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "致敬拓麻歌子的电子宠物，浏览器里直接养；用 Fable 5.2 和 three.js 做的，已开源",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "A Tamagotchi-inspired pet you raise right in the browser. Made with Fable 5.2 and three.js, open source.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "cozy-lisbon",
+        "slug": "cozy-lisbon",
+        "title": "Cozy Lisbon 飞越里斯本",
+        "titleEn": "Cozy Lisbon",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "goncalo_canhoto"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "goncalo_canhoto"
+        ],
+        "rating": 4.7,
+        "ratingCount": 1006,
+        "plays": "16.9K",
+        "playsNum": 16872,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@goncalo_canhoto (Claude Fable 5.2)",
+        "developerEn": "@goncalo_canhoto (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://cozylisbon.vercel.app",
+        "originalUrl": "https://x.com/goncalo_canhoto/status/2119932946346094690",
+        "githubUrl": "https://x.com/goncalo_canhoto",
+        "cover": "assets/covers/cozy-lisbon.webp",
+        "gif": "assets/gifs/cozy-lisbon.gif",
+        "summary": "一条提示词做的小飞机游戏，在里斯本上空慢慢飞",
+        "summaryEn": "A one-prompt cozy game about a little plane flying over Lisbon.",
+        "description": "《Cozy Lisbon 飞越里斯本》是由 @goncalo_canhoto 使用 Claude Fable 5.2 制作的网页游戏。一条提示词做的小飞机游戏，在里斯本上空慢慢飞",
+        "descriptionEn": "Cozy Lisbon is a browser game created by @goncalo_canhoto with Claude Fable 5.2. A one-prompt cozy game about a little plane flying over Lisbon.",
+        "features": [
+            "由 @goncalo_canhoto 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一条提示词做的小飞机游戏，在里斯本上空慢慢飞",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @goncalo_canhoto with Claude Fable 5.2",
+            "A one-prompt cozy game about a little plane flying over Lisbon.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "templo-do-veu-a",
+        "slug": "templo-do-veu-a-browser-soulslike",
+        "title": "Templo do Véu 面纱神殿 浏览器魂系动作游戏",
+        "titleEn": "Templo do Véu — a browser soulslike",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "3D",
+            "ViktorKav"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "3D",
+            "ViktorKav"
+        ],
+        "rating": 4.7,
+        "ratingCount": 997,
+        "plays": "16.8K",
+        "playsNum": 16788,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-04",
+        "developer": "@ViktorKav (Claude Fable 5.2)",
+        "developerEn": "@ViktorKav (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://viktorkav.com.br/apoio/templo-do-veu/",
+        "originalUrl": "https://x.com/ViktorKav/status/2128450766751019209",
+        "githubUrl": "https://github.com/viktorkav/templo-do-veu",
+        "cover": "assets/covers/templo-do-veu-a.webp",
+        "gif": "assets/gifs/templo-do-veu-a.gif",
+        "summary": "一天做出的魂系动作游戏：穿过地下神殿挑战 12 米高的守护者，能翻滚、弹反、举盾、喝药，浏览器里能玩，支持键鼠和手柄；Astra 6.2 在 Blender 做 3D、Sol 6.2 写 Godot、Fable 5.2 统筹，模型用 Tripo 生成",
+        "summaryEn": "A soulslike made in one day: cross an underground temple and fight a 12-meter guardian, with rolls, parries, blocking and potions. Plays in the browser with mouse and keyboard or an Xbox controller. Astra 6.2 made the 3D in Blender, Sol 6.2 coded it in Godot, and Fable 5.2 coordinated; models generated with Tripo.",
+        "description": "《Templo do Véu 面纱神殿 浏览器魂系动作游戏》是由 @ViktorKav 使用 Claude Fable 5.2 制作的网页游戏。一天做出的魂系动作游戏：穿过地下神殿挑战 12 米高的守护者，能翻滚、弹反、举盾、喝药，浏览器里能玩，支持键鼠和手柄；Astra 6.2 在 Blender 做 3D、Sol 6.2 写 Godot、Fable 5.2 统筹，模型用 Tripo 生成",
+        "descriptionEn": "Templo do Véu — a browser soulslike is a browser game created by @ViktorKav with Claude Fable 5.2. A soulslike made in one day: cross an underground temple and fight a 12-meter guardian, with rolls, parries, blocking and potions. Plays in the browser with mouse and keyboard or an Xbox controller. Astra 6.2 made the 3D in Blender, Sol 6.2 coded it in Godot, and Fable 5.2 coordinated; models generated with Tripo.",
+        "features": [
+            "由 @ViktorKav 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一天做出的魂系动作游戏：穿过地下神殿挑战 12 米高的守护者，能翻滚、弹反、举盾、喝药，浏览器里能玩，支持键鼠和手柄；Astra 6.2 在 Blender 做 3D、Sol 6.2 写 Godot、Fable 5.2 统筹，模型用 Tripo 生成",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @ViktorKav with Claude Fable 5.2",
+            "A soulslike made in one day: cross an underground temple and fight a 12-meter guardian, with rolls, parries, blocking and potions. Plays in the browser with mouse and keyboard or an Xbox controller. Astra 6.2 made the 3D in Blender, Sol 6.2 coded it in Godot, and Fable 5.2 coordinated; models generated with Tripo.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "thread-ripper-a-manga",
+        "slug": "thread-ripper-a-manga-style-roguelike",
+        "title": "Thread Ripper 漫画风肉鸽",
+        "titleEn": "Thread Ripper — a manga-style roguelike",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "Three.js",
+            "aniketjart"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "Three.js",
+            "aniketjart"
+        ],
+        "rating": 4.7,
+        "ratingCount": 965,
+        "plays": "16.5K",
+        "playsNum": 16508,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-30",
+        "developer": "@aniketjart (Claude Fable 5.2)",
+        "developerEn": "@aniketjart (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://app.usecrayon.ai/play/thread-ripper",
+        "originalUrl": "https://x.com/aniketjart/status/2126597257445384288",
+        "githubUrl": "https://x.com/aniketjart",
+        "cover": "assets/covers/thread-ripper-a-manga.webp",
+        "gif": "assets/gifs/thread-ripper-a-manga.gif",
+        "summary": "受《黑色五叶草》新一季启发的漫画风肉鸽动作游戏；Fable 5.2 + Gemini Neon + Crayon + three.js",
+        "summaryEn": "A manga-style roguelike action game inspired by the new season of Black Clover. Made with Fable 5.2, Gemini Neon, Crayon and three.js.",
+        "description": "《Thread Ripper 漫画风肉鸽》是由 @aniketjart 使用 Claude Fable 5.2 制作的网页游戏。受《黑色五叶草》新一季启发的漫画风肉鸽动作游戏；Fable 5.2 + Gemini Neon + Crayon + three.js",
+        "descriptionEn": "Thread Ripper — a manga-style roguelike is a browser game created by @aniketjart with Claude Fable 5.2. A manga-style roguelike action game inspired by the new season of Black Clover. Made with Fable 5.2, Gemini Neon, Crayon and three.js.",
+        "features": [
+            "由 @aniketjart 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "受《黑色五叶草》新一季启发的漫画风肉鸽动作游戏；Fable 5.2 + Gemini Neon + Crayon + three.js",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @aniketjart with Claude Fable 5.2",
+            "A manga-style roguelike action game inspired by the new season of Black Clover. Made with Fable 5.2, Gemini Neon, Crayon and three.js.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "banana-mine-rush",
+        "slug": "banana-mine-rush",
+        "title": "Banana Mine Rush 矿洞卡丁车",
+        "titleEn": "Banana Mine Rush",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "3D",
+            "多人联机",
+            "0xChuckstock"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "3D",
+            "Multiplayer",
+            "0xChuckstock"
+        ],
+        "rating": 4.7,
+        "ratingCount": 939,
+        "plays": "16.3K",
+        "playsNum": 16284,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@0xChuckstock (Claude Fable 5.2)",
+        "developerEn": "@0xChuckstock (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://remix.gg/g/banana-mine-rush",
+        "originalUrl": "https://x.com/0xChuckstock/status/2120125184606658728",
+        "githubUrl": "https://x.com/0xChuckstock",
+        "cover": "assets/covers/banana-mine-rush.webp",
+        "gif": "assets/gifs/banana-mine-rush.gif",
+        "summary": "3D 卡丁车，浏览器免登录就能玩，带多人和排行榜",
+        "summaryEn": "A 3D kart racer on Remix: plays instantly in the browser with no account, with multiplayer and leaderboards.",
+        "description": "《Banana Mine Rush 矿洞卡丁车》是由 @0xChuckstock 使用 Claude Fable 5.2 制作的网页游戏。3D 卡丁车，浏览器免登录就能玩，带多人和排行榜",
+        "descriptionEn": "Banana Mine Rush is a browser game created by @0xChuckstock with Claude Fable 5.2. A 3D kart racer on Remix: plays instantly in the browser with no account, with multiplayer and leaderboards.",
+        "features": [
+            "由 @0xChuckstock 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "3D 卡丁车，浏览器免登录就能玩，带多人和排行榜",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @0xChuckstock with Claude Fable 5.2",
+            "A 3D kart racer on Remix: plays instantly in the browser with no account, with multiplayer and leaderboards.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "kickoff-a-rocket-league",
+        "slug": "kickoff-a-rocket-league-that-runs-in-the",
+        "title": "KICKOFF 浏览器里的火箭联盟",
+        "titleEn": "KICKOFF — a Rocket League that runs in the browser",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "开源",
+            "BlendiByl"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Open Source",
+            "BlendiByl"
+        ],
+        "rating": 4.7,
+        "ratingCount": 926,
+        "plays": "16.2K",
+        "playsNum": 16172,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-27",
+        "developer": "@BlendiByl (Claude Fable 5.2)",
+        "developerEn": "@BlendiByl (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://patch.gg/play/blendi/kickoff",
+        "originalUrl": "https://x.com/BlendiByl/status/2126219474768740761",
+        "githubUrl": "https://x.com/BlendiByl",
+        "cover": "assets/covers/kickoff-a-rocket-league.webp",
+        "gif": "assets/gifs/kickoff-a-rocket-league.gif",
+        "summary": "用 Fable 5.2 做的火箭联盟式足球车游戏，在浏览器里跑，手感做得很足，而且开源",
+        "summaryEn": "A Rocket-League-style car-soccer game made with Fable 5.2 that runs in the browser. The feel is remarkably convincing, and it is open source.",
+        "description": "《KICKOFF 浏览器里的火箭联盟》是由 @BlendiByl 使用 Claude Fable 5.2 制作的网页游戏。用 Fable 5.2 做的火箭联盟式足球车游戏，在浏览器里跑，手感做得很足，而且开源",
+        "descriptionEn": "KICKOFF — a Rocket League that runs in the browser is a browser game created by @BlendiByl with Claude Fable 5.2. A Rocket-League-style car-soccer game made with Fable 5.2 that runs in the browser. The feel is remarkably convincing, and it is open source.",
+        "features": [
+            "由 @BlendiByl 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "用 Fable 5.2 做的火箭联盟式足球车游戏，在浏览器里跑，手感做得很足，而且开源",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @BlendiByl with Claude Fable 5.2",
+            "A Rocket-League-style car-soccer game made with Fable 5.2 that runs in the browser. The feel is remarkably convincing, and it is open source.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "reelbound-an-action-rpg",
+        "slug": "reelbound-an-action-rpg-you-play-in-the",
+        "title": "Reelbound 浏览器里玩的动作 RPG",
+        "titleEn": "Reelbound — an action RPG you play in the browser",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.7,
+        "ratingCount": 920,
+        "plays": "16.1K",
+        "playsNum": 16116,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-03",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.playreelbound.com/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2128354817794064456",
+        "githubUrl": "https://x.com/kevin_t_ngo",
+        "cover": "assets/covers/reelbound-an-action-rpg.webp",
+        "gif": "assets/gifs/reelbound-an-action-rpg.gif",
+        "summary": "两个人 4 天做出的动作 RPG，直接在浏览器里玩（只支持电脑）；用 fal、Fable 5.2 和虚幻 5.9 做的，另有一页制作日志",
+        "summaryEn": "An action RPG two people made in four days with fal, Fable 5.2 and Unreal Engine 5.9, playable in a desktop browser. A separate page logs how it was made.",
+        "description": "《Reelbound 浏览器里玩的动作 RPG》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。两个人 4 天做出的动作 RPG，直接在浏览器里玩（只支持电脑）；用 fal、Fable 5.2 和虚幻 5.9 做的，另有一页制作日志",
+        "descriptionEn": "Reelbound — an action RPG you play in the browser is a browser game created by @kevin_t_ngo with Claude Fable 5.2. An action RPG two people made in four days with fal, Fable 5.2 and Unreal Engine 5.9, playable in a desktop browser. A separate page logs how it was made.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "两个人 4 天做出的动作 RPG，直接在浏览器里玩（只支持电脑）；用 fal、Fable 5.2 和虚幻 5.9 做的，另有一页制作日志",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "An action RPG two people made in four days with fal, Fable 5.2 and Unreal Engine 5.9, playable in a desktop browser. A separate page logs how it was made.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "tachyon-sprint",
+        "slug": "tachyon-sprint",
+        "title": "Tachyon Sprint WebGPU 赛车",
+        "titleEn": "Tachyon Sprint",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "_satyam_ai"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "_satyam_ai"
+        ],
+        "rating": 4.7,
+        "ratingCount": 901,
+        "plays": "15.9K",
+        "playsNum": 15948,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-21",
+        "developer": "@_satyam_ai (Claude Fable 5.2)",
+        "developerEn": "@_satyam_ai (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://satyam-fp.github.io/race/v1/",
+        "originalUrl": "https://x.com/_satyam_ai/status/2123787482747764918",
+        "githubUrl": "https://x.com/_satyam_ai",
+        "cover": "assets/covers/tachyon-sprint.webp",
+        "gif": "assets/gifs/tachyon-sprint.gif",
+        "summary": "完全跑在 Chrome 里的 WebGPU 赛车游戏，引擎是作者从零写的，赛车等大部分素材由 Fable 5.2 和 GPT-6.2 Astra 做；要开 GPU 加速的 Chrome",
+        "summaryEn": "A racing game running entirely in Chrome on WebGPU, on an engine the author is writing from scratch. Most assets, including the car, were made by Fable 5.2 and GPT-6.2 Astra.",
+        "description": "《Tachyon Sprint WebGPU 赛车》是由 @_satyam_ai 使用 Claude Fable 5.2 制作的网页游戏。完全跑在 Chrome 里的 WebGPU 赛车游戏，引擎是作者从零写的，赛车等大部分素材由 Fable 5.2 和 GPT-6.2 Astra 做；要开 GPU 加速的 Chrome",
+        "descriptionEn": "Tachyon Sprint is a browser game created by @_satyam_ai with Claude Fable 5.2. A racing game running entirely in Chrome on WebGPU, on an engine the author is writing from scratch. Most assets, including the car, were made by Fable 5.2 and GPT-6.2 Astra.",
+        "features": [
+            "由 @_satyam_ai 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "完全跑在 Chrome 里的 WebGPU 赛车游戏，引擎是作者从零写的，赛车等大部分素材由 Fable 5.2 和 GPT-6.2 Astra 做；要开 GPU 加速的 Chrome",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @_satyam_ai with Claude Fable 5.2",
+            "A racing game running entirely in Chrome on WebGPU, on an engine the author is writing from scratch. Most assets, including the car, were made by Fable 5.2 and GPT-6.2 Astra.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "ashgate-a-sci-fi",
+        "slug": "ashgate-a-sci-fi-turn-based-rpg",
+        "title": "Ashgate 科幻回合制 RPG",
+        "titleEn": "Ashgate — a sci-fi turn-based RPG",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "kevin_t_ngo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "kevin_t_ngo"
+        ],
+        "rating": 4.7,
+        "ratingCount": 882,
+        "plays": "15.8K",
+        "playsNum": 15780,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-09",
+        "developer": "@kevin_t_ngo (Claude Fable 5.2)",
+        "developerEn": "@kevin_t_ngo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://kevintngo.github.io/ashgate/",
+        "originalUrl": "https://x.com/kevin_t_ngo/status/2130441103069634673",
+        "githubUrl": "https://x.com/kevin_t_ngo",
+        "cover": "assets/covers/ashgate-a-sci-fi.webp",
+        "gif": "assets/gifs/ashgate-a-sci-fi.gif",
+        "summary": "浏览器里直接玩的科幻回合制 RPG，用 fal 和 Fable 5.2 做的",
+        "summaryEn": "A sci-fi turn-based RPG you can play in the browser, made with fal and Fable 5.2.",
+        "description": "《Ashgate 科幻回合制 RPG》是由 @kevin_t_ngo 使用 Claude Fable 5.2 制作的网页游戏。浏览器里直接玩的科幻回合制 RPG，用 fal 和 Fable 5.2 做的",
+        "descriptionEn": "Ashgate — a sci-fi turn-based RPG is a browser game created by @kevin_t_ngo with Claude Fable 5.2. A sci-fi turn-based RPG you can play in the browser, made with fal and Fable 5.2.",
+        "features": [
+            "由 @kevin_t_ngo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "浏览器里直接玩的科幻回合制 RPG，用 fal 和 Fable 5.2 做的",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @kevin_t_ngo with Claude Fable 5.2",
+            "A sci-fi turn-based RPG you can play in the browser, made with fal and Fable 5.2.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "firefly-jar-catch-fireflies",
+        "slug": "firefly-jar-catch-fireflies-before-night-falls",
+        "title": "Firefly Jar 天黑前捉萤火虫",
+        "titleEn": "Firefly Jar — catch fireflies before night falls",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "prasenx"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "prasenx"
+        ],
+        "rating": 4.7,
+        "ratingCount": 853,
+        "plays": "15.5K",
+        "playsNum": 15528,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-27",
+        "developer": "@prasenx (Claude Fable 5.2)",
+        "developerEn": "@prasenx (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://starknightt.github.io/firefly-jar",
+        "originalUrl": "https://x.com/prasenx/status/2125980702336549056",
+        "githubUrl": "https://github.com/StarKnightt/firefly-jar",
+        "cover": "assets/covers/firefly-jar-catch-fireflies.webp",
+        "gif": "assets/gifs/firefly-jar-catch-fireflies.gif",
+        "summary": "八岁那年的夏夜：在草地上散步，天黑前把二十只萤火虫捉进玻璃罐，再把它们放走；浏览器里直接玩",
+        "summaryEn": "A summer evening when you were eight: wander the meadow, catch twenty fireflies in a glass jar before dark, then let them go. Plays in the browser.",
+        "description": "《Firefly Jar 天黑前捉萤火虫》是由 @prasenx 使用 Claude Fable 5.2 制作的网页游戏。八岁那年的夏夜：在草地上散步，天黑前把二十只萤火虫捉进玻璃罐，再把它们放走；浏览器里直接玩",
+        "descriptionEn": "Firefly Jar — catch fireflies before night falls is a browser game created by @prasenx with Claude Fable 5.2. A summer evening when you were eight: wander the meadow, catch twenty fireflies in a glass jar before dark, then let them go. Plays in the browser.",
+        "features": [
+            "由 @prasenx 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "八岁那年的夏夜：在草地上散步，天黑前把二十只萤火虫捉进玻璃罐，再把它们放走；浏览器里直接玩",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @prasenx with Claude Fable 5.2",
+            "A summer evening when you were eight: wander the meadow, catch twenty fireflies in a glass jar before dark, then let them go. Plays in the browser.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "fly-in-kit-a",
+        "slug": "fly-in-kit-a-flying-mini-game-for",
+        "title": "Fly-In Kit 给咖啡店做的飞行小游戏",
+        "titleEn": "Fly-In Kit: a flying mini-game for a café",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "AmirMushich"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "AmirMushich"
+        ],
+        "rating": 4.7,
+        "ratingCount": 808,
+        "plays": "15.1K",
+        "playsNum": 15136,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-17",
+        "developer": "@AmirMushich (Claude Fable 5.2)",
+        "developerEn": "@AmirMushich (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://github.com/amirmushichge/fly-in-kit",
+        "originalUrl": "https://x.com/AmirMushich/status/2122421769462284615",
+        "githubUrl": "https://x.com/AmirMushich",
+        "cover": "assets/covers/fly-in-kit-a.webp",
+        "gif": "assets/gifs/fly-in-kit-a.gif",
+        "summary": "按真实街道重建咖啡店周边 7,970 栋楼，飞行收集 5 颗咖啡豆、降落屋顶换一杯免费咖啡；可换成地图上任何店铺",
+        "summaryEn": "It rebuilds the real streets around a coffee shop, 7,970 buildings: fly, collect 5 beans and land on the roof to win a free coffee. Works for any business on the map.",
+        "description": "《Fly-In Kit 给咖啡店做的飞行小游戏》是由 @AmirMushich 使用 Claude Fable 5.2 制作的网页游戏。按真实街道重建咖啡店周边 7,970 栋楼，飞行收集 5 颗咖啡豆、降落屋顶换一杯免费咖啡；可换成地图上任何店铺",
+        "descriptionEn": "Fly-In Kit: a flying mini-game for a café is a browser game created by @AmirMushich with Claude Fable 5.2. It rebuilds the real streets around a coffee shop, 7,970 buildings: fly, collect 5 beans and land on the roof to win a free coffee. Works for any business on the map.",
+        "features": [
+            "由 @AmirMushich 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "按真实街道重建咖啡店周边 7,970 栋楼，飞行收集 5 颗咖啡豆、降落屋顶换一杯免费咖啡；可换成地图上任何店铺",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @AmirMushich with Claude Fable 5.2",
+            "It rebuilds the real streets around a coffee shop, 7,970 buildings: fly, collect 5 beans and land on the roof to win a free coffee. Works for any business on the map.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "thunder-valley-dino-chase",
+        "slug": "thunder-valley-dino-chase",
+        "title": "Thunder Valley 恐龙追逐",
+        "titleEn": "Thunder Valley dino chase",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "WebGL",
+            "像素风",
+            "loktar00"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "WebGL",
+            "Pixel Art",
+            "loktar00"
+        ],
+        "rating": 4.6,
+        "ratingCount": 763,
+        "plays": "14.7K",
+        "playsNum": 14744,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@loktar00 (Claude Fable 5.2)",
+        "developerEn": "@loktar00 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://loktar00.github.io/llm-test-pages/fable52-dino-chase/",
+        "originalUrl": "https://x.com/loktar00/status/2120905457380507991",
+        "githubUrl": "https://x.com/loktar00",
+        "cover": "assets/covers/thunder-valley-dino-chase.webp",
+        "gif": "assets/gifs/thunder-valley-dino-chase.gif",
+        "summary": "不用引擎和库，自己写的 WebGL 渲染器，恐龙和树都是一层层像素叠成的 3D",
+        "summaryEn": "Vanilla JS with its own WebGL renderer; dinos, trees and terrain are stacked 2D pixel slices.",
+        "description": "《Thunder Valley 恐龙追逐》是由 @loktar00 使用 Claude Fable 5.2 制作的网页游戏。不用引擎和库，自己写的 WebGL 渲染器，恐龙和树都是一层层像素叠成的 3D",
+        "descriptionEn": "Thunder Valley dino chase is a browser game created by @loktar00 with Claude Fable 5.2. Vanilla JS with its own WebGL renderer; dinos, trees and terrain are stacked 2D pixel slices.",
+        "features": [
+            "由 @loktar00 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "不用引擎和库，自己写的 WebGL 渲染器，恐龙和树都是一层层像素叠成的 3D",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @loktar00 with Claude Fable 5.2",
+            "Vanilla JS with its own WebGL renderer; dinos, trees and terrain are stacked 2D pixel slices.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "kuzushi-an-open-source",
+        "slug": "kuzushi-an-open-source-game-written-by-fable",
+        "title": "KUZUSHI 崩し",
+        "titleEn": "KUZUSHI — an open-source game written by Fable and Opus",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "3D",
+            "PixiJS"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "3D",
+            "PixiJS"
+        ],
+        "rating": 4.6,
+        "ratingCount": 725,
+        "plays": "14.4K",
+        "playsNum": 14408,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-27",
+        "developer": "@PixiJS (Claude Fable 5.2)",
+        "developerEn": "@PixiJS (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://goodstuff.pixijs.io/kuzushi/",
+        "originalUrl": "https://x.com/PixiJS/status/2126137684506619982",
+        "githubUrl": "https://github.com/pixijs/open-games/tree/main/kuzushi",
+        "cover": "assets/covers/kuzushi-an-open-source.webp",
+        "gif": "assets/gifs/kuzushi-an-open-source.gif",
+        "summary": "PixiJS 官方放出的开源游戏，完全由 Fable 和 Opus 写成，基于面向 Agent 的 ECS 运行时 Ritmo 和 PixiJS 3D；浏览器里直接玩",
+        "summaryEn": "An open-source game PixiJS released, written entirely by Fable and Opus. Built on Ritmo, the agent-first ECS runtime, with PixiJS 3D. Plays in the browser.",
+        "description": "《KUZUSHI 崩し》是由 @PixiJS 使用 Claude Fable 5.2 制作的网页游戏。PixiJS 官方放出的开源游戏，完全由 Fable 和 Opus 写成，基于面向 Agent 的 ECS 运行时 Ritmo 和 PixiJS 3D；浏览器里直接玩",
+        "descriptionEn": "KUZUSHI — an open-source game written by Fable and Opus is a browser game created by @PixiJS with Claude Fable 5.2. An open-source game PixiJS released, written entirely by Fable and Opus. Built on Ritmo, the agent-first ECS runtime, with PixiJS 3D. Plays in the browser.",
+        "features": [
+            "由 @PixiJS 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "PixiJS 官方放出的开源游戏，完全由 Fable 和 Opus 写成，基于面向 Agent 的 ECS 运行时 Ritmo 和 PixiJS 3D；浏览器里直接玩",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @PixiJS with Claude Fable 5.2",
+            "An open-source game PixiJS released, written entirely by Fable and Opus. Built on Ritmo, the agent-first ECS runtime, with PixiJS 3D. Plays in the browser.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "drift-veresk-9",
+        "slug": "drift-veresk-9",
+        "title": "DRIFT: Veresk-9 小行星带空间站解谜",
+        "titleEn": "DRIFT: Veresk-9",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "3D",
+            "解谜",
+            "漂移",
+            "Rencrypta"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "3D",
+            "Puzzle",
+            "Drift",
+            "Rencrypta"
+        ],
+        "rating": 4.6,
+        "ratingCount": 702,
+        "plays": "14.2K",
+        "playsNum": 14212,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-20",
+        "developer": "@Rencrypta (Claude Fable 5.2)",
+        "developerEn": "@Rencrypta (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "http://drift.harma.cc/en",
+        "originalUrl": "https://x.com/Rencrypta/status/2123527249064321465",
+        "githubUrl": "https://x.com/Rencrypta",
+        "cover": "assets/covers/drift-veresk-9.webp",
+        "gif": "assets/gifs/drift-veresk-9.gif",
+        "summary": "第一人称 3D 太空解谜：23 世纪小行星带，飞去一座死掉的采矿站关掉信标，却发现船员从没撤离；有聊天记录、语音日志和藏起来的秘密，桌面浏览器直接玩",
+        "summaryEn": "A first-person 3D space puzzle game in the browser. Fly to a dead mining station in the asteroid belt to silence its beacon, and find the crew never evacuated.",
+        "description": "《DRIFT: Veresk-9 小行星带空间站解谜》是由 @Rencrypta 使用 Claude Fable 5.2 制作的网页游戏。第一人称 3D 太空解谜：23 世纪小行星带，飞去一座死掉的采矿站关掉信标，却发现船员从没撤离；有聊天记录、语音日志和藏起来的秘密，桌面浏览器直接玩",
+        "descriptionEn": "DRIFT: Veresk-9 is a browser game created by @Rencrypta with Claude Fable 5.2. A first-person 3D space puzzle game in the browser. Fly to a dead mining station in the asteroid belt to silence its beacon, and find the crew never evacuated.",
+        "features": [
+            "由 @Rencrypta 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "第一人称 3D 太空解谜：23 世纪小行星带，飞去一座死掉的采矿站关掉信标，却发现船员从没撤离；有聊天记录、语音日志和藏起来的秘密，桌面浏览器直接玩",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Rencrypta with Claude Fable 5.2",
+            "A first-person 3D space puzzle game in the browser. Fly to a dead mining station in the asteroid belt to silence its beacon, and find the crew never evacuated.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "ink-flight",
+        "slug": "ink-flight",
+        "title": "Ink Flight 飞过速写本的纸飞机",
+        "titleEn": "Ink Flight",
+        "category": "3A冒险",
+        "categoryEn": "3A Adventure",
+        "categoryId": "adventure",
+        "tags": [
+            "Claude Fable 5.2",
+            "3A冒险",
+            "3D",
+            "prasenx"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "3A Adventure",
+            "3D",
+            "prasenx"
+        ],
+        "rating": 4.6,
+        "ratingCount": 696,
+        "plays": "14.2K",
+        "playsNum": 14156,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-20",
+        "developer": "@prasenx (Claude Fable 5.2)",
+        "developerEn": "@prasenx (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://wavedash.com/games/ink-flight",
+        "originalUrl": "https://x.com/prasenx/status/2123467881170243808",
+        "githubUrl": "https://github.com/StarKnightt/ink-flight",
+        "cover": "assets/covers/ink-flight.webp",
+        "gif": "assets/gifs/ink-flight.gif",
+        "summary": "开着一架折出来的纸飞机飞过它用代码画的世界，没用图片和 3D 模型，浏览器里直接飞",
+        "summaryEn": "Fly a folded paper plane through a world drawn entirely in code. No images, no 3D models, playable in the browser.",
+        "description": "《Ink Flight 飞过速写本的纸飞机》是由 @prasenx 使用 Claude Fable 5.2 制作的网页游戏。开着一架折出来的纸飞机飞过它用代码画的世界，没用图片和 3D 模型，浏览器里直接飞",
+        "descriptionEn": "Ink Flight is a browser game created by @prasenx with Claude Fable 5.2. Fly a folded paper plane through a world drawn entirely in code. No images, no 3D models, playable in the browser.",
+        "features": [
+            "由 @prasenx 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "开着一架折出来的纸飞机飞过它用代码画的世界，没用图片和 3D 模型，浏览器里直接飞",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @prasenx with Claude Fable 5.2",
+            "Fly a folded paper plane through a world drawn entirely in code. No images, no 3D models, playable in the browser.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "age-of-epochs-a",
+        "slug": "age-of-epochs-a-holiday-break-game",
+        "title": "Age of Epochs 假期做的策略游戏",
+        "titleEn": "Age of Epochs — a holiday-break game",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "sokrypton"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "sokrypton"
+        ],
+        "rating": 4.6,
+        "ratingCount": 683,
+        "plays": "14.0K",
+        "playsNum": 14044,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-30",
+        "developer": "@sokrypton (Claude Fable 5.2)",
+        "developerEn": "@sokrypton (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://ageofepochs.com",
+        "originalUrl": "https://x.com/sokrypton/status/2126919540638691352",
+        "githubUrl": "https://x.com/sokrypton",
+        "cover": "assets/covers/age-of-epochs-a.webp",
+        "gif": "assets/gifs/age-of-epochs-a.gif",
+        "summary": "假期项目：浏览器里玩的游戏，用 Opus 5.5 和 Fable 5.2 开发，配乐来自 Suno，片头动画来自 Gemini",
+        "summaryEn": "A holiday-break project that plays in the browser. The game was developed with Opus 5.5 and Fable 5.2, with a Suno music cover and a Gemini logo animation.",
+        "description": "《Age of Epochs 假期做的策略游戏》是由 @sokrypton 使用 Claude Fable 5.2 制作的网页游戏。假期项目：浏览器里玩的游戏，用 Opus 5.5 和 Fable 5.2 开发，配乐来自 Suno，片头动画来自 Gemini",
+        "descriptionEn": "Age of Epochs — a holiday-break game is a browser game created by @sokrypton with Claude Fable 5.2. A holiday-break project that plays in the browser. The game was developed with Opus 5.5 and Fable 5.2, with a Suno music cover and a Gemini logo animation.",
+        "features": [
+            "由 @sokrypton 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "假期项目：浏览器里玩的游戏，用 Opus 5.5 和 Fable 5.2 开发，配乐来自 Suno，片头动画来自 Gemini",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @sokrypton with Claude Fable 5.2",
+            "A holiday-break project that plays in the browser. The game was developed with Opus 5.5 and Fable 5.2, with a Suno music cover and a Gemini logo animation.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "ashen-vigil",
+        "slug": "ashen-vigil",
+        "title": "ASHEN VIGIL 余烬守夜",
+        "titleEn": "ASHEN VIGIL",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "3D",
+            "CapyCola"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "3D",
+            "CapyCola"
+        ],
+        "rating": 4.6,
+        "ratingCount": 677,
+        "plays": "14.0K",
+        "playsNum": 13988,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-22",
+        "developer": "@CapyCola (Claude Fable 5.2)",
+        "developerEn": "@CapyCola (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn",
+        "originalUrl": "https://x.com/CapyCola/status/2123707546779451602",
+        "githubUrl": "https://x.com/CapyCola",
+        "cover": "assets/covers/ashen-vigil.webp",
+        "gif": "assets/gifs/ashen-vigil.gif",
+        "summary": "只发一句话做出的 3D 类吸血鬼幸存者：雨夜修道院废墟里撑过 5 分钟，5 种武器、7 种强化、4 种杂兵和一个 Boss；约 6900 行代码，画面和声音全由代码生成",
+        "summaryEn": "A 3D survivors-like made from a single message: last 5 minutes in a rainy ruined abbey with 5 weapons, 7 upgrades, 4 enemy types and a boss. About 6,900 lines of code, with every visual and sound generated in code.",
+        "description": "《ASHEN VIGIL 余烬守夜》是由 @CapyCola 使用 Claude Fable 5.2 制作的网页游戏。只发一句话做出的 3D 类吸血鬼幸存者：雨夜修道院废墟里撑过 5 分钟，5 种武器、7 种强化、4 种杂兵和一个 Boss；约 6900 行代码，画面和声音全由代码生成",
+        "descriptionEn": "ASHEN VIGIL is a browser game created by @CapyCola with Claude Fable 5.2. A 3D survivors-like made from a single message: last 5 minutes in a rainy ruined abbey with 5 weapons, 7 upgrades, 4 enemy types and a boss. About 6,900 lines of code, with every visual and sound generated in code.",
+        "features": [
+            "由 @CapyCola 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "只发一句话做出的 3D 类吸血鬼幸存者：雨夜修道院废墟里撑过 5 分钟，5 种武器、7 种强化、4 种杂兵和一个 Boss；约 6900 行代码，画面和声音全由代码生成",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @CapyCola with Claude Fable 5.2",
+            "A 3D survivors-like made from a single message: last 5 minutes in a rainy ruined abbey with 5 weapons, 7 upgrades, 4 enemy types and a boss. About 6,900 lines of code, with every visual and sound generated in code.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "kumokiri",
+        "slug": "kumokiri",
+        "title": "KUMOKIRI 水墨武士",
+        "titleEn": "KUMOKIRI",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "Three.js",
+            "aniketjart"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "Three.js",
+            "aniketjart"
+        ],
+        "rating": 4.6,
+        "ratingCount": 677,
+        "plays": "14.0K",
+        "playsNum": 13988,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@aniketjart (Claude Fable 5.2)",
+        "developerEn": "@aniketjart (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://app.usecrayon.ai/play/0cd7624e-1297-417e-a5be-b3c3036a496a",
+        "originalUrl": "https://x.com/aniketjart/status/2121101334900617631",
+        "githubUrl": "https://x.com/aniketjart",
+        "cover": "assets/covers/kumokiri.webp",
+        "gif": "assets/gifs/kumokiri.gif",
+        "summary": "绘画风的武士游戏，Fable 5.2 + Crayon + three.js",
+        "summaryEn": "A painterly samurai game made with Fable 5.2, Crayon and three.js.",
+        "description": "《KUMOKIRI 水墨武士》是由 @aniketjart 使用 Claude Fable 5.2 制作的网页游戏。绘画风的武士游戏，Fable 5.2 + Crayon + three.js",
+        "descriptionEn": "KUMOKIRI is a browser game created by @aniketjart with Claude Fable 5.2. A painterly samurai game made with Fable 5.2, Crayon and three.js.",
+        "features": [
+            "由 @aniketjart 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "绘画风的武士游戏，Fable 5.2 + Crayon + three.js",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @aniketjart with Claude Fable 5.2",
+            "A painterly samurai game made with Fable 5.2, Crayon and three.js.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "leonida-springs-a-gta",
+        "slug": "leonida-springs-a-gta-style-boating-game",
+        "title": "Leonida Springs GTA 风开船游戏",
+        "titleEn": "Leonida Springs — a GTA-style boating game",
+        "category": "3A冒险",
+        "categoryEn": "3A Adventure",
+        "categoryId": "adventure",
+        "tags": [
+            "Claude Fable 5.2",
+            "3A冒险",
+            "3D",
+            "Three.js",
+            "notjazii"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "3A Adventure",
+            "3D",
+            "Three.js",
+            "notjazii"
+        ],
+        "rating": 4.6,
+        "ratingCount": 661,
+        "plays": "13.8K",
+        "playsNum": 13848,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-08",
+        "developer": "@notjazii (Claude Fable 5.2)",
+        "developerEn": "@notjazii (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://tests.jazii.dev/tests/fable-5-2-leonida-springs/",
+        "originalUrl": "https://x.com/notjazii/status/2130291304059797834",
+        "githubUrl": "https://github.com/ItsJazii/Leonida-Springs",
+        "cover": "assets/covers/leonida-springs-a-gta.webp",
+        "gif": "assets/gifs/leonida-springs-a-gta.gif",
+        "summary": "一天做出的 GTA 风格开船游戏：Fable 5.2 用 Tripo 生成 3D 模型、Blender 做动画、Three.js 渲染",
+        "summaryEn": "A GTA-style boating game made in one day. Fable 5.2 used Tripo for the 3D models, Blender for the animations and Three.js for rendering.",
+        "description": "《Leonida Springs GTA 风开船游戏》是由 @notjazii 使用 Claude Fable 5.2 制作的网页游戏。一天做出的 GTA 风格开船游戏：Fable 5.2 用 Tripo 生成 3D 模型、Blender 做动画、Three.js 渲染",
+        "descriptionEn": "Leonida Springs — a GTA-style boating game is a browser game created by @notjazii with Claude Fable 5.2. A GTA-style boating game made in one day. Fable 5.2 used Tripo for the 3D models, Blender for the animations and Three.js for rendering.",
+        "features": [
+            "由 @notjazii 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一天做出的 GTA 风格开船游戏：Fable 5.2 用 Tripo 生成 3D 模型、Blender 做动画、Three.js 渲染",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @notjazii with Claude Fable 5.2",
+            "A GTA-style boating game made in one day. Fable 5.2 used Tripo for the 3D models, Blender for the animations and Three.js for rendering.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "small-zero-racing-evolved",
+        "slug": "small-zero-racing-evolved-a-racing-game-on",
+        "title": "Small Zero: Racing Evolved 赛车游戏",
+        "titleEn": "Small Zero: Racing Evolved — a racing game on Spawn",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "3D",
+            "Smallzero"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "3D",
+            "Smallzero"
+        ],
+        "rating": 4.6,
+        "ratingCount": 661,
+        "plays": "13.8K",
+        "playsNum": 13848,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-30",
+        "developer": "@Smallzero (Claude Fable 5.2)",
+        "developerEn": "@Smallzero (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.spawn.co/@smallzero/small-zero-racing-evolved",
+        "originalUrl": "https://x.com/Smallzero/status/2127217486542340235",
+        "githubUrl": "https://x.com/Smallzero",
+        "cover": "assets/covers/small-zero-racing-evolved.webp",
+        "gif": "assets/gifs/small-zero-racing-evolved.gif",
+        "summary": "在 Spawn 上用 Fable 5.2 做的 3D 赛车游戏；作者每出一个新模型都拿赛车游戏当测试，说这是目前做到的最高水平",
+        "summaryEn": "A 3D racing game made with Fable 5.2 on Spawn. The author builds a racing game as a benchmark for every new model and calls this one the peak so far.",
+        "description": "《Small Zero: Racing Evolved 赛车游戏》是由 @Smallzero 使用 Claude Fable 5.2 制作的网页游戏。在 Spawn 上用 Fable 5.2 做的 3D 赛车游戏；作者每出一个新模型都拿赛车游戏当测试，说这是目前做到的最高水平",
+        "descriptionEn": "Small Zero: Racing Evolved — a racing game on Spawn is a browser game created by @Smallzero with Claude Fable 5.2. A 3D racing game made with Fable 5.2 on Spawn. The author builds a racing game as a benchmark for every new model and calls this one the peak so far.",
+        "features": [
+            "由 @Smallzero 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "在 Spawn 上用 Fable 5.2 做的 3D 赛车游戏；作者每出一个新模型都拿赛车游戏当测试，说这是目前做到的最高水平",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Smallzero with Claude Fable 5.2",
+            "A 3D racing game made with Fable 5.2 on Spawn. The author builds a racing game as a benchmark for every new model and calls this one the peak so far.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "pogo-riot",
+        "slug": "pogo-riot",
+        "title": "Pogo Riot 弹跳杆射击",
+        "titleEn": "Pogo Riot",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "Pumpnasterr"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "Pumpnasterr"
+        ],
+        "rating": 4.6,
+        "ratingCount": 654,
+        "plays": "13.8K",
+        "playsNum": 13792,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-14",
+        "developer": "@Pumpnasterr (Claude Fable 5.2)",
+        "developerEn": "@Pumpnasterr (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.spawn.co/@abbidabbi/pogo-riot",
+        "originalUrl": "https://x.com/Pumpnasterr/status/2121343507885682917",
+        "githubUrl": "https://x.com/Pumpnasterr",
+        "cover": "assets/covers/pogo-riot.webp",
+        "gif": "assets/gifs/pogo-riot.gif",
+        "summary": "多人混战 FPS，踩着弹跳杆一边跳一边瞄准",
+        "summaryEn": "A free-for-all FPS where you bounce on a pogo stick and aim at the same time.",
+        "description": "《Pogo Riot 弹跳杆射击》是由 @Pumpnasterr 使用 Claude Fable 5.2 制作的网页游戏。多人混战 FPS，踩着弹跳杆一边跳一边瞄准",
+        "descriptionEn": "Pogo Riot is a browser game created by @Pumpnasterr with Claude Fable 5.2. A free-for-all FPS where you bounce on a pogo stick and aim at the same time.",
+        "features": [
+            "由 @Pumpnasterr 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "多人混战 FPS，踩着弹跳杆一边跳一边瞄准",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Pumpnasterr with Claude Fable 5.2",
+            "A free-for-all FPS where you bounce on a pogo stick and aim at the same time.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "save-the-world",
+        "slug": "save-the-world",
+        "title": "Save the World 拯救世界",
+        "titleEn": "Save the World",
+        "category": "3A冒险",
+        "categoryEn": "3A Adventure",
+        "categoryId": "adventure",
+        "tags": [
+            "Claude Fable 5.2",
+            "3A冒险",
+            "3D",
+            "global_techgirl"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "3A Adventure",
+            "3D",
+            "global_techgirl"
+        ],
+        "rating": 4.6,
+        "ratingCount": 651,
+        "plays": "13.8K",
+        "playsNum": 13764,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@global_techgirl (Claude Fable 5.2)",
+        "developerEn": "@global_techgirl (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://save-the-world-fable.vercel.app/",
+        "originalUrl": "https://x.com/global_techgirl/status/2120246750459961453",
+        "githubUrl": "https://x.com/global_techgirl",
+        "cover": "assets/covers/save-the-world.webp",
+        "gif": "assets/gifs/save-the-world.gif",
+        "summary": "街道、3D 模型和音效都是它做或找的，宣传视频也是它自己玩着录的；电脑上玩最好",
+        "summaryEn": "It built the street, found the 3D models and sounds, and played the game itself to record the trailer. Best on a laptop.",
+        "description": "《Save the World 拯救世界》是由 @global_techgirl 使用 Claude Fable 5.2 制作的网页游戏。街道、3D 模型和音效都是它做或找的，宣传视频也是它自己玩着录的；电脑上玩最好",
+        "descriptionEn": "Save the World is a browser game created by @global_techgirl with Claude Fable 5.2. It built the street, found the 3D models and sounds, and played the game itself to record the trailer. Best on a laptop.",
+        "features": [
+            "由 @global_techgirl 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "街道、3D 模型和音效都是它做或找的，宣传视频也是它自己玩着录的；电脑上玩最好",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @global_techgirl with Claude Fable 5.2",
+            "It built the street, found the 3D models and sounds, and played the game itself to record the trailer. Best on a laptop.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "skein-an-action-combat",
+        "slug": "skein-an-action-combat-micro-mmo-in-the",
+        "title": "SKEIN 浏览器里的动作战斗小型 MMO",
+        "titleEn": "SKEIN — an action combat micro-MMO in the browser",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "MMO",
+            "Pumpnasterr"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "MMO",
+            "Pumpnasterr"
+        ],
+        "rating": 4.6,
+        "ratingCount": 648,
+        "plays": "13.7K",
+        "playsNum": 13736,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-08",
+        "developer": "@Pumpnasterr (Claude Fable 5.2)",
+        "developerEn": "@Pumpnasterr (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.spawn.co/@abbidabbi/skein",
+        "originalUrl": "https://x.com/Pumpnasterr/status/2130134186958668208",
+        "githubUrl": "https://x.com/Pumpnasterr",
+        "cover": "assets/covers/skein-an-action-combat.webp",
+        "gif": "assets/gifs/skein-an-action-combat.gif",
+        "summary": "作者在 Spawn 7 里用 Fable 5.2 每天做 10 小时做出来的：500 多件可换装备、连招战斗、手写剧情任务，两个种族争夺一个破碎的世界，已开放抢先体验",
+        "summaryEn": "Built in Spawn 7 with Fable 5.2, ten hours a day: 500+ pieces of modular gear, combo combat, handwritten quests, and two races fighting over a broken world. Live in early access.",
+        "description": "《SKEIN 浏览器里的动作战斗小型 MMO》是由 @Pumpnasterr 使用 Claude Fable 5.2 制作的网页游戏。作者在 Spawn 7 里用 Fable 5.2 每天做 10 小时做出来的：500 多件可换装备、连招战斗、手写剧情任务，两个种族争夺一个破碎的世界，已开放抢先体验",
+        "descriptionEn": "SKEIN — an action combat micro-MMO in the browser is a browser game created by @Pumpnasterr with Claude Fable 5.2. Built in Spawn 7 with Fable 5.2, ten hours a day: 500+ pieces of modular gear, combo combat, handwritten quests, and two races fighting over a broken world. Live in early access.",
+        "features": [
+            "由 @Pumpnasterr 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "作者在 Spawn 7 里用 Fable 5.2 每天做 10 小时做出来的：500 多件可换装备、连招战斗、手写剧情任务，两个种族争夺一个破碎的世界，已开放抢先体验",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Pumpnasterr with Claude Fable 5.2",
+            "Built in Spawn 7 with Fable 5.2, ten hours a day: 500+ pieces of modular gear, combo combat, handwritten quests, and two races fighting over a broken world. Live in early access.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "xiyou-x-a-journey",
+        "slug": "xiyou-x-a-journey-to-the-west-tower",
+        "title": "西游X 西游题材塔防",
+        "titleEn": "Xiyou X: a Journey to the West tower defense",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "塔防",
+            "PhyrexNi"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Tower Defense",
+            "PhyrexNi"
+        ],
+        "rating": 4.6,
+        "ratingCount": 638,
+        "plays": "13.7K",
+        "playsNum": 13652,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-18",
+        "developer": "@PhyrexNi (Claude Fable 5.2)",
+        "developerEn": "@PhyrexNi (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://nisen0808-web.github.io/xiyou-td-play/",
+        "originalUrl": "https://x.com/PhyrexNi/status/2122602578978709908",
+        "githubUrl": "https://x.com/PhyrexNi",
+        "cover": "assets/covers/xiyou-x-a-journey.webp",
+        "gif": "assets/gifs/xiyou-x-a-journey.gif",
+        "summary": "西游题材塔防测试版：八个关卡、五种难度，可抽特殊角色卡；网页和手机浏览器都能玩，横屏体验更好",
+        "summaryEn": "A tower defense test build with eight levels, five difficulties and special character cards to draw. Runs in desktop and mobile browsers, best in landscape.",
+        "description": "《西游X 西游题材塔防》是由 @PhyrexNi 使用 Claude Fable 5.2 制作的网页游戏。西游题材塔防测试版：八个关卡、五种难度，可抽特殊角色卡；网页和手机浏览器都能玩，横屏体验更好",
+        "descriptionEn": "Xiyou X: a Journey to the West tower defense is a browser game created by @PhyrexNi with Claude Fable 5.2. A tower defense test build with eight levels, five difficulties and special character cards to draw. Runs in desktop and mobile browsers, best in landscape.",
+        "features": [
+            "由 @PhyrexNi 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "西游题材塔防测试版：八个关卡、五种难度，可抽特殊角色卡；网页和手机浏览器都能玩，横屏体验更好",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @PhyrexNi with Claude Fable 5.2",
+            "A tower defense test build with eight levels, five difficulties and special character cards to draw. Runs in desktop and mobile browsers, best in landscape.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "kestrel-head-solstice-racing",
+        "slug": "kestrel-head-solstice-racing",
+        "title": "Kestrel Head 赛车（Solstice 引擎）",
+        "titleEn": "Kestrel Head — Solstice racing",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "SamGCoder"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "SamGCoder"
+        ],
+        "rating": 4.6,
+        "ratingCount": 629,
+        "plays": "13.6K",
+        "playsNum": 13568,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@SamGCoder (Claude Fable 5.2)",
+        "developerEn": "@SamGCoder (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://samg-coder.github.io/solstice-racing/",
+        "originalUrl": "https://x.com/SamGCoder/status/2120044542087070066",
+        "githubUrl": "https://github.com/SamG-Coder/solstice-racing",
+        "cover": "assets/covers/kestrel-head-solstice-racing.webp",
+        "gif": "assets/gifs/kestrel-head-solstice-racing.gif",
+        "summary": "用作者自己的 Rust + WebGPU 引擎；在 Blender 里建了保时捷 992 GT3 R 和 3 公里海岛赛道，支持手柄",
+        "summaryEn": "Built on the author's own Rust + WebGPU engine: a Porsche 992 GT3 R modeled in Blender and a 3 km island circuit. Controller support.",
+        "description": "《Kestrel Head 赛车（Solstice 引擎）》是由 @SamGCoder 使用 Claude Fable 5.2 制作的网页游戏。用作者自己的 Rust + WebGPU 引擎；在 Blender 里建了保时捷 992 GT3 R 和 3 公里海岛赛道，支持手柄",
+        "descriptionEn": "Kestrel Head — Solstice racing is a browser game created by @SamGCoder with Claude Fable 5.2. Built on the author's own Rust + WebGPU engine: a Porsche 992 GT3 R modeled in Blender and a 3 km island circuit. Controller support.",
+        "features": [
+            "由 @SamGCoder 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "用作者自己的 Rust + WebGPU 引擎；在 Blender 里建了保时捷 992 GT3 R 和 3 公里海岛赛道，支持手柄",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @SamGCoder with Claude Fable 5.2",
+            "Built on the author's own Rust + WebGPU engine: a Porsche 992 GT3 R modeled in Blender and a 3 km island circuit. Controller support.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "hitofude",
+        "slug": "hitofude",
+        "title": "HITOFUDE 一筆 水墨动作游戏",
+        "titleEn": "HITOFUDE",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "positronx_"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "positronx_"
+        ],
+        "rating": 4.6,
+        "ratingCount": 622,
+        "plays": "13.5K",
+        "playsNum": 13512,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@positronx_ (Claude Fable 5.2)",
+        "developerEn": "@positronx_ (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://shubhu121.github.io/hitdude/play/",
+        "originalUrl": "https://x.com/positronx_/status/2120374208043876422",
+        "githubUrl": "https://x.com/positronx_",
+        "cover": "assets/covers/hitofude.webp",
+        "gif": "assets/gifs/hitofude.gif",
+        "summary": "每一帧都是代码画的墨；Boss 会擦掉关卡，你的剑是一支毛笔",
+        "summaryEn": "Every frame brushed in code as sumi ink on paper. The boss erases the level; your sword is a paintbrush.",
+        "description": "《HITOFUDE 一筆 水墨动作游戏》是由 @positronx_ 使用 Claude Fable 5.2 制作的网页游戏。每一帧都是代码画的墨；Boss 会擦掉关卡，你的剑是一支毛笔",
+        "descriptionEn": "HITOFUDE is a browser game created by @positronx_ with Claude Fable 5.2. Every frame brushed in code as sumi ink on paper. The boss erases the level; your sword is a paintbrush.",
+        "features": [
+            "由 @positronx_ 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "每一帧都是代码画的墨；Boss 会擦掉关卡，你的剑是一支毛笔",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @positronx_ with Claude Fable 5.2",
+            "Every frame brushed in code as sumi ink on paper. The boss erases the level; your sword is a paintbrush.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "paper-snow-a-snow",
+        "slug": "paper-snow-a-snow-day-game-in-one",
+        "title": "Paper Snow 纸片小镇的下雪天",
+        "titleEn": "Paper Snow — a snow day game in one HTML file",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "3D",
+            "prasenx"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "3D",
+            "prasenx"
+        ],
+        "rating": 4.6,
+        "ratingCount": 610,
+        "plays": "13.4K",
+        "playsNum": 13400,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-30",
+        "developer": "@prasenx (Claude Fable 5.2)",
+        "developerEn": "@prasenx (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://starknightt.github.io/paper-snow",
+        "originalUrl": "https://x.com/prasenx/status/2126314965833560130",
+        "githubUrl": "https://github.com/StarKnightt/paper-snow",
+        "cover": "assets/covers/paper-snow-a-snow.webp",
+        "gif": "assets/gifs/paper-snow-a-snow.gif",
+        "summary": "雪后清晨的纸片小镇小游戏，整个作品是一个 98KB 的 HTML 文件，没有图片、3D 模型和音频文件",
+        "summaryEn": "A cozy snow day game set in a paper town. The whole thing is a single 98 KB HTML file with no images, 3D models or sound files.",
+        "description": "《Paper Snow 纸片小镇的下雪天》是由 @prasenx 使用 Claude Fable 5.2 制作的网页游戏。雪后清晨的纸片小镇小游戏，整个作品是一个 98KB 的 HTML 文件，没有图片、3D 模型和音频文件",
+        "descriptionEn": "Paper Snow — a snow day game in one HTML file is a browser game created by @prasenx with Claude Fable 5.2. A cozy snow day game set in a paper town. The whole thing is a single 98 KB HTML file with no images, 3D models or sound files.",
+        "features": [
+            "由 @prasenx 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "雪后清晨的纸片小镇小游戏，整个作品是一个 98KB 的 HTML 文件，没有图片、3D 模型和音频文件",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @prasenx with Claude Fable 5.2",
+            "A cozy snow day game set in a paper town. The whole thing is a single 98 KB HTML file with no images, 3D models or sound files.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "unwritten-an-open-world",
+        "slug": "unwritten-an-open-world-drawn-entirely-in-text",
+        "title": "UNWRITTEN 全用文字字符画的开放世界",
+        "titleEn": "UNWRITTEN: an open world drawn entirely in text characters",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "开放世界",
+            "Tetriss112"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "Open World",
+            "Tetriss112"
+        ],
+        "rating": 4.6,
+        "ratingCount": 606,
+        "plays": "13.4K",
+        "playsNum": 13372,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-25",
+        "developer": "@Tetriss112 (Claude Fable 5.2)",
+        "developerEn": "@Tetriss112 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://tetriss22.github.io/unwritten/",
+        "originalUrl": "https://x.com/Tetriss112/status/2125302656616849796",
+        "githubUrl": "https://github.com/Tetriss22/unwritten",
+        "cover": "assets/covers/unwritten-an-open-world.webp",
+        "gif": "assets/gifs/unwritten-an-open-world.gif",
+        "summary": "ASCII 开放世界动作游戏：世界正被一个词一个词删掉，你是最后一位能把它写回来的抄写员；五片大陆、骑马作战、三种武器、火与闪电，最终 Boss 叫 THE EDITOR；没有一张图片，墙、树、马和每根草都是文字字符，共 2,737 行代码",
+        "summaryEn": "An ASCII open-world action game. Something is deleting the world one word at a time, and you are the last Scribe who can write it back. Five lands, horseback combat, three weapons, fire and lightning, and a final boss called THE EDITOR. No image files, 2,737 lines of code.",
+        "description": "《UNWRITTEN 全用文字字符画的开放世界》是由 @Tetriss112 使用 Claude Fable 5.2 制作的网页游戏。ASCII 开放世界动作游戏：世界正被一个词一个词删掉，你是最后一位能把它写回来的抄写员；五片大陆、骑马作战、三种武器、火与闪电，最终 Boss 叫 THE EDITOR；没有一张图片，墙、树、马和每根草都是文字字符，共 2,737 行代码",
+        "descriptionEn": "UNWRITTEN: an open world drawn entirely in text characters is a browser game created by @Tetriss112 with Claude Fable 5.2. An ASCII open-world action game. Something is deleting the world one word at a time, and you are the last Scribe who can write it back. Five lands, horseback combat, three weapons, fire and lightning, and a final boss called THE EDITOR. No image files, 2,737 lines of code.",
+        "features": [
+            "由 @Tetriss112 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "ASCII 开放世界动作游戏：世界正被一个词一个词删掉，你是最后一位能把它写回来的抄写员；五片大陆、骑马作战、三种武器、火与闪电，最终 Boss 叫 THE EDITOR；没有一张图片，墙、树、马和每根草都是文字字符，共 2,737 行代码",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Tetriss112 with Claude Fable 5.2",
+            "An ASCII open-world action game. Something is deleting the world one word at a time, and you are the last Scribe who can write it back. Five lands, horseback combat, three weapons, fire and lightning, and a final boss called THE EDITOR. No image files, 2,737 lines of code.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "midnight-pass",
+        "slug": "midnight-pass",
+        "title": "Midnight Pass 山路漂移",
+        "titleEn": "Midnight Pass",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "物理引擎",
+            "漂移",
+            "andreysuperior"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Physics",
+            "Drift",
+            "andreysuperior"
+        ],
+        "rating": 4.6,
+        "ratingCount": 603,
+        "plays": "13.3K",
+        "playsNum": 13344,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-12",
+        "developer": "@andreysuperior (Claude Fable 5.2)",
+        "developerEn": "@andreysuperior (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL",
+        "originalUrl": "https://x.com/andreysuperior/status/2120666660130746458",
+        "githubUrl": "https://x.com/andreysuperior",
+        "cover": "assets/covers/midnight-pass.webp",
+        "gif": "assets/gifs/midnight-pass.gif",
+        "summary": "一个 HTML 文件、603 行、零素材；漂移物理、整座山和引擎声都是生成的",
+        "summaryEn": "One HTML file, 603 lines, zero assets: real drift physics, a generated mountain, synthesized engine and tyres.",
+        "description": "《Midnight Pass 山路漂移》是由 @andreysuperior 使用 Claude Fable 5.2 制作的网页游戏。一个 HTML 文件、603 行、零素材；漂移物理、整座山和引擎声都是生成的",
+        "descriptionEn": "Midnight Pass is a browser game created by @andreysuperior with Claude Fable 5.2. One HTML file, 603 lines, zero assets: real drift physics, a generated mountain, synthesized engine and tyres.",
+        "features": [
+            "由 @andreysuperior 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一个 HTML 文件、603 行、零素材；漂移物理、整座山和引擎声都是生成的",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @andreysuperior with Claude Fable 5.2",
+            "One HTML file, 603 lines, zero assets: real drift physics, a generated mountain, synthesized engine and tyres.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "zhiying-red-dragon-a",
+        "slug": "zhiying-red-dragon-a-shadow-puppet-action-game",
+        "title": "Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏",
+        "titleEn": "Zhiying · Red Dragon — a shadow-puppet action game",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "3D",
+            "gkxspace"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "3D",
+            "gkxspace"
+        ],
+        "rating": 4.6,
+        "ratingCount": 603,
+        "plays": "13.3K",
+        "playsNum": 13344,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-02",
+        "developer": "@gkxspace (Claude Fable 5.2)",
+        "developerEn": "@gkxspace (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://zhiying-60r.pages.dev",
+        "originalUrl": "https://x.com/gkxspace/status/2128090197900611635",
+        "githubUrl": "https://x.com/gkxspace",
+        "cover": "assets/covers/zhiying-red-dragon-a.webp",
+        "gif": "assets/gifs/zhiying-red-dragon-a.gif",
+        "summary": "东方剪纸皮影画风的 3D 动作游戏：水墨漆面实时倒影、冲击波涟漪、皮影幕布投影，能弹反弓箭、重斩破盾；Fable 5.2 编排、Opus 5.5 执行，模型用 Tripo 生成，浏览器里能玩",
+        "summaryEn": "A 3D action game in a Chinese paper-cut shadow-puppet style, with ink-lacquer reflections, shockwave ripples, arrow parries and shield-breaking heavy slashes. Orchestrated by Fable 5.2 and executed by Opus 5.5, with models from Tripo; playable in the browser.",
+        "description": "《Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏》是由 @gkxspace 使用 Claude Fable 5.2 制作的网页游戏。东方剪纸皮影画风的 3D 动作游戏：水墨漆面实时倒影、冲击波涟漪、皮影幕布投影，能弹反弓箭、重斩破盾；Fable 5.2 编排、Opus 5.5 执行，模型用 Tripo 生成，浏览器里能玩",
+        "descriptionEn": "Zhiying · Red Dragon — a shadow-puppet action game is a browser game created by @gkxspace with Claude Fable 5.2. A 3D action game in a Chinese paper-cut shadow-puppet style, with ink-lacquer reflections, shockwave ripples, arrow parries and shield-breaking heavy slashes. Orchestrated by Fable 5.2 and executed by Opus 5.5, with models from Tripo; playable in the browser.",
+        "features": [
+            "由 @gkxspace 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "东方剪纸皮影画风的 3D 动作游戏：水墨漆面实时倒影、冲击波涟漪、皮影幕布投影，能弹反弓箭、重斩破盾；Fable 5.2 编排、Opus 5.5 执行，模型用 Tripo 生成，浏览器里能玩",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @gkxspace with Claude Fable 5.2",
+            "A 3D action game in a Chinese paper-cut shadow-puppet style, with ink-lacquer reflections, shockwave ripples, arrow parries and shield-breaking heavy slashes. Orchestrated by Fable 5.2 and executed by Opus 5.5, with models from Tripo; playable in the browser.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "turbo-stack",
+        "slug": "turbo-stack",
+        "title": "Turbo Stack 精灵堆叠赛车",
+        "titleEn": "Turbo Stack",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "像素风",
+            "blueemi99"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Pixel Art",
+            "blueemi99"
+        ],
+        "rating": 4.6,
+        "ratingCount": 600,
+        "plays": "13.3K",
+        "playsNum": 13316,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-22",
+        "developer": "@blueemi99 (Claude Fable 5.2)",
+        "developerEn": "@blueemi99 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://turbo-stack-nine.vercel.app",
+        "originalUrl": "https://x.com/blueemi99/status/2124207899501101247",
+        "githubUrl": "https://x.com/blueemi99",
+        "cover": "assets/covers/turbo-stack.webp",
+        "gif": "assets/gifs/turbo-stack.gif",
+        "summary": "用精灵堆叠技术（把像素画一层层叠起来，转到任何角度都能看）做的赛车游戏",
+        "summaryEn": "A racing game drawn with sprite stacking, where layers of pixel art are stacked so a car can be seen from any angle.",
+        "description": "《Turbo Stack 精灵堆叠赛车》是由 @blueemi99 使用 Claude Fable 5.2 制作的网页游戏。用精灵堆叠技术（把像素画一层层叠起来，转到任何角度都能看）做的赛车游戏",
+        "descriptionEn": "Turbo Stack is a browser game created by @blueemi99 with Claude Fable 5.2. A racing game drawn with sprite stacking, where layers of pixel art are stacked so a car can be seen from any angle.",
+        "features": [
+            "由 @blueemi99 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "用精灵堆叠技术（把像素画一层层叠起来，转到任何角度都能看）做的赛车游戏",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @blueemi99 with Claude Fable 5.2",
+            "A racing game drawn with sprite stacking, where layers of pixel art are stacked so a car can be seen from any angle.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "farewell-light",
+        "slug": "farewell-light",
+        "title": "Farewell Light",
+        "titleEn": "Farewell Light",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "RyanSael"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "RyanSael"
+        ],
+        "rating": 4.6,
+        "ratingCount": 590,
+        "plays": "13.2K",
+        "playsNum": 13232,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-12",
+        "developer": "@RyanSael (Claude Fable 5.2)",
+        "developerEn": "@RyanSael (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://sael.net/demo/farewell-light/",
+        "originalUrl": "https://x.com/RyanSael/status/2120695866684231998",
+        "githubUrl": "https://x.com/RyanSael",
+        "cover": "assets/covers/farewell-light.webp",
+        "gif": "assets/gifs/farewell-light.gif",
+        "summary": "一晚上做出的玩法演示",
+        "summaryEn": "A gameplay demo made overnight.",
+        "description": "《Farewell Light》是由 @RyanSael 使用 Claude Fable 5.2 制作的网页游戏。一晚上做出的玩法演示",
+        "descriptionEn": "Farewell Light is a browser game created by @RyanSael with Claude Fable 5.2. A gameplay demo made overnight.",
+        "features": [
+            "由 @RyanSael 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一晚上做出的玩法演示",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @RyanSael with Claude Fable 5.2",
+            "A gameplay demo made overnight.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "knock-it-off",
+        "slug": "knock-it-off",
+        "title": "Knock It Off 猫咪推东西",
+        "titleEn": "Knock It Off",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "3D",
+            "单文件HTML",
+            "argofowl"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "3D",
+            "Single HTML",
+            "argofowl"
+        ],
+        "rating": 4.6,
+        "ratingCount": 587,
+        "plays": "13.2K",
+        "playsNum": 13204,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-14",
+        "developer": "@argofowl (Claude Fable 5.2)",
+        "developerEn": "@argofowl (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://fowllabs.com/fable-5-2/knock-it-off/",
+        "originalUrl": "https://x.com/argofowl/status/2121276206683410839",
+        "githubUrl": "https://x.com/argofowl",
+        "cover": "assets/covers/knock-it-off.webp",
+        "gif": "assets/gifs/knock-it-off.gif",
+        "summary": "凌晨三点当一只猫，一爪一爪把桌上东西推下去还不能吵醒主人；单个 HTML，没用 3D 模型",
+        "summaryEn": "You're a cat at 3am, swatting everything off the desk without waking the human. A single HTML file with no 3D models.",
+        "description": "《Knock It Off 猫咪推东西》是由 @argofowl 使用 Claude Fable 5.2 制作的网页游戏。凌晨三点当一只猫，一爪一爪把桌上东西推下去还不能吵醒主人；单个 HTML，没用 3D 模型",
+        "descriptionEn": "Knock It Off is a browser game created by @argofowl with Claude Fable 5.2. You're a cat at 3am, swatting everything off the desk without waking the human. A single HTML file with no 3D models.",
+        "features": [
+            "由 @argofowl 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "凌晨三点当一只猫，一爪一爪把桌上东西推下去还不能吵醒主人；单个 HTML，没用 3D 模型",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @argofowl with Claude Fable 5.2",
+            "You're a cat at 3am, swatting everything off the desk without waking the human. A single HTML file with no 3D models.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "survivors",
+        "slug": "survivors",
+        "title": "Survivors 吸血鬼幸存者 + 魔兽式装备",
+        "titleEn": "Survivors",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "BLACKST0CK"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "BLACKST0CK"
+        ],
+        "rating": 4.6,
+        "ratingCount": 578,
+        "plays": "13.1K",
+        "playsNum": 13120,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@BLACKST0CK (Claude Fable 5.2)",
+        "developerEn": "@BLACKST0CK (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://remix.gg/g/survivors",
+        "originalUrl": "https://x.com/BLACKST0CK/status/2120329788896498123",
+        "githubUrl": "https://x.com/BLACKST0CK",
+        "cover": "assets/covers/survivors.webp",
+        "gif": "assets/gifs/survivors.gif",
+        "summary": "幸存者玩法加魔兽式升级和装备，单人或最多 4 人合作",
+        "summaryEn": "Vampire Survivors with WoW-style leveling and loot. Solo or co-op for up to 4.",
+        "description": "《Survivors 吸血鬼幸存者 + 魔兽式装备》是由 @BLACKST0CK 使用 Claude Fable 5.2 制作的网页游戏。幸存者玩法加魔兽式升级和装备，单人或最多 4 人合作",
+        "descriptionEn": "Survivors is a browser game created by @BLACKST0CK with Claude Fable 5.2. Vampire Survivors with WoW-style leveling and loot. Solo or co-op for up to 4.",
+        "features": [
+            "由 @BLACKST0CK 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "幸存者玩法加魔兽式升级和装备，单人或最多 4 人合作",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @BLACKST0CK with Claude Fable 5.2",
+            "Vampire Survivors with WoW-style leveling and loot. Solo or co-op for up to 4.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "thermal",
+        "slug": "thermal",
+        "title": "Thermal 滑翔伞",
+        "titleEn": "Thermal",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "loktar00"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "loktar00"
+        ],
+        "rating": 4.6,
+        "ratingCount": 578,
+        "plays": "13.1K",
+        "playsNum": 13120,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@loktar00 (Claude Fable 5.2)",
+        "developerEn": "@loktar00 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://loktar00.github.io/llm-test-pages/fable52-hang-glider/",
+        "originalUrl": "https://x.com/loktar00/status/2121005021131083851",
+        "githubUrl": "https://x.com/loktar00",
+        "cover": "assets/covers/thermal.webp",
+        "gif": "assets/gifs/thermal.gif",
+        "summary": "驾驶滑翔伞借热气流飞到终点目标",
+        "summaryEn": "A little hang glider game: ride the thermals and reach the target.",
+        "description": "《Thermal 滑翔伞》是由 @loktar00 使用 Claude Fable 5.2 制作的网页游戏。驾驶滑翔伞借热气流飞到终点目标",
+        "descriptionEn": "Thermal is a browser game created by @loktar00 with Claude Fable 5.2. A little hang glider game: ride the thermals and reach the target.",
+        "features": [
+            "由 @loktar00 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "驾驶滑翔伞借热气流飞到终点目标",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @loktar00 with Claude Fable 5.2",
+            "A little hang glider game: ride the thermals and reach the target.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "pot-hat-penguin-a",
+        "slug": "pot-hat-penguin-a-cozy-side-scrolling-platformer",
+        "title": "Pot-Hat Penguin 戴锅帽的企鹅横版平台跳跃",
+        "titleEn": "Pot-Hat Penguin — a cozy side-scrolling platformer",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "0xRishi"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "0xRishi"
+        ],
+        "rating": 4.6,
+        "ratingCount": 568,
+        "plays": "13.0K",
+        "playsNum": 13036,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-07",
+        "developer": "@0xRishi (Claude Fable 5.2)",
+        "developerEn": "@0xRishi (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg",
+        "originalUrl": "https://x.com/0xRishi/status/2128974363798237467",
+        "githubUrl": "https://x.com/0xRishi",
+        "cover": "assets/covers/pot-hat-penguin-a.webp",
+        "gif": "assets/gifs/pot-hat-penguin-a.gif",
+        "summary": "用 Neon 和 Fable 5.2 把 kevin_t_ngo 的一段动画做成了温馨的横版平台跳跃游戏，PixiJS 写的，浏览器里能玩",
+        "summaryEn": "Neon and Fable 5.2 turned an animation by kevin_t_ngo into a cozy side-scrolling platformer built with PixiJS. Plays in the browser.",
+        "description": "《Pot-Hat Penguin 戴锅帽的企鹅横版平台跳跃》是由 @0xRishi 使用 Claude Fable 5.2 制作的网页游戏。用 Neon 和 Fable 5.2 把 kevin_t_ngo 的一段动画做成了温馨的横版平台跳跃游戏，PixiJS 写的，浏览器里能玩",
+        "descriptionEn": "Pot-Hat Penguin — a cozy side-scrolling platformer is a browser game created by @0xRishi with Claude Fable 5.2. Neon and Fable 5.2 turned an animation by kevin_t_ngo into a cozy side-scrolling platformer built with PixiJS. Plays in the browser.",
+        "features": [
+            "由 @0xRishi 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "用 Neon 和 Fable 5.2 把 kevin_t_ngo 的一段动画做成了温馨的横版平台跳跃游戏，PixiJS 写的，浏览器里能玩",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @0xRishi with Claude Fable 5.2",
+            "Neon and Fable 5.2 turned an animation by kevin_t_ngo into a cozy side-scrolling platformer built with PixiJS. Plays in the browser.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "thimble-knights",
+        "slug": "thimble-knights",
+        "title": "Thimble Knights 动物卡牌对战",
+        "titleEn": "Thimble Knights",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "_nilni"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "_nilni"
+        ],
+        "rating": 4.6,
+        "ratingCount": 562,
+        "plays": "13.0K",
+        "playsNum": 12980,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@_nilni (Claude Fable 5.2)",
+        "developerEn": "@_nilni (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.aigameshare.com/games/animal-card-battle-game?play=1&mode=fullscreen",
+        "originalUrl": "https://x.com/_nilni/status/2120435983032447382",
+        "githubUrl": "https://x.com/_nilni",
+        "cover": "assets/covers/thimble-knights.webp",
+        "gif": "assets/gifs/thimble-knights.gif",
+        "summary": "实时策略卡牌对战，角色是一群可爱小动物",
+        "summaryEn": "A real-time animal card battle game.",
+        "description": "《Thimble Knights 动物卡牌对战》是由 @_nilni 使用 Claude Fable 5.2 制作的网页游戏。实时策略卡牌对战，角色是一群可爱小动物",
+        "descriptionEn": "Thimble Knights is a browser game created by @_nilni with Claude Fable 5.2. A real-time animal card battle game.",
+        "features": [
+            "由 @_nilni 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "实时策略卡牌对战，角色是一群可爱小动物",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @_nilni with Claude Fable 5.2",
+            "A real-time animal card battle game.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "harbor-lights-grand-prix",
+        "slug": "harbor-lights-grand-prix",
+        "title": "Harbor Lights Grand Prix 港口大奖赛",
+        "titleEn": "Harbor Lights Grand Prix",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "像素风",
+            "Tetriss112"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Pixel Art",
+            "Tetriss112"
+        ],
+        "rating": 4.6,
+        "ratingCount": 555,
+        "plays": "12.9K",
+        "playsNum": 12924,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@Tetriss112 (Claude Fable 5.2)",
+        "developerEn": "@Tetriss112 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://tetriss22.github.io/harbor-gp/",
+        "originalUrl": "https://x.com/Tetriss112/status/2120946576663134308",
+        "githubUrl": "https://x.com/Tetriss112",
+        "cover": "assets/covers/harbor-lights-grand-prix.webp",
+        "gif": "assets/gifs/harbor-lights-grand-prix.gif",
+        "summary": "一个 HTML 文件：像素小岛上 20 辆车跑 22 个弯的街道赛，赛前可以下注（虚拟筹码）",
+        "summaryEn": "One HTML file: 20 pixel cars on a 22-corner street circuit, with a betting window before each race (play money).",
+        "description": "《Harbor Lights Grand Prix 港口大奖赛》是由 @Tetriss112 使用 Claude Fable 5.2 制作的网页游戏。一个 HTML 文件：像素小岛上 20 辆车跑 22 个弯的街道赛，赛前可以下注（虚拟筹码）",
+        "descriptionEn": "Harbor Lights Grand Prix is a browser game created by @Tetriss112 with Claude Fable 5.2. One HTML file: 20 pixel cars on a 22-corner street circuit, with a betting window before each race (play money).",
+        "features": [
+            "由 @Tetriss112 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一个 HTML 文件：像素小岛上 20 辆车跑 22 个弯的街道赛，赛前可以下注（虚拟筹码）",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Tetriss112 with Claude Fable 5.2",
+            "One HTML file: 20 pixel cars on a 22-corner street circuit, with a betting window before each race (play money).",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "fighting-game-plays-on",
+        "slug": "fighting-game-plays-on-phones",
+        "title": "格斗游戏（手机浏览器可玩）",
+        "titleEn": "Fighting game (plays on phones)",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "s_shigel"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "s_shigel"
+        ],
+        "rating": 4.6,
+        "ratingCount": 552,
+        "plays": "12.9K",
+        "playsNum": 12896,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-12",
+        "developer": "@s_shigel (Claude Fable 5.2)",
+        "developerEn": "@s_shigel (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7",
+        "originalUrl": "https://x.com/s_shigel/status/2120300080569975034",
+        "githubUrl": "https://x.com/s_shigel",
+        "cover": "assets/covers/fighting-game-plays-on.webp",
+        "gif": "assets/gifs/fighting-game-plays-on.gif",
+        "summary": "一晚上迭代出来的格斗游戏",
+        "summaryEn": "A fighting game iterated overnight, playable in a mobile browser.",
+        "description": "《格斗游戏（手机浏览器可玩）》是由 @s_shigel 使用 Claude Fable 5.2 制作的网页游戏。一晚上迭代出来的格斗游戏",
+        "descriptionEn": "Fighting game (plays on phones) is a browser game created by @s_shigel with Claude Fable 5.2. A fighting game iterated overnight, playable in a mobile browser.",
+        "features": [
+            "由 @s_shigel 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一晚上迭代出来的格斗游戏",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @s_shigel with Claude Fable 5.2",
+            "A fighting game iterated overnight, playable in a mobile browser.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "aussie-outback-4x4",
+        "slug": "aussie-outback-4x4",
+        "title": "Aussie Outback 4x4 澳洲越野",
+        "titleEn": "Aussie Outback 4x4",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "SamGCoder"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "SamGCoder"
+        ],
+        "rating": 4.6,
+        "ratingCount": 549,
+        "plays": "12.9K",
+        "playsNum": 12868,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-14",
+        "developer": "@SamGCoder (Claude Fable 5.2)",
+        "developerEn": "@SamGCoder (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://rust4x4.com/",
+        "originalUrl": "https://x.com/SamGCoder/status/2121513178303811931",
+        "githubUrl": "https://x.com/SamGCoder",
+        "cover": "assets/covers/aussie-outback-4x4.webp",
+        "gif": "assets/gifs/aussie-outback-4x4.gif",
+        "summary": "作者自己的 Rust + WebGPU 引擎：泥地、涉溪、攀岩、差速锁、胎压和动态天气",
+        "summaryEn": "Off-roading in the Australian bush on the author's own Rust + WebGPU engine: mud, creek crossings, rock crawling, diff locks, tyre pressure and dynamic weather.",
+        "description": "《Aussie Outback 4x4 澳洲越野》是由 @SamGCoder 使用 Claude Fable 5.2 制作的网页游戏。作者自己的 Rust + WebGPU 引擎：泥地、涉溪、攀岩、差速锁、胎压和动态天气",
+        "descriptionEn": "Aussie Outback 4x4 is a browser game created by @SamGCoder with Claude Fable 5.2. Off-roading in the Australian bush on the author's own Rust + WebGPU engine: mud, creek crossings, rock crawling, diff locks, tyre pressure and dynamic weather.",
+        "features": [
+            "由 @SamGCoder 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "作者自己的 Rust + WebGPU 引擎：泥地、涉溪、攀岩、差速锁、胎压和动态天气",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @SamGCoder with Claude Fable 5.2",
+            "Off-roading in the Australian bush on the author's own Rust + WebGPU engine: mud, creek crossings, rock crawling, diff locks, tyre pressure and dynamic weather.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "the-vast-horizon",
+        "slug": "the-vast-horizon",
+        "title": "The Vast Horizon 文字冲浪",
+        "titleEn": "The Vast Horizon",
+        "category": "3A冒险",
+        "categoryEn": "3A Adventure",
+        "categoryId": "adventure",
+        "tags": [
+            "Claude Fable 5.2",
+            "3A冒险",
+            "多人联机",
+            "OdinLovis"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "3A Adventure",
+            "Multiplayer",
+            "OdinLovis"
+        ],
+        "rating": 4.6,
+        "ratingCount": 539,
+        "plays": "12.8K",
+        "playsNum": 12784,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@OdinLovis (Claude Fable 5.2)",
+        "developerEn": "@OdinLovis (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://the-vast-horizon.vercel.app",
+        "originalUrl": "https://x.com/OdinLovis/status/2120198469755503091",
+        "githubUrl": "https://x.com/OdinLovis",
+        "cover": "assets/covers/the-vast-horizon.webp",
+        "gif": "assets/gifs/the-vast-horizon.gif",
+        "summary": "多人在同一片湖上冲浪，输入一个词就会改变世界",
+        "summaryEn": "A multiplayer surf game on a shared lake; type a word and the world changes.",
+        "description": "《The Vast Horizon 文字冲浪》是由 @OdinLovis 使用 Claude Fable 5.2 制作的网页游戏。多人在同一片湖上冲浪，输入一个词就会改变世界",
+        "descriptionEn": "The Vast Horizon is a browser game created by @OdinLovis with Claude Fable 5.2. A multiplayer surf game on a shared lake; type a word and the world changes.",
+        "features": [
+            "由 @OdinLovis 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "多人在同一片湖上冲浪，输入一个词就会改变世界",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @OdinLovis with Claude Fable 5.2",
+            "A multiplayer surf game on a shared lake; type a word and the world changes.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "midnight-grid",
+        "slug": "midnight-grid",
+        "title": "Midnight Grid 午夜城市飙车",
+        "titleEn": "Midnight Grid",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "开放世界",
+            "mikenevermiss"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Open World",
+            "mikenevermiss"
+        ],
+        "rating": 4.6,
+        "ratingCount": 539,
+        "plays": "12.8K",
+        "playsNum": 12784,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-15",
+        "developer": "@mikenevermiss (Claude Fable 5.2)",
+        "developerEn": "@mikenevermiss (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://mikenevermiss.github.io/midnight-grid/",
+        "originalUrl": "https://x.com/mikenevermiss/status/2121900977959612500",
+        "githubUrl": "https://x.com/mikenevermiss",
+        "cover": "assets/covers/midnight-grid.webp",
+        "gif": "assets/gifs/midnight-grid.gif",
+        "summary": "一句提示词做出的开放世界驾驶游戏：在城市里飙车、撞车、被警察追，车辆、建筑、贴图和音效全是代码生成",
+        "summaryEn": "An open-world driving game from one prompt: race through the city, crash into traffic and get chased by the cops. Every car, building, texture and sound is generated in code.",
+        "description": "《Midnight Grid 午夜城市飙车》是由 @mikenevermiss 使用 Claude Fable 5.2 制作的网页游戏。一句提示词做出的开放世界驾驶游戏：在城市里飙车、撞车、被警察追，车辆、建筑、贴图和音效全是代码生成",
+        "descriptionEn": "Midnight Grid is a browser game created by @mikenevermiss with Claude Fable 5.2. An open-world driving game from one prompt: race through the city, crash into traffic and get chased by the cops. Every car, building, texture and sound is generated in code.",
+        "features": [
+            "由 @mikenevermiss 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一句提示词做出的开放世界驾驶游戏：在城市里飙车、撞车、被警察追，车辆、建筑、贴图和音效全是代码生成",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @mikenevermiss with Claude Fable 5.2",
+            "An open-world driving game from one prompt: race through the city, crash into traffic and get chased by the cops. Every car, building, texture and sound is generated in code.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "monster-math",
+        "slug": "monster-math",
+        "title": "Monster Math 怪兽数学",
+        "titleEn": "Monster Math",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "开源",
+            "AIandDesign"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "Open Source",
+            "AIandDesign"
+        ],
+        "rating": 4.6,
+        "ratingCount": 539,
+        "plays": "12.8K",
+        "playsNum": 12784,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-16",
+        "developer": "@AIandDesign (Claude Fable 5.2)",
+        "developerEn": "@AIandDesign (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://monstermath.ai-created.com",
+        "originalUrl": "https://x.com/AIandDesign/status/2122108555356778615",
+        "githubUrl": "https://x.com/AIandDesign",
+        "cover": "assets/covers/monster-math.webp",
+        "gif": "assets/gifs/monster-math.gif",
+        "summary": "仿宝可梦的小学 K–5 数学练习和辅导游戏，MIT 开源，可以在线玩也能本地跑",
+        "summaryEn": "A Pokémon-inspired K-5 math practice and tutoring game. Open source under MIT; play it online or run it locally.",
+        "description": "《Monster Math 怪兽数学》是由 @AIandDesign 使用 Claude Fable 5.2 制作的网页游戏。仿宝可梦的小学 K–5 数学练习和辅导游戏，MIT 开源，可以在线玩也能本地跑",
+        "descriptionEn": "Monster Math is a browser game created by @AIandDesign with Claude Fable 5.2. A Pokémon-inspired K-5 math practice and tutoring game. Open source under MIT; play it online or run it locally.",
+        "features": [
+            "由 @AIandDesign 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "仿宝可梦的小学 K–5 数学练习和辅导游戏，MIT 开源，可以在线玩也能本地跑",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @AIandDesign with Claude Fable 5.2",
+            "A Pokémon-inspired K-5 math practice and tutoring game. Open source under MIT; play it online or run it locally.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "hoppy-meadow",
+        "slug": "hoppy-meadow",
+        "title": "Hoppy Meadow 跳跳草地",
+        "titleEn": "Hoppy Meadow",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "0xChuckstock"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "0xChuckstock"
+        ],
+        "rating": 4.6,
+        "ratingCount": 533,
+        "plays": "12.7K",
+        "playsNum": 12728,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@0xChuckstock (Claude Fable 5.2)",
+        "developerEn": "@0xChuckstock (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://remix.gg/g/hoppy-meadow",
+        "originalUrl": "https://x.com/0xChuckstock/status/2120620907865473448",
+        "githubUrl": "https://x.com/0xChuckstock",
+        "cover": "assets/covers/hoppy-meadow.webp",
+        "gif": "assets/gifs/hoppy-meadow.gif",
+        "summary": "看起来是普通平台跳跃，到旗杆之后才有反转",
+        "summaryEn": "Looks like a simple platformer until you reach the flagpole.",
+        "description": "《Hoppy Meadow 跳跳草地》是由 @0xChuckstock 使用 Claude Fable 5.2 制作的网页游戏。看起来是普通平台跳跃，到旗杆之后才有反转",
+        "descriptionEn": "Hoppy Meadow is a browser game created by @0xChuckstock with Claude Fable 5.2. Looks like a simple platformer until you reach the flagpole.",
+        "features": [
+            "由 @0xChuckstock 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "看起来是普通平台跳跃，到旗杆之后才有反转",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @0xChuckstock with Claude Fable 5.2",
+            "Looks like a simple platformer until you reach the flagpole.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "brix-84",
+        "slug": "brix-84",
+        "title": "BRIX '84 打砖块",
+        "titleEn": "BRIX '84",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "0xChuckstock"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "0xChuckstock"
+        ],
+        "rating": 4.6,
+        "ratingCount": 533,
+        "plays": "12.7K",
+        "playsNum": 12728,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@0xChuckstock (Claude Fable 5.2)",
+        "developerEn": "@0xChuckstock (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://remix.gg/g/brix-84",
+        "originalUrl": "https://x.com/0xChuckstock/status/2120896397839126579",
+        "githubUrl": "https://x.com/0xChuckstock",
+        "cover": "assets/covers/brix-84.webp",
+        "gif": "assets/gifs/brix-84.gif",
+        "summary": "看似普通打砖块，吃到第二个道具后画风突变",
+        "summaryEn": "Block breaker that gets wild after the second power-up.",
+        "description": "《BRIX '84 打砖块》是由 @0xChuckstock 使用 Claude Fable 5.2 制作的网页游戏。看似普通打砖块，吃到第二个道具后画风突变",
+        "descriptionEn": "BRIX '84 is a browser game created by @0xChuckstock with Claude Fable 5.2. Block breaker that gets wild after the second power-up.",
+        "features": [
+            "由 @0xChuckstock 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "看似普通打砖块，吃到第二个道具后画风突变",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @0xChuckstock with Claude Fable 5.2",
+            "Block breaker that gets wild after the second power-up.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "shark-riders",
+        "slug": "shark-riders",
+        "title": "Shark Riders 骑鲨鱼射击",
+        "titleEn": "Shark Riders",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "Pumpnasterr"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "Pumpnasterr"
+        ],
+        "rating": 4.6,
+        "ratingCount": 530,
+        "plays": "12.7K",
+        "playsNum": 12700,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-23",
+        "developer": "@Pumpnasterr (Claude Fable 5.2)",
+        "developerEn": "@Pumpnasterr (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.spawn.co/@abbidabbi/shark-riders",
+        "originalUrl": "https://x.com/Pumpnasterr/status/2124565052766216236",
+        "githubUrl": "https://x.com/Pumpnasterr",
+        "cover": "assets/covers/shark-riders.webp",
+        "gif": "assets/gifs/shark-riders.gif",
+        "summary": "骑着大白鲨的第一人称射击：在鲨鱼背上开枪、撕咬、用鱼叉拖人，还能潜下水躲起来",
+        "summaryEn": "A first-person shooter where you ride a great white: shoot from its back, bite, harpoon enemies and dive to hide. Runs in the browser.",
+        "description": "《Shark Riders 骑鲨鱼射击》是由 @Pumpnasterr 使用 Claude Fable 5.2 制作的网页游戏。骑着大白鲨的第一人称射击：在鲨鱼背上开枪、撕咬、用鱼叉拖人，还能潜下水躲起来",
+        "descriptionEn": "Shark Riders is a browser game created by @Pumpnasterr with Claude Fable 5.2. A first-person shooter where you ride a great white: shoot from its back, bite, harpoon enemies and dive to hide. Runs in the browser.",
+        "features": [
+            "由 @Pumpnasterr 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "骑着大白鲨的第一人称射击：在鲨鱼背上开枪、撕咬、用鱼叉拖人，还能潜下水躲起来",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Pumpnasterr with Claude Fable 5.2",
+            "A first-person shooter where you ride a great white: shoot from its back, bite, harpoon enemies and dive to hide. Runs in the browser.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "open-world-kart-adventure",
+        "slug": "open-world-kart-adventure",
+        "title": "开放世界冒险卡丁车",
+        "titleEn": "Open-world kart adventure",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "开放世界",
+            "一次成型",
+            "realWeZZard"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Open World",
+            "One-Shot",
+            "realWeZZard"
+        ],
+        "rating": 4.6,
+        "ratingCount": 523,
+        "plays": "12.6K",
+        "playsNum": 12644,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-12",
+        "developer": "@realWeZZard (Claude Fable 5.2)",
+        "developerEn": "@realWeZZard (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj",
+        "originalUrl": "https://x.com/realWeZZard/status/2120379500492185939",
+        "githubUrl": "https://x.com/realWeZZard",
+        "cover": "assets/covers/open-world-kart-adventure.webp",
+        "gif": "assets/gifs/open-world-kart-adventure.gif",
+        "summary": "一次生成，耗时三小时；主线半小时可以通关",
+        "summaryEn": "One-shot in three hours; the main quest takes about half an hour.",
+        "description": "《开放世界冒险卡丁车》是由 @realWeZZard 使用 Claude Fable 5.2 制作的网页游戏。一次生成，耗时三小时；主线半小时可以通关",
+        "descriptionEn": "Open-world kart adventure is a browser game created by @realWeZZard with Claude Fable 5.2. One-shot in three hours; the main quest takes about half an hour.",
+        "features": [
+            "由 @realWeZZard 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一次生成，耗时三小时；主线半小时可以通关",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @realWeZZard with Claude Fable 5.2",
+            "One-shot in three hours; the main quest takes about half an hour.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "babushka-an-mmo-shooter",
+        "slug": "babushka-an-mmo-shooter-in-a-frozen-city",
+        "title": "Babushka 冰封城市里的 MMO 射击游戏",
+        "titleEn": "Babushka — an MMO shooter in a frozen city",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "MMO",
+            "BabushkaEnjoyer"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "MMO",
+            "BabushkaEnjoyer"
+        ],
+        "rating": 4.6,
+        "ratingCount": 520,
+        "plays": "12.6K",
+        "playsNum": 12616,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-08",
+        "developer": "@BabushkaEnjoyer (Claude Fable 5.2)",
+        "developerEn": "@BabushkaEnjoyer (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.spawn.co/@babushkaenjoyer/babushka",
+        "originalUrl": "https://x.com/BabushkaEnjoyer/status/2129846068888179027",
+        "githubUrl": "https://x.com/BabushkaEnjoyer",
+        "cover": "assets/covers/babushka-an-mmo-shooter.webp",
+        "gif": "assets/gifs/babushka-an-mmo-shooter.gif",
+        "summary": "作者为这个世界写过几部小说，现在用 Claude Fable 5.2 在 Spawn 上把它做成 MMO 射击游戏：坐地铁、偷自行车、接任务，黑狼来了就跑",
+        "summaryEn": "The author wrote whole novels set in this world and is now building it on Spawn with Claude Fable 5.2: ride the metro, steal a bike, take quests, and run when the Black Wolves come.",
+        "description": "《Babushka 冰封城市里的 MMO 射击游戏》是由 @BabushkaEnjoyer 使用 Claude Fable 5.2 制作的网页游戏。作者为这个世界写过几部小说，现在用 Claude Fable 5.2 在 Spawn 上把它做成 MMO 射击游戏：坐地铁、偷自行车、接任务，黑狼来了就跑",
+        "descriptionEn": "Babushka — an MMO shooter in a frozen city is a browser game created by @BabushkaEnjoyer with Claude Fable 5.2. The author wrote whole novels set in this world and is now building it on Spawn with Claude Fable 5.2: ride the metro, steal a bike, take quests, and run when the Black Wolves come.",
+        "features": [
+            "由 @BabushkaEnjoyer 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "作者为这个世界写过几部小说，现在用 Claude Fable 5.2 在 Spawn 上把它做成 MMO 射击游戏：坐地铁、偷自行车、接任务，黑狼来了就跑",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @BabushkaEnjoyer with Claude Fable 5.2",
+            "The author wrote whole novels set in this world and is now building it on Spawn with Claude Fable 5.2: ride the metro, steal a bike, take quests, and run when the Black Wolves come.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "giant-leap",
+        "slug": "giant-leap",
+        "title": "Giant Leap 从月球跳回地球",
+        "titleEn": "Giant Leap",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "handsher_NGU"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "handsher_NGU"
+        ],
+        "rating": 4.6,
+        "ratingCount": 517,
+        "plays": "12.6K",
+        "playsNum": 12588,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-12",
+        "developer": "@handsher_NGU (Claude Fable 5.2)",
+        "developerEn": "@handsher_NGU (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://giant-leap.vercel.app",
+        "originalUrl": "https://x.com/handsher_NGU/status/2120287667141374212",
+        "githubUrl": "https://x.com/handsher_NGU",
+        "cover": "assets/covers/giant-leap.webp",
+        "gif": "assets/gifs/giant-leap.gif",
+        "summary": "只需要跳",
+        "summaryEn": "Jump from the Moon to the Earth. You just jump.",
+        "description": "《Giant Leap 从月球跳回地球》是由 @handsher_NGU 使用 Claude Fable 5.2 制作的网页游戏。只需要跳",
+        "descriptionEn": "Giant Leap is a browser game created by @handsher_NGU with Claude Fable 5.2. Jump from the Moon to the Earth. You just jump.",
+        "features": [
+            "由 @handsher_NGU 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "只需要跳",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @handsher_NGU with Claude Fable 5.2",
+            "Jump from the Moon to the Earth. You just jump.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "cozy-bakery",
+        "slug": "cozy-bakery",
+        "title": "Cozy Bakery 葡萄牙合作厨房",
+        "titleEn": "Cozy Bakery",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "goncalo_canhoto"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "goncalo_canhoto"
+        ],
+        "rating": 4.6,
+        "ratingCount": 514,
+        "plays": "12.6K",
+        "playsNum": 12560,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@goncalo_canhoto (Claude Fable 5.2)",
+        "developerEn": "@goncalo_canhoto (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://cozybakery.vercel.app",
+        "originalUrl": "https://x.com/goncalo_canhoto/status/2120530199649432063",
+        "githubUrl": "https://x.com/goncalo_canhoto",
+        "cover": "assets/covers/cozy-bakery.webp",
+        "gif": "assets/gifs/cozy-bakery.gif",
+        "summary": "类似 Overcooked 的多人做饭游戏，做蛋挞和 francesinha，1–4 人，手机也能玩",
+        "summaryEn": "An Overcooked-style co-op cooking game around Portugal, 1 to 4 players, works on mobile.",
+        "description": "《Cozy Bakery 葡萄牙合作厨房》是由 @goncalo_canhoto 使用 Claude Fable 5.2 制作的网页游戏。类似 Overcooked 的多人做饭游戏，做蛋挞和 francesinha，1–4 人，手机也能玩",
+        "descriptionEn": "Cozy Bakery is a browser game created by @goncalo_canhoto with Claude Fable 5.2. An Overcooked-style co-op cooking game around Portugal, 1 to 4 players, works on mobile.",
+        "features": [
+            "由 @goncalo_canhoto 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "类似 Overcooked 的多人做饭游戏，做蛋挞和 francesinha，1–4 人，手机也能玩",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @goncalo_canhoto with Claude Fable 5.2",
+            "An Overcooked-style co-op cooking game around Portugal, 1 to 4 players, works on mobile.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "nightclub-drift-speed",
+        "slug": "nightclub-drift-speed",
+        "title": "NightClub: Drift & Speed 夜店漂移",
+        "titleEn": "NightClub: Drift & Speed",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "漂移",
+            "Story91_"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Drift",
+            "Story91_"
+        ],
+        "rating": 4.6,
+        "ratingCount": 514,
+        "plays": "12.6K",
+        "playsNum": 12560,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@Story91_ (Claude Fable 5.2)",
+        "developerEn": "@Story91_ (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.nightclub-driftspeed.xyz/",
+        "originalUrl": "https://x.com/Story91_/status/2121016763190059194",
+        "githubUrl": "https://x.com/Story91_",
+        "cover": "assets/covers/nightclub-drift-speed.webp",
+        "gif": "assets/gifs/nightclub-drift-speed.gif",
+        "summary": "浏览器里的漂移赛车，带全球排行榜，72 小时从空文件夹做出来",
+        "summaryEn": "A browser drift racing game with a worldwide leaderboard, built from an empty folder in 72 hours.",
+        "description": "《NightClub: Drift & Speed 夜店漂移》是由 @Story91_ 使用 Claude Fable 5.2 制作的网页游戏。浏览器里的漂移赛车，带全球排行榜，72 小时从空文件夹做出来",
+        "descriptionEn": "NightClub: Drift & Speed is a browser game created by @Story91_ with Claude Fable 5.2. A browser drift racing game with a worldwide leaderboard, built from an empty folder in 72 hours.",
+        "features": [
+            "由 @Story91_ 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "浏览器里的漂移赛车，带全球排行榜，72 小时从空文件夹做出来",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Story91_ with Claude Fable 5.2",
+            "A browser drift racing game with a worldwide leaderboard, built from an empty folder in 72 hours.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "irondusk-yard-7",
+        "slug": "irondusk-yard-7",
+        "title": "IRONDUSK — Yard 7 射击关卡",
+        "titleEn": "IRONDUSK — Yard 7",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "3D",
+            "vista8"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "3D",
+            "vista8"
+        ],
+        "rating": 4.6,
+        "ratingCount": 514,
+        "plays": "12.6K",
+        "playsNum": 12560,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-12",
+        "developer": "@vista8 (Claude Fable 5.2)",
+        "developerEn": "@vista8 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://qiaomu.t5t6.com/irondusk-yard-7/",
+        "originalUrl": "https://x.com/vista8/status/2120383046239285264",
+        "githubUrl": "https://x.com/vista8",
+        "cover": "assets/covers/irondusk-yard-7.webp",
+        "gif": "assets/gifs/irondusk-yard-7.gif",
+        "summary": "一条提示词要一个 3A 画风的小关卡；另一条做了支持 AI 和双人对战的 3D 打砖块",
+        "summaryEn": "One prompt asking for a tiny FPS level that can keep up with AAA visuals. A second prompt made a 3D brick breaker with AI and two-player modes.",
+        "description": "《IRONDUSK — Yard 7 射击关卡》是由 @vista8 使用 Claude Fable 5.2 制作的网页游戏。一条提示词要一个 3A 画风的小关卡；另一条做了支持 AI 和双人对战的 3D 打砖块",
+        "descriptionEn": "IRONDUSK — Yard 7 is a browser game created by @vista8 with Claude Fable 5.2. One prompt asking for a tiny FPS level that can keep up with AAA visuals. A second prompt made a 3D brick breaker with AI and two-player modes.",
+        "features": [
+            "由 @vista8 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一条提示词要一个 3A 画风的小关卡；另一条做了支持 AI 和双人对战的 3D 打砖块",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @vista8 with Claude Fable 5.2",
+            "One prompt asking for a tiny FPS level that can keep up with AAA visuals. A second prompt made a 3D brick breaker with AI and two-player modes.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "pattinson-verse",
+        "slug": "pattinson-verse",
+        "title": "Pattinson-Verse 罗伯特·帕丁森全角色闯关",
+        "titleEn": "Pattinson-Verse",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "noclipepe"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "noclipepe"
+        ],
+        "rating": 4.6,
+        "ratingCount": 504,
+        "plays": "12.5K",
+        "playsNum": 12476,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-22",
+        "developer": "@noclipepe (Claude Fable 5.2)",
+        "developerEn": "@noclipepe (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://noclipepe.pages.dev/pattinson-verse/",
+        "originalUrl": "https://x.com/noclipepe/status/2124204825294295250",
+        "githubUrl": "https://x.com/noclipepe",
+        "cover": "assets/covers/pattinson-verse.webp",
+        "gif": "assets/gifs/pattinson-verse.gif",
+        "summary": "把罗伯特·帕丁森演过的角色串成一个街机清版游戏：邦德、蝙蝠侠、霍格沃茨、暮光之城、沙丘；GPT-6.2 Astra 和 Fable 5.2 一起做的",
+        "summaryEn": "An arcade brawler that puts Robert Pattinson's roles in one game: James Bond, Batman, Hogwarts, Twilight and Dune. Built with GPT-6.2 Astra and Fable 5.2.",
+        "description": "《Pattinson-Verse 罗伯特·帕丁森全角色闯关》是由 @noclipepe 使用 Claude Fable 5.2 制作的网页游戏。把罗伯特·帕丁森演过的角色串成一个街机清版游戏：邦德、蝙蝠侠、霍格沃茨、暮光之城、沙丘；GPT-6.2 Astra 和 Fable 5.2 一起做的",
+        "descriptionEn": "Pattinson-Verse is a browser game created by @noclipepe with Claude Fable 5.2. An arcade brawler that puts Robert Pattinson's roles in one game: James Bond, Batman, Hogwarts, Twilight and Dune. Built with GPT-6.2 Astra and Fable 5.2.",
+        "features": [
+            "由 @noclipepe 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "把罗伯特·帕丁森演过的角色串成一个街机清版游戏：邦德、蝙蝠侠、霍格沃茨、暮光之城、沙丘；GPT-6.2 Astra 和 Fable 5.2 一起做的",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @noclipepe with Claude Fable 5.2",
+            "An arcade brawler that puts Robert Pattinson's roles in one game: James Bond, Batman, Hogwarts, Twilight and Dune. Built with GPT-6.2 Astra and Fable 5.2.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "poke-dodge",
+        "slug": "poke-dodge",
+        "title": "Poke Dodge 宝可梦躲避球",
+        "titleEn": "Poke Dodge",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "Three.js",
+            "crtvTeknologist"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Three.js",
+            "crtvTeknologist"
+        ],
+        "rating": 4.6,
+        "ratingCount": 501,
+        "plays": "12.4K",
+        "playsNum": 12448,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-14",
+        "developer": "@crtvTeknologist (Claude Fable 5.2)",
+        "developerEn": "@crtvTeknologist (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://poke-jam.vercel.app",
+        "originalUrl": "https://x.com/crtvTeknologist/status/2121319366830809285",
+        "githubUrl": "https://x.com/crtvTeknologist",
+        "cover": "assets/covers/poke-dodge.webp",
+        "gif": "assets/gifs/poke-dodge.gif",
+        "summary": "2v2 宝可梦 × 躲避球，带 NBA Jam 味道；有道馆天梯、属性克制和携带道具",
+        "summaryEn": "A 2v2 Pokemon x dodgeball mashup with NBA Jam flavor: gym ladder, type matchups and held items, on a Three.js stage.",
+        "description": "《Poke Dodge 宝可梦躲避球》是由 @crtvTeknologist 使用 Claude Fable 5.2 制作的网页游戏。2v2 宝可梦 × 躲避球，带 NBA Jam 味道；有道馆天梯、属性克制和携带道具",
+        "descriptionEn": "Poke Dodge is a browser game created by @crtvTeknologist with Claude Fable 5.2. A 2v2 Pokemon x dodgeball mashup with NBA Jam flavor: gym ladder, type matchups and held items, on a Three.js stage.",
+        "features": [
+            "由 @crtvTeknologist 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "2v2 宝可梦 × 躲避球，带 NBA Jam 味道；有道馆天梯、属性克制和携带道具",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @crtvTeknologist with Claude Fable 5.2",
+            "A 2v2 Pokemon x dodgeball mashup with NBA Jam flavor: gym ladder, type matchups and held items, on a Three.js stage.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "paperwing-a-paper-airplane",
+        "slug": "paperwing-a-paper-airplane-arcade-game",
+        "title": "Paperwing 纸飞机飞行游戏",
+        "titleEn": "Paperwing — a paper airplane arcade game",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "Three.js",
+            "trevin"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Three.js",
+            "trevin"
+        ],
+        "rating": 4.6,
+        "ratingCount": 498,
+        "plays": "12.4K",
+        "playsNum": 12420,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-30",
+        "developer": "@trevin (Claude Fable 5.2)",
+        "developerEn": "@trevin (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://demos.trev.in/games/paperwing",
+        "originalUrl": "https://x.com/trevin/status/2126817332450427105",
+        "githubUrl": "https://x.com/trevin",
+        "cover": "assets/covers/paperwing-a-paper-airplane.webp",
+        "gif": "assets/gifs/paperwing-a-paper-airplane.gif",
+        "summary": "纸艺风格的纸飞机飞行街机游戏，three.js 加 Papercraft Skill，用 Neon 和 Fable 5.2 一步步迭代；可以添加到主屏幕离线玩",
+        "summaryEn": "A papercraft-style paper airplane flying game built with three.js and the Papercraft skill, iterated with Neon and Fable 5.2. It installs as a PWA and works offline.",
+        "description": "《Paperwing 纸飞机飞行游戏》是由 @trevin 使用 Claude Fable 5.2 制作的网页游戏。纸艺风格的纸飞机飞行街机游戏，three.js 加 Papercraft Skill，用 Neon 和 Fable 5.2 一步步迭代；可以添加到主屏幕离线玩",
+        "descriptionEn": "Paperwing — a paper airplane arcade game is a browser game created by @trevin with Claude Fable 5.2. A papercraft-style paper airplane flying game built with three.js and the Papercraft skill, iterated with Neon and Fable 5.2. It installs as a PWA and works offline.",
+        "features": [
+            "由 @trevin 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "纸艺风格的纸飞机飞行街机游戏，three.js 加 Papercraft Skill，用 Neon 和 Fable 5.2 一步步迭代；可以添加到主屏幕离线玩",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @trevin with Claude Fable 5.2",
+            "A papercraft-style paper airplane flying game built with three.js and the Papercraft skill, iterated with Neon and Fable 5.2. It installs as a PWA and works offline.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "dead-summer-an-open",
+        "slug": "dead-summer-an-open-world-zombie-game",
+        "title": "DEAD SUMMER 开放世界丧尸游戏",
+        "titleEn": "DEAD SUMMER — an open-world zombie game",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "开放世界",
+            "丧尸",
+            "Tetriss112"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Open World",
+            "Zombie",
+            "Tetriss112"
+        ],
+        "rating": 4.6,
+        "ratingCount": 498,
+        "plays": "12.4K",
+        "playsNum": 12420,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-30",
+        "developer": "@Tetriss112 (Claude Fable 5.2)",
+        "developerEn": "@Tetriss112 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://tetriss22.github.io/dead-summer/",
+        "originalUrl": "https://x.com/Tetriss112/status/2127141789907943831",
+        "githubUrl": "https://github.com/Tetriss22/dead-summer",
+        "cover": "assets/covers/dead-summer-an-open.webp",
+        "gif": "assets/gifs/dead-summer-an-open.gif",
+        "summary": "3 小时做出的浏览器丧尸游戏：加油站、商店、药店、地铁和麦田组成的开放世界，进屋屋顶会掀开，有昼夜和下雨，头灯耗电池，还能开皮卡撞丧尸；早期测试版",
+        "summaryEn": "A browser zombie game made in 3 hours: an open world with a gas station, store, pharmacy, subway and wheat fields, roofs that lift off when you enter, a day/night cycle, a battery-hungry headlamp and a drivable pickup. Early test build.",
+        "description": "《DEAD SUMMER 开放世界丧尸游戏》是由 @Tetriss112 使用 Claude Fable 5.2 制作的网页游戏。3 小时做出的浏览器丧尸游戏：加油站、商店、药店、地铁和麦田组成的开放世界，进屋屋顶会掀开，有昼夜和下雨，头灯耗电池，还能开皮卡撞丧尸；早期测试版",
+        "descriptionEn": "DEAD SUMMER — an open-world zombie game is a browser game created by @Tetriss112 with Claude Fable 5.2. A browser zombie game made in 3 hours: an open world with a gas station, store, pharmacy, subway and wheat fields, roofs that lift off when you enter, a day/night cycle, a battery-hungry headlamp and a drivable pickup. Early test build.",
+        "features": [
+            "由 @Tetriss112 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "3 小时做出的浏览器丧尸游戏：加油站、商店、药店、地铁和麦田组成的开放世界，进屋屋顶会掀开，有昼夜和下雨，头灯耗电池，还能开皮卡撞丧尸；早期测试版",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Tetriss112 with Claude Fable 5.2",
+            "A browser zombie game made in 3 hours: an open world with a gas station, store, pharmacy, subway and wheat fields, roofs that lift off when you enter, a day/night cycle, a battery-hungry headlamp and a drivable pickup. Early test build.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "summer-rewritten-a-pixel",
+        "slug": "summer-rewritten-a-pixel-art-anime-visual-novel",
+        "title": "SUMMER, REWRITTEN 像素风动漫视觉小说",
+        "titleEn": "SUMMER, REWRITTEN — a pixel-art anime visual novel",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "像素风",
+            "cryptowluha"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "Pixel Art",
+            "cryptowluha"
+        ],
+        "rating": 4.6,
+        "ratingCount": 498,
+        "plays": "12.4K",
+        "playsNum": 12420,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-04",
+        "developer": "@cryptowluha (Claude Fable 5.2)",
+        "developerEn": "@cryptowluha (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://cryptowluha.github.io/summer-rewritten/",
+        "originalUrl": "https://x.com/cryptowluha/status/2128612954425942030",
+        "githubUrl": "https://github.com/cryptowluha/summer-rewritten",
+        "cover": "assets/covers/summer-rewritten-a-pixel.webp",
+        "gif": "assets/gifs/summer-rewritten-a-pixel.gif",
+        "summary": "一部小小的像素风动漫视觉小说，照着 Pinterest 找的参考图，15 分钟用 Fable 5.2 从零写代码做出来，浏览器里能玩",
+        "summaryEn": "A tiny pixel-art anime visual novel built from scratch in code in about 15 minutes with Fable 5.2, using Pinterest references. Playable in the browser.",
+        "description": "《SUMMER, REWRITTEN 像素风动漫视觉小说》是由 @cryptowluha 使用 Claude Fable 5.2 制作的网页游戏。一部小小的像素风动漫视觉小说，照着 Pinterest 找的参考图，15 分钟用 Fable 5.2 从零写代码做出来，浏览器里能玩",
+        "descriptionEn": "SUMMER, REWRITTEN — a pixel-art anime visual novel is a browser game created by @cryptowluha with Claude Fable 5.2. A tiny pixel-art anime visual novel built from scratch in code in about 15 minutes with Fable 5.2, using Pinterest references. Playable in the browser.",
+        "features": [
+            "由 @cryptowluha 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一部小小的像素风动漫视觉小说，照着 Pinterest 找的参考图，15 分钟用 Fable 5.2 从零写代码做出来，浏览器里能玩",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @cryptowluha with Claude Fable 5.2",
+            "A tiny pixel-art anime visual novel built from scratch in code in about 15 minutes with Fable 5.2, using Pinterest references. Playable in the browser.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "maple-run",
+        "slug": "maple-run",
+        "title": "Maple Run 枫叶跑酷",
+        "titleEn": "Maple Run",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "开源",
+            "nan_in_space"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Open Source",
+            "nan_in_space"
+        ],
+        "rating": 4.6,
+        "ratingCount": 494,
+        "plays": "12.4K",
+        "playsNum": 12392,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-24",
+        "developer": "@nan_in_space (Claude Fable 5.2)",
+        "developerEn": "@nan_in_space (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://maple-run-fable.vercel.app",
+        "originalUrl": "https://x.com/nan_in_space/status/2125041219244015900",
+        "githubUrl": "https://github.com/nanha0130/maple-run-fable",
+        "cover": "assets/covers/maple-run.webp",
+        "gif": "assets/gifs/maple-run.gif",
+        "summary": "地铁跑酷式的跑酷游戏，用 Fable 5.2 重做并开源；上传任意角色图片就能用它来跑，角色是 Viggle PINOC 从单张图生成的带骨骼高斯泼溅",
+        "summaryEn": "A Subway Surfers-style runner rebuilt with Fable 5.2 and open sourced. Upload any character image and play as that character; characters are rigged Gaussian splats made from one image with Viggle PINOC.",
+        "description": "《Maple Run 枫叶跑酷》是由 @nan_in_space 使用 Claude Fable 5.2 制作的网页游戏。地铁跑酷式的跑酷游戏，用 Fable 5.2 重做并开源；上传任意角色图片就能用它来跑，角色是 Viggle PINOC 从单张图生成的带骨骼高斯泼溅",
+        "descriptionEn": "Maple Run is a browser game created by @nan_in_space with Claude Fable 5.2. A Subway Surfers-style runner rebuilt with Fable 5.2 and open sourced. Upload any character image and play as that character; characters are rigged Gaussian splats made from one image with Viggle PINOC.",
+        "features": [
+            "由 @nan_in_space 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "地铁跑酷式的跑酷游戏，用 Fable 5.2 重做并开源；上传任意角色图片就能用它来跑，角色是 Viggle PINOC 从单张图生成的带骨骼高斯泼溅",
+            "浏览器即开即玩，无需安装插件或客户端",
+            "提供完整开源代码仓库，可学习与二次创作"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @nan_in_space with Claude Fable 5.2",
+            "A Subway Surfers-style runner rebuilt with Fable 5.2 and open sourced. Upload any character image and play as that character; characters are rigged Gaussian splats made from one image with Viggle PINOC.",
+            "Instant play directly in the browser with zero downloads",
+            "Open-source repository available for inspection and remixing"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "ignition-fighting-game",
+        "slug": "ignition-fighting-game",
+        "title": "IGNITION 零界 格斗游戏",
+        "titleEn": "IGNITION fighting game",
+        "category": "动作射击",
+        "categoryEn": "Action & Shooting",
+        "categoryId": "action",
+        "tags": [
+            "Claude Fable 5.2",
+            "动作射击",
+            "s_shigel"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Action & Shooting",
+            "s_shigel"
+        ],
+        "rating": 4.6,
+        "ratingCount": 491,
+        "plays": "12.4K",
+        "playsNum": 12364,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@s_shigel (Claude Fable 5.2)",
+        "developerEn": "@s_shigel (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://fighting-game-ignition.saito-931.workers.dev",
+        "originalUrl": "https://x.com/s_shigel/status/2120895161890914336",
+        "githubUrl": "https://x.com/s_shigel",
+        "cover": "assets/covers/ignition-fighting-game.webp",
+        "gif": "assets/gifs/ignition-fighting-game.gif",
+        "summary": "2D 格斗游戏，带生成的语音和音效，能存对战记录和回放",
+        "summaryEn": "A 2D fighting game with generated voices and sound, play logs and replays.",
+        "description": "《IGNITION 零界 格斗游戏》是由 @s_shigel 使用 Claude Fable 5.2 制作的网页游戏。2D 格斗游戏，带生成的语音和音效，能存对战记录和回放",
+        "descriptionEn": "IGNITION fighting game is a browser game created by @s_shigel with Claude Fable 5.2. A 2D fighting game with generated voices and sound, play logs and replays.",
+        "features": [
+            "由 @s_shigel 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "2D 格斗游戏，带生成的语音和音效，能存对战记录和回放",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @s_shigel with Claude Fable 5.2",
+            "A 2D fighting game with generated voices and sound, play logs and replays.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "角色移动",
+                "actionEn": "Move"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "瞄准与攻击射击",
+                "actionEn": "Aim & Fire"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 闪避",
+                "actionEn": "Jump / Dodge"
+            }
+        ]
+    },
+    {
+        "id": "last-light-a-godot",
+        "slug": "last-light-a-godot-game-in-a-single",
+        "title": "Last Light 单个 HTML 文件里的 Godot 灯塔游戏",
+        "titleEn": "Last Light — a Godot game in a single HTML file",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "WebGL",
+            "单文件HTML",
+            "davidpwalter"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "WebGL",
+            "Single HTML",
+            "davidpwalter"
+        ],
+        "rating": 4.6,
+        "ratingCount": 491,
+        "plays": "12.4K",
+        "playsNum": 12364,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-03",
+        "developer": "@davidpwalter (Claude Fable 5.2)",
+        "developerEn": "@davidpwalter (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://shinygen.ai/godot_html/lighthouse_storm.html",
+        "originalUrl": "https://x.com/davidpwalter/status/2127466185021411421",
+        "githubUrl": "https://x.com/davidpwalter",
+        "cover": "assets/covers/last-light-a-godot.webp",
+        "gif": "assets/gifs/last-light-a-godot.gif",
+        "summary": "Godot 游戏塞进一个 HTML 文件：WebGPU 渲染、WebGL 兜底，约 10MB 下载，gdscript 直接写在页面里；约 1300 行的 HTML 由 Fable 5.2 写成",
+        "summaryEn": "A Godot game packed into one HTML file: WebGPU rendering with a WebGL fallback, about a 10MB download, with the gdscript written right in the page. Fable 5.2 wrote the roughly 1,300-line file.",
+        "description": "《Last Light 单个 HTML 文件里的 Godot 灯塔游戏》是由 @davidpwalter 使用 Claude Fable 5.2 制作的网页游戏。Godot 游戏塞进一个 HTML 文件：WebGPU 渲染、WebGL 兜底，约 10MB 下载，gdscript 直接写在页面里；约 1300 行的 HTML 由 Fable 5.2 写成",
+        "descriptionEn": "Last Light — a Godot game in a single HTML file is a browser game created by @davidpwalter with Claude Fable 5.2. A Godot game packed into one HTML file: WebGPU rendering with a WebGL fallback, about a 10MB download, with the gdscript written right in the page. Fable 5.2 wrote the roughly 1,300-line file.",
+        "features": [
+            "由 @davidpwalter 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "Godot 游戏塞进一个 HTML 文件：WebGPU 渲染、WebGL 兜底，约 10MB 下载，gdscript 直接写在页面里；约 1300 行的 HTML 由 Fable 5.2 写成",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @davidpwalter with Claude Fable 5.2",
+            "A Godot game packed into one HTML file: WebGPU rendering with a WebGL fallback, about a 10MB download, with the gdscript written right in the page. Fable 5.2 wrote the roughly 1,300-line file.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "reef-dive",
+        "slug": "reef-dive",
+        "title": "Reef Dive 珊瑚潜水",
+        "titleEn": "Reef Dive",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "Three.js",
+            "boona11"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "Three.js",
+            "boona11"
+        ],
+        "rating": 4.6,
+        "ratingCount": 485,
+        "plays": "12.3K",
+        "playsNum": 12308,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@boona11 (Claude Fable 5.2)",
+        "developerEn": "@boona11 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://wavedash.com/games/reef-dive",
+        "originalUrl": "https://x.com/boona11/status/2120886837422195123",
+        "githubUrl": "https://x.com/boona11",
+        "cover": "assets/covers/reef-dive.webp",
+        "gif": "assets/gifs/reef-dive.gif",
+        "summary": "作者把十月做的 three.js 潜水游戏交给 Fable 5.2 改了一天，画面大升级",
+        "summaryEn": "A three.js diving game the author handed to Fable 5.2 for one day to make it feel like a much bigger game.",
+        "description": "《Reef Dive 珊瑚潜水》是由 @boona11 使用 Claude Fable 5.2 制作的网页游戏。作者把十月做的 three.js 潜水游戏交给 Fable 5.2 改了一天，画面大升级",
+        "descriptionEn": "Reef Dive is a browser game created by @boona11 with Claude Fable 5.2. A three.js diving game the author handed to Fable 5.2 for one day to make it feel like a much bigger game.",
+        "features": [
+            "由 @boona11 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "作者把十月做的 three.js 潜水游戏交给 Fable 5.2 改了一天，画面大升级",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @boona11 with Claude Fable 5.2",
+            "A three.js diving game the author handed to Fable 5.2 for one day to make it feel like a much bigger game.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "snow-realm-a-3d",
+        "slug": "snow-realm-a-3d-christmas-town",
+        "title": "雪境 Snow Realm 3D 圣诞小镇",
+        "titleEn": "Snow Realm — a 3D Christmas town",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "3D",
+            "yanchuanlab"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "3D",
+            "yanchuanlab"
+        ],
+        "rating": 4.6,
+        "ratingCount": 485,
+        "plays": "12.3K",
+        "playsNum": 12308,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-08",
+        "developer": "@yanchuanlab (Claude Fable 5.2)",
+        "developerEn": "@yanchuanlab (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://snowrealm.yivano.com",
+        "originalUrl": "https://x.com/yanchuanlab/status/2129932310640574687",
+        "githubUrl": "https://x.com/yanchuanlab",
+        "cover": "assets/covers/snow-realm-a-3d.webp",
+        "gif": "assets/gifs/snow-realm-a-3d.gif",
+        "summary": "坐麋鹿雪橇飞过极光下的雪谷和冰灯园，看烟花秀，再写一句话放成烟花发给朋友；用 Fable 5.2 和 Gemini Neon 做了 12 天",
+        "summaryEn": "Fly a reindeer sleigh through a snowy valley under the aurora, watch a fireworks show, and send a wish as fireworks to a friend. Built in 12 days with Fable 5.2 and Gemini Neon.",
+        "description": "《雪境 Snow Realm 3D 圣诞小镇》是由 @yanchuanlab 使用 Claude Fable 5.2 制作的网页游戏。坐麋鹿雪橇飞过极光下的雪谷和冰灯园，看烟花秀，再写一句话放成烟花发给朋友；用 Fable 5.2 和 Gemini Neon 做了 12 天",
+        "descriptionEn": "Snow Realm — a 3D Christmas town is a browser game created by @yanchuanlab with Claude Fable 5.2. Fly a reindeer sleigh through a snowy valley under the aurora, watch a fireworks show, and send a wish as fireworks to a friend. Built in 12 days with Fable 5.2 and Gemini Neon.",
+        "features": [
+            "由 @yanchuanlab 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "坐麋鹿雪橇飞过极光下的雪谷和冰灯园，看烟花秀，再写一句话放成烟花发给朋友；用 Fable 5.2 和 Gemini Neon 做了 12 天",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @yanchuanlab with Claude Fable 5.2",
+            "Fly a reindeer sleigh through a snowy valley under the aurora, watch a fireworks show, and send a wish as fireworks to a friend. Built in 12 days with Fable 5.2 and Gemini Neon.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "handful-island-god",
+        "slug": "handful-island-god",
+        "title": "Handful 岛屿之神",
+        "titleEn": "Handful: Island God",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "_nilni"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "_nilni"
+        ],
+        "rating": 4.6,
+        "ratingCount": 485,
+        "plays": "12.3K",
+        "playsNum": 12308,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@_nilni (Claude Fable 5.2)",
+        "developerEn": "@_nilni (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen",
+        "originalUrl": "https://x.com/_nilni/status/2120639452146250153",
+        "githubUrl": "https://x.com/_nilni",
+        "cover": "assets/covers/handful-island-god.webp",
+        "gif": "assets/gifs/handful-island-god.gif",
+        "summary": "你当神，帮小点们找到光",
+        "summaryEn": "Play a god and guide the little dots to the light.",
+        "description": "《Handful 岛屿之神》是由 @_nilni 使用 Claude Fable 5.2 制作的网页游戏。你当神，帮小点们找到光",
+        "descriptionEn": "Handful: Island God is a browser game created by @_nilni with Claude Fable 5.2. Play a god and guide the little dots to the light.",
+        "features": [
+            "由 @_nilni 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "你当神，帮小点们找到光",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @_nilni with Claude Fable 5.2",
+            "Play a god and guide the little dots to the light.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "paletterider-cycle-through",
+        "slug": "paletterider-cycle-through-famous-paintings",
+        "title": "PaletteRider 骑车进名画",
+        "titleEn": "PaletteRider — cycle through famous paintings",
+        "category": "竞速漂移",
+        "categoryEn": "Racing & Speed",
+        "categoryId": "racing",
+        "tags": [
+            "Claude Fable 5.2",
+            "竞速漂移",
+            "Aashish_Tiwari_"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Racing & Speed",
+            "Aashish_Tiwari_"
+        ],
+        "rating": 4.6,
+        "ratingCount": 482,
+        "plays": "12.3K",
+        "playsNum": 12280,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-14",
+        "developer": "@Aashish_Tiwari_ (Claude Fable 5.2)",
+        "developerEn": "@Aashish_Tiwari_ (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://aashishgtbit.github.io/PaletteRider/",
+        "originalUrl": "https://x.com/Aashish_Tiwari_/status/2120963463610880150",
+        "githubUrl": "https://x.com/Aashish_Tiwari_",
+        "cover": "assets/covers/paletterider-cycle-through.webp",
+        "gif": "assets/gifs/paletterider-cycle-through.gif",
+        "summary": "骑自行车穿过名画里的城市：克利《城堡与太阳》、梵高《夜晚露天咖啡座》，音乐也是它做的",
+        "summaryEn": "Ride a bicycle through cities from Klee's Castle and Sun and Van Gogh's Café Terrace at Night; the music was made by Fable 5.2 too.",
+        "description": "《PaletteRider 骑车进名画》是由 @Aashish_Tiwari_ 使用 Claude Fable 5.2 制作的网页游戏。骑自行车穿过名画里的城市：克利《城堡与太阳》、梵高《夜晚露天咖啡座》，音乐也是它做的",
+        "descriptionEn": "PaletteRider — cycle through famous paintings is a browser game created by @Aashish_Tiwari_ with Claude Fable 5.2. Ride a bicycle through cities from Klee's Castle and Sun and Van Gogh's Café Terrace at Night; the music was made by Fable 5.2 too.",
+        "features": [
+            "由 @Aashish_Tiwari_ 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "骑自行车穿过名画里的城市：克利《城堡与太阳》、梵高《夜晚露天咖啡座》，音乐也是它做的",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Aashish_Tiwari_ with Claude Fable 5.2",
+            "Ride a bicycle through cities from Klee's Castle and Sun and Van Gogh's Café Terrace at Night; the music was made by Fable 5.2 too.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "加速、刹车与转向",
+                "actionEn": "Drive & Steer"
+            },
+            {
+                "key": "空格 Space / Shift",
+                "action": "漂移 / 加速",
+                "actionEn": "Drift / Boost"
+            },
+            {
+                "key": "R 键",
+                "action": "重置车辆位置",
+                "actionEn": "Reset Vehicle"
+            }
+        ]
+    },
+    {
+        "id": "room-13",
+        "slug": "room-13",
+        "title": "13 号教室 Room 13 读悬疑故事学英语",
+        "titleEn": "Room 13",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "MartinaBuilds"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "MartinaBuilds"
+        ],
+        "rating": 4.6,
+        "ratingCount": 478,
+        "plays": "12.3K",
+        "playsNum": 12252,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-20",
+        "developer": "@MartinaBuilds (Claude Fable 5.2)",
+        "developerEn": "@MartinaBuilds (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://room13.srv1903550.hstgr.cloud",
+        "originalUrl": "https://x.com/MartinaBuilds/status/2123424275462053893",
+        "githubUrl": "https://x.com/MartinaBuilds",
+        "cover": "assets/covers/room-13.webp",
+        "gif": "assets/gifs/room-13.gif",
+        "summary": "用悬疑对话小说学英语的互动游戏：不认识的词双击就查，句子能翻译，读完做阅读理解闯关",
+        "summaryEn": "An interactive game for learning English through mystery stories: double-click any word to look it up, translate sentences, then clear reading quizzes.",
+        "description": "《13 号教室 Room 13 读悬疑故事学英语》是由 @MartinaBuilds 使用 Claude Fable 5.2 制作的网页游戏。用悬疑对话小说学英语的互动游戏：不认识的词双击就查，句子能翻译，读完做阅读理解闯关",
+        "descriptionEn": "Room 13 is a browser game created by @MartinaBuilds with Claude Fable 5.2. An interactive game for learning English through mystery stories: double-click any word to look it up, translate sentences, then clear reading quizzes.",
+        "features": [
+            "由 @MartinaBuilds 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "用悬疑对话小说学英语的互动游戏：不认识的词双击就查，句子能翻译，读完做阅读理解闯关",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @MartinaBuilds with Claude Fable 5.2",
+            "An interactive game for learning English through mystery stories: double-click any word to look it up, translate sentences, then clear reading quizzes.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "geopin-a-daily-geography",
+        "slug": "geopin-a-daily-geography-game",
+        "title": "GeoPin 每日地理钉图小游戏",
+        "titleEn": "GeoPin — a daily geography game",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "devteamdrew"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "devteamdrew"
+        ],
+        "rating": 4.6,
+        "ratingCount": 478,
+        "plays": "12.3K",
+        "playsNum": 12252,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-12-07",
+        "developer": "@devteamdrew (Claude Fable 5.2)",
+        "developerEn": "@devteamdrew (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://playgeopin.netlify.app/",
+        "originalUrl": "https://x.com/devteamdrew/status/2128545012103418067",
+        "githubUrl": "https://x.com/devteamdrew",
+        "cover": "assets/covers/geopin-a-daily-geography.webp",
+        "gif": "assets/gifs/geopin-a-daily-geography.gif",
+        "summary": "每天 10 个城市和国家，在地图上钉出位置，满分 1 万；用 Fable 5.2 做、部署在 Netlify",
+        "summaryEn": "Pin 10 cities and countries on the map every day, for up to 10,000 points. Built with Fable 5.2 and hosted on Netlify.",
+        "description": "《GeoPin 每日地理钉图小游戏》是由 @devteamdrew 使用 Claude Fable 5.2 制作的网页游戏。每天 10 个城市和国家，在地图上钉出位置，满分 1 万；用 Fable 5.2 做、部署在 Netlify",
+        "descriptionEn": "GeoPin — a daily geography game is a browser game created by @devteamdrew with Claude Fable 5.2. Pin 10 cities and countries on the map every day, for up to 10,000 points. Built with Fable 5.2 and hosted on Netlify.",
+        "features": [
+            "由 @devteamdrew 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "每天 10 个城市和国家，在地图上钉出位置，满分 1 万；用 Fable 5.2 做、部署在 Netlify",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @devteamdrew with Claude Fable 5.2",
+            "Pin 10 cities and countries on the map every day, for up to 10,000 points. Built with Fable 5.2 and hosted on Netlify.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "napoleon-x-locke",
+        "slug": "napoleon-x-locke",
+        "title": "Napoleon x Locke 骑飞马走完拿破仑的一生",
+        "titleEn": "Napoleon x Locke",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "lockeorca"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "lockeorca"
+        ],
+        "rating": 4.6,
+        "ratingCount": 478,
+        "plays": "12.3K",
+        "playsNum": 12252,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-19",
+        "developer": "@lockeorca (Claude Fable 5.2)",
+        "developerEn": "@lockeorca (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://napolehim.com",
+        "originalUrl": "https://x.com/lockeorca/status/2123044026152890803",
+        "githubUrl": "https://x.com/lockeorca",
+        "cover": "assets/covers/napoleon-x-locke.webp",
+        "gif": "assets/gifs/napoleon-x-locke.gif",
+        "summary": "骑着拿破仑的飞马穿过埃及、意大利、巴黎和圣赫勒拿岛，抢皇冠、戳气球",
+        "summaryEn": "Ride Napoleon's winged horse through Egypt, Italy, Paris and Saint Helena. Claim the crown, fly the roadster, pop the balloons.",
+        "description": "《Napoleon x Locke 骑飞马走完拿破仑的一生》是由 @lockeorca 使用 Claude Fable 5.2 制作的网页游戏。骑着拿破仑的飞马穿过埃及、意大利、巴黎和圣赫勒拿岛，抢皇冠、戳气球",
+        "descriptionEn": "Napoleon x Locke is a browser game created by @lockeorca with Claude Fable 5.2. Ride Napoleon's winged horse through Egypt, Italy, Paris and Saint Helena. Claim the crown, fly the roadster, pop the balloons.",
+        "features": [
+            "由 @lockeorca 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "骑着拿破仑的飞马穿过埃及、意大利、巴黎和圣赫勒拿岛，抢皇冠、戳气球",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @lockeorca with Claude Fable 5.2",
+            "Ride Napoleon's winged horse through Egypt, Italy, Paris and Saint Helena. Claim the crown, fly the roadster, pop the balloons.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "cratefall-a-brand-new",
+        "slug": "cratefall-a-brand-new-mmo-one-shot-by",
+        "title": "CRATEFALL 一次成型的 MMO",
+        "titleEn": "CRATEFALL — a brand-new MMO one-shot by Fable 5.2",
+        "category": "角色扮演",
+        "categoryEn": "RPG & MOBA",
+        "categoryId": "rpg",
+        "tags": [
+            "Claude Fable 5.2",
+            "角色扮演",
+            "MMO",
+            "一次成型",
+            "Raynos"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "RPG & MOBA",
+            "MMO",
+            "One-Shot",
+            "Raynos"
+        ],
+        "rating": 4.6,
+        "ratingCount": 472,
+        "plays": "12.2K",
+        "playsNum": 12196,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-27",
+        "developer": "@Raynos (Claude Fable 5.2)",
+        "developerEn": "@Raynos (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://raynos.github.io/showcase-zone-clean-room/",
+        "originalUrl": "https://x.com/Raynos/status/2126017168613466409",
+        "githubUrl": "https://x.com/Raynos",
+        "cover": "assets/covers/cratefall-a-brand-new.webp",
+        "gif": "assets/gifs/cratefall-a-brand-new.gif",
+        "summary": "Fable 5.2 一次成型的全新 MMO，约 18 小时、70 个子 Agent、约 60 小时 Fable 加 40 小时 Opus 的 Agent 工时做出来；浏览器里直接玩",
+        "summaryEn": "A brand-new MMO that Fable 5.2 one-shot in about 18 hours, using 70 subagents and roughly 60 Fable plus 40 Opus agent-hours. Plays in the browser.",
+        "description": "《CRATEFALL 一次成型的 MMO》是由 @Raynos 使用 Claude Fable 5.2 制作的网页游戏。Fable 5.2 一次成型的全新 MMO，约 18 小时、70 个子 Agent、约 60 小时 Fable 加 40 小时 Opus 的 Agent 工时做出来；浏览器里直接玩",
+        "descriptionEn": "CRATEFALL — a brand-new MMO one-shot by Fable 5.2 is a browser game created by @Raynos with Claude Fable 5.2. A brand-new MMO that Fable 5.2 one-shot in about 18 hours, using 70 subagents and roughly 60 Fable plus 40 Opus agent-hours. Plays in the browser.",
+        "features": [
+            "由 @Raynos 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "Fable 5.2 一次成型的全新 MMO，约 18 小时、70 个子 Agent、约 60 小时 Fable 加 40 小时 Opus 的 Agent 工时做出来；浏览器里直接玩",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @Raynos with Claude Fable 5.2",
+            "A brand-new MMO that Fable 5.2 one-shot in about 18 hours, using 70 subagents and roughly 60 Fable plus 40 Opus agent-hours. Plays in the browser.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动探索",
+                "actionEn": "Move & Explore"
+            },
+            {
+                "key": "鼠标移动 / 点击",
+                "action": "视角旋转与交互攻击",
+                "actionEn": "Camera & Interact"
+            },
+            {
+                "key": "空格 Space",
+                "action": "跳跃 / 确认",
+                "actionEn": "Jump / Confirm"
+            }
+        ]
+    },
+    {
+        "id": "bistro-school",
+        "slug": "bistro-school",
+        "title": "Bistro School 经营法式小馆",
+        "titleEn": "Bistro School",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "3D",
+            "WilliamZhu3541"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "3D",
+            "WilliamZhu3541"
+        ],
+        "rating": 4.6,
+        "ratingCount": 472,
+        "plays": "12.2K",
+        "playsNum": 12196,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-21",
+        "developer": "@WilliamZhu3541 (Claude Fable 5.2)",
+        "developerEn": "@WilliamZhu3541 (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://bistroschool.app/",
+        "originalUrl": "https://x.com/WilliamZhu3541/status/2123173309286158597",
+        "githubUrl": "https://x.com/WilliamZhu3541",
+        "cover": "assets/covers/bistro-school.webp",
+        "gif": "assets/gifs/bistro-school.gif",
+        "summary": "你有一家米其林一星的法式小馆，周五晚上员工一个接一个带着麻烦来找你，目标是升到三星；3D 餐厅经营游戏",
+        "summaryEn": "You own a one-Michelin-star French bistro. On a Friday night your staff bring you one problem at a time, and the goal is three stars. A 3D restaurant game.",
+        "description": "《Bistro School 经营法式小馆》是由 @WilliamZhu3541 使用 Claude Fable 5.2 制作的网页游戏。你有一家米其林一星的法式小馆，周五晚上员工一个接一个带着麻烦来找你，目标是升到三星；3D 餐厅经营游戏",
+        "descriptionEn": "Bistro School is a browser game created by @WilliamZhu3541 with Claude Fable 5.2. You own a one-Michelin-star French bistro. On a Friday night your staff bring you one problem at a time, and the goal is three stars. A 3D restaurant game.",
+        "features": [
+            "由 @WilliamZhu3541 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "你有一家米其林一星的法式小馆，周五晚上员工一个接一个带着麻烦来找你，目标是升到三星；3D 餐厅经营游戏",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @WilliamZhu3541 with Claude Fable 5.2",
+            "You own a one-Michelin-star French bistro. On a Friday night your staff bring you one problem at a time, and the goal is three stars. A 3D restaurant game.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "great-wave",
+        "slug": "great-wave",
+        "title": "Great Wave 神奈川冲浪",
+        "titleEn": "Great Wave",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "_nilni"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "_nilni"
+        ],
+        "rating": 4.6,
+        "ratingCount": 472,
+        "plays": "12.2K",
+        "playsNum": 12196,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@_nilni (Claude Fable 5.2)",
+        "developerEn": "@_nilni (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen",
+        "originalUrl": "https://x.com/_nilni/status/2120797996610994355",
+        "githubUrl": "https://x.com/_nilni",
+        "cover": "assets/covers/great-wave.webp",
+        "gif": "assets/gifs/great-wave.gif",
+        "summary": "走进北斋《神奈川冲浪里》，划船躲过风神雷神，去富士山",
+        "summaryEn": "Surf into Hokusai's Great Wave, row past the wind and thunder gods toward Mount Fuji.",
+        "description": "《Great Wave 神奈川冲浪》是由 @_nilni 使用 Claude Fable 5.2 制作的网页游戏。走进北斋《神奈川冲浪里》，划船躲过风神雷神，去富士山",
+        "descriptionEn": "Great Wave is a browser game created by @_nilni with Claude Fable 5.2. Surf into Hokusai's Great Wave, row past the wind and thunder gods toward Mount Fuji.",
+        "features": [
+            "由 @_nilni 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "走进北斋《神奈川冲浪里》，划船躲过风神雷神，去富士山",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @_nilni with Claude Fable 5.2",
+            "Surf into Hokusai's Great Wave, row past the wind and thunder gods toward Mount Fuji.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "hello-jello-draggable-jelly",
+        "slug": "hello-jello-draggable-jelly-physics",
+        "title": "Hello Jello 可以拖着玩的果冻",
+        "titleEn": "Hello Jello — draggable jelly physics",
+        "category": "休闲治愈",
+        "categoryEn": "Casual & Relaxing",
+        "categoryId": "casual",
+        "tags": [
+            "Claude Fable 5.2",
+            "休闲治愈",
+            "物理引擎",
+            "photonstorm"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Casual & Relaxing",
+            "Physics",
+            "photonstorm"
+        ],
+        "rating": 4.6,
+        "ratingCount": 469,
+        "plays": "12.2K",
+        "playsNum": 12168,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-18",
+        "developer": "@photonstorm (Claude Fable 5.2)",
+        "developerEn": "@photonstorm (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://jello.sixfingerpunch.com/",
+        "originalUrl": "https://x.com/photonstorm/status/2122879821986627587",
+        "githubUrl": "https://x.com/photonstorm",
+        "cover": "assets/covers/hello-jello-draggable-jelly.webp",
+        "gif": "assets/gifs/hello-jello-draggable-jelly.gif",
+        "summary": "超可爱的果冻物理玩具：点住拖动就能拉扯、甩动一群软乎乎的果冻",
+        "summaryEn": "A cute jelly physics toy: click and drag to stretch and fling a bunch of wobbly jellies.",
+        "description": "《Hello Jello 可以拖着玩的果冻》是由 @photonstorm 使用 Claude Fable 5.2 制作的网页游戏。超可爱的果冻物理玩具：点住拖动就能拉扯、甩动一群软乎乎的果冻",
+        "descriptionEn": "Hello Jello — draggable jelly physics is a browser game created by @photonstorm with Claude Fable 5.2. A cute jelly physics toy: click and drag to stretch and fling a bunch of wobbly jellies.",
+        "features": [
+            "由 @photonstorm 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "超可爱的果冻物理玩具：点住拖动就能拉扯、甩动一群软乎乎的果冻",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @photonstorm with Claude Fable 5.2",
+            "A cute jelly physics toy: click and drag to stretch and fling a bunch of wobbly jellies.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "鼠标点击 / 拖拽",
+                "action": "互动、放置与控制",
+                "actionEn": "Click & Drag"
+            },
+            {
+                "key": "W A S D / 方向键",
+                "action": "移动或调整视角",
+                "actionEn": "Move / Pan"
+            }
+        ]
+    },
+    {
+        "id": "go-for-launch",
+        "slug": "go-for-launch",
+        "title": "Go for Launch 从地球到月球驾驶舱",
+        "titleEn": "Go for Launch",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "clockendbader"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "clockendbader"
+        ],
+        "rating": 4.6,
+        "ratingCount": 466,
+        "plays": "12.1K",
+        "playsNum": 12140,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-13",
+        "developer": "@clockendbader (Claude Fable 5.2)",
+        "developerEn": "@clockendbader (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://clockendbader.github.io/fable-builds/go-for-launch/",
+        "originalUrl": "https://x.com/clockendbader/status/2121251400533631304",
+        "githubUrl": "https://x.com/clockendbader",
+        "cover": "assets/covers/go-for-launch.webp",
+        "gif": "assets/gifs/go-for-launch.gif",
+        "summary": "一条提示词，1 小时 18 分、约 ¥216；三档难度、实时仪表，无线电里有任务控制中心，声音全是代码生成",
+        "summaryEn": "A full cockpit game from Earth to the Moon in one prompt: 1 h 18 min, about $30. Three difficulty levels, live gauges, mission control on the radio; every sound made in code.",
+        "description": "《Go for Launch 从地球到月球驾驶舱》是由 @clockendbader 使用 Claude Fable 5.2 制作的网页游戏。一条提示词，1 小时 18 分、约 ¥216；三档难度、实时仪表，无线电里有任务控制中心，声音全是代码生成",
+        "descriptionEn": "Go for Launch is a browser game created by @clockendbader with Claude Fable 5.2. A full cockpit game from Earth to the Moon in one prompt: 1 h 18 min, about $30. Three difficulty levels, live gauges, mission control on the radio; every sound made in code.",
+        "features": [
+            "由 @clockendbader 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "一条提示词，1 小时 18 分、约 ¥216；三档难度、实时仪表，无线电里有任务控制中心，声音全是代码生成",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @clockendbader with Claude Fable 5.2",
+            "A full cockpit game from Earth to the Moon in one prompt: 1 h 18 min, about $30. Three difficulty levels, live gauges, mission control on the radio; every sound made in code.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
+            }
+        ]
+    },
+    {
+        "id": "infall-you-are-the",
+        "slug": "infall-you-are-the-black-hole",
+        "title": "INFALL 你就是黑洞",
+        "titleEn": "INFALL — you are the black hole",
+        "category": "经典街机",
+        "categoryEn": "Arcade Classics",
+        "categoryId": "arcade",
+        "tags": [
+            "Claude Fable 5.2",
+            "经典街机",
+            "AugustCastilIo"
+        ],
+        "tagsEn": [
+            "Claude Fable 5.2",
+            "Arcade Classics",
+            "AugustCastilIo"
+        ],
+        "rating": 4.6,
+        "ratingCount": 462,
+        "plays": "12.1K",
+        "playsNum": 12112,
+        "featured": false,
+        "hot": false,
+        "isNew": true,
+        "releaseDate": "2026-11-14",
+        "developer": "@AugustCastilIo (Claude Fable 5.2)",
+        "developerEn": "@AugustCastilIo (Claude Fable 5.2)",
+        "aiEngine": "Claude Fable 5.2",
+        "fileUrl": "https://infall-game.vercel.app",
+        "originalUrl": "https://x.com/AugustCastilIo/status/2121350653037756557",
+        "githubUrl": "https://x.com/AugustCastilIo",
+        "cover": "assets/covers/infall-you-are-the.webp",
+        "gif": "assets/gifs/infall-you-are-the.gif",
+        "summary": "只说了「放开做，让我大吃一惊」，从点子到代码一次做出",
+        "summaryEn": "The only instruction was \"go crazy and blow my mind\"; it went from idea to game in one shot.",
+        "description": "《INFALL 你就是黑洞》是由 @AugustCastilIo 使用 Claude Fable 5.2 制作的网页游戏。只说了「放开做，让我大吃一惊」，从点子到代码一次做出",
+        "descriptionEn": "INFALL — you are the black hole is a browser game created by @AugustCastilIo with Claude Fable 5.2. The only instruction was \"go crazy and blow my mind\"; it went from idea to game in one shot.",
+        "features": [
+            "由 @AugustCastilIo 使用 Claude Fable 5.2 打造的原生网页游戏",
+            "只说了「放开做，让我大吃一惊」，从点子到代码一次做出",
+            "浏览器即开即玩，无需安装插件或客户端"
+        ],
+        "featuresEn": [
+            "Browser-native game crafted by @AugustCastilIo with Claude Fable 5.2",
+            "The only instruction was \"go crazy and blow my mind\"; it went from idea to game in one shot.",
+            "Instant play directly in the browser with zero downloads"
+        ],
+        "controls": [
+            {
+                "key": "方向键 / W A S D",
+                "action": "方向控制",
+                "actionEn": "Move / Control"
+            },
+            {
+                "key": "鼠标 / 空格 Space",
+                "action": "开始与核心动作",
+                "actionEn": "Action / Start"
             }
         ]
     }
