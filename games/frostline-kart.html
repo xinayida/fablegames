@@ -63,7 +63,7 @@
   #results { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(4,8,24,.55); }
   #results.show { display: flex; }
   #results .card { background: rgba(8,12,34,.88); border: 3px solid rgba(255,255,255,.25); border-radius: 22px; padding: 28px 36px; min-width: 460px; box-shadow: 0 20px 60px rgba(0,0,0,.5); animation: pop .4s ease-out; }
-  #results h1 { margin: 0 0 6px; font-size: 52px; font-style: italic; letter-spacing: 3px; color: #ffd54a; text-align: center; }
+  #results .finish-title { margin: 0 0 6px; font-size: 52px; font-style: italic; letter-spacing: 3px; color: #ffd54a; text-align: center; }
   #results h2 { margin: 0 0 18px; font-size: 16px; font-weight: 400; color: #cfe3ff; text-align: center; letter-spacing: 3px; }
   #results table { width: 100%; border-collapse: collapse; font-size: 20px; }
   #results td { padding: 6px 10px; border-bottom: 1px solid rgba(255,255,255,.1); }
@@ -87,6 +87,7 @@
 </style>
 </head>
 <body>
+<nav aria-label="站内导航" style="position:fixed;left:10px;bottom:10px;z-index:9999;display:flex;gap:10px;align-items:center;background:rgba(10,10,16,.72);padding:6px 12px;border-radius:999px;font:12px/1.5 system-ui,sans-serif;backdrop-filter:blur(4px)"><a href="/" style="color:#fff;text-decoration:none;font-weight:600">← FableGames 首页</a><a href="gelato-tower.html" style="color:#cfd3ff;text-decoration:none">Torre di Gelato</a><a href="hollowmere.html" style="color:#cfd3ff;text-decoration:none">Hollowmere</a><a href="mario-world.html" style="color:#cfd3ff;text-decoration:none">World 1-1</a></nav>
 <canvas id="c"></canvas>
 
 <div id="item" class="hud panel"><canvas id="itemCanvas" width="168" height="168"></canvas><div id="itemLabel"></div></div>
@@ -100,7 +101,7 @@
 <div id="hint" class="hud">ARROWS / WASD drive · SPACE item · R restart · M sound</div>
 <div id="flash"></div>
 
-<div id="results"><div class="card"><h1>FINISH!</h1><h2 id="resSub">FINAL STANDINGS</h2><table id="resTable"></table><div class="again">PRESS <kbd>R</kbd> TO RACE AGAIN</div></div></div>
+<div id="results"><div class="card"><div class="finish-title">FINISH!</div><h2 id="resSub">FINAL STANDINGS</h2><table id="resTable"></table><div class="again">PRESS <kbd>R</kbd> TO RACE AGAIN</div></div></div>
 
 <div id="intro"><div class="card">
   <h1>FROST<span>LINE</span> KART</h1>
