@@ -65,7 +65,7 @@ function main() {
     if (g.fileUrl && g.fileUrl.startsWith('games/')) {
       xml += `  <url>\n`;
       xml += `    <loc>${SITE_URL}/${escapeXml(g.fileUrl)}</loc>\n`;
-      xml += `    <lastmod>${g.releaseDate || today}</lastmod>\n`;
+      xml += `    <lastmod>${today}</lastmod>\n`; // page edits (canonical/OG/H1) postdate releaseDate; freshness = regen date
       xml += `    <changefreq>weekly</changefreq>\n`;
       xml += `    <priority>0.9</priority>\n`;
       if (g.cover) {
