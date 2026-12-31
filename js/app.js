@@ -97,7 +97,34 @@
       favoritesTitle: '查看我收藏的游戏',
       themeToggleTitle: '切换暗黑/明亮主题',
       langToggleTitle: '切换语言 / Switch Language',
-      fullscreenToggleTitle: '切换浏览器全屏'
+      fullscreenToggleTitle: '切换浏览器全屏',
+      comparisonTitle: '平台特性与玩法对比',
+      comparisonSubtitle: '对比 Awesome Fable 5.2 Games 与传统网页游戏站及客户端游戏的客观差异',
+      comparisonCaption: 'Awesome Fable 5.2 Games 与传统网页游戏站及客户端游戏对比表',
+      cmpColFeature: '对比维度',
+      cmpColFable: 'Awesome Fable 5.2 Games',
+      cmpColWebPortals: '传统网页游戏站（如 CrazyGames / Poki）',
+      cmpColNative: '传统客户端游戏（Steam / 手游 App）',
+      cmpRowPricing: '定价与费用',
+      cmpPricingFable: '100% 免费，无内购、无付费墙',
+      cmpPricingWeb: '免费（通常含前贴片或横幅广告）',
+      cmpPricingNative: '买断制或应用内购买',
+      cmpRowSetup: '启动与安装',
+      cmpSetupFable: '浏览器即点即玩，免下载免注册',
+      cmpSetupWeb: '浏览器即玩（部分游戏需登录存档）',
+      cmpSetupNative: '需下载安装包并占用本地存储',
+      cmpRowSource: '开源与透明度',
+      cmpSourceFable: 'MIT 开源门户，支持查看游戏 GitHub 源码',
+      cmpSourceWeb: '闭源商业平台分发',
+      cmpSourceNative: '绝大多数为闭源二进制程序',
+      cmpRowEngine: '创作引擎与定位',
+      cmpEngineFable: '专注收录 171 款 Claude Fable 5.2 生成原生游戏',
+      cmpEngineWeb: '人工工作室与独立开发者混合作品',
+      cmpEngineNative: '商业引擎团队开发（Unity / Unreal 等）',
+      cmpRowRuntime: '运行架构与隐私',
+      cmpRuntimeFable: '纯客户端 HTML5 / WebGL 沙箱运行，免插件',
+      cmpRuntimeWeb: 'HTML5 / WebGL，通常集成第三方广告网络',
+      cmpRuntimeNative: '本地系统原生运行，通常需账号与系统权限'
     },
     en: {
       siteTitle: 'Awesome Fable 5.2 Games - 100% Claude Fable 5.2 AI-Generated Games | Play 3D Web Games Instantly',
@@ -178,7 +205,34 @@
       favoritesTitle: 'View my favorites',
       themeToggleTitle: 'Toggle Dark / Light Theme',
       langToggleTitle: 'Switch Language / 切换语言',
-      fullscreenToggleTitle: 'Toggle Fullscreen'
+      fullscreenToggleTitle: 'Toggle Fullscreen',
+      comparisonTitle: 'Platform & Gameplay Comparison',
+      comparisonSubtitle: 'Objective comparison between Awesome Fable 5.2 Games, traditional web game portals, and native client games',
+      comparisonCaption: 'Comparison of Awesome Fable 5.2 Games vs. traditional web game portals and native client games',
+      cmpColFeature: 'Feature',
+      cmpColFable: 'Awesome Fable 5.2 Games',
+      cmpColWebPortals: 'Traditional Web Portals (e.g., CrazyGames / Poki)',
+      cmpColNative: 'Native Client Games (Steam / Mobile Apps)',
+      cmpRowPricing: 'Pricing',
+      cmpPricingFable: '100% Free — no paywalls or in-app purchases',
+      cmpPricingWeb: 'Free (typically supported by pre-roll or banner ads)',
+      cmpPricingNative: 'Paid upfront or in-app purchases',
+      cmpRowSetup: 'Setup & Launch',
+      cmpSetupFable: 'Instant browser play — zero downloads or sign-up',
+      cmpSetupWeb: 'Instant browser play (some titles require login for saves)',
+      cmpSetupNative: 'Requires download, install & local storage',
+      cmpRowSource: 'Source Transparency',
+      cmpSourceFable: 'MIT open-source portal with GitHub source links',
+      cmpSourceWeb: 'Closed-source commercial distribution',
+      cmpSourceNative: 'Mostly closed-source binaries',
+      cmpRowEngine: 'Creation Focus',
+      cmpEngineFable: 'Curated 171 native games crafted by Claude Fable 5.2',
+      cmpEngineWeb: 'Mixed human studio & indie submissions',
+      cmpEngineNative: 'Commercial engine studios (Unity / Unreal)',
+      cmpRowRuntime: 'Runtime & Privacy',
+      cmpRuntimeFable: 'Pure client-side HTML5 / WebGL sandbox, no plugins',
+      cmpRuntimeWeb: 'HTML5 / WebGL with third-party ad networks',
+      cmpRuntimeNative: 'Native OS execution, typically requires account & permissions'
     }
   };
 
@@ -520,6 +574,14 @@
         el.textContent = I18N[AppState.lang][key];
       }
     });
+
+    // Keep responsive stacked table column labels synchronized with active language
+    const cmpTable = document.getElementById('platformComparisonTable');
+    if (cmpTable) {
+      cmpTable.style.setProperty('--label-2', JSON.stringify(t('cmpColFable')));
+      cmpTable.style.setProperty('--label-3', JSON.stringify(t('cmpColWebPortals')));
+      cmpTable.style.setProperty('--label-4', JSON.stringify(t('cmpColNative')));
+    }
 
     // Re-render feedback reaction pills with localized tags
     renderFeedbackTags();

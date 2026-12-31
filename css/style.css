@@ -1878,3 +1878,214 @@ h1.logo-text,
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   Platform Comparison Table (Responsive Container-Query Data Table)
+   ========================================================================== */
+.sr-only {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.comparison-section {
+  margin-block-start: 40px;
+}
+
+.comparison-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  margin-block-start: 4px;
+}
+
+.comparison-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(560px, 80vh);
+  container-type: inline-size;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.comparison-table-wrapper:focus-visible {
+  outline: 2px solid var(--neon-cyan);
+  outline-offset: 2px;
+}
+
+.comparison-table {
+  inline-size: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: start;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  --label-2: "Awesome Fable 5.2 Games";
+  --label-3: "传统网页游戏站（如 CrazyGames / Poki）";
+  --label-4: "传统客户端游戏（Steam / 手游 App）";
+}
+
+.comparison-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+
+.comparison-table thead th {
+  background: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-weight: 700;
+  padding-block: 14px;
+  padding-inline: 16px;
+  border-block-end: 1px solid var(--border-medium);
+  white-space: nowrap;
+}
+
+.comparison-table thead th.cmp-col-highlight {
+  color: var(--neon-cyan-light);
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.22) 0%, rgba(6, 182, 212, 0.14) 100%);
+  border-block-end-color: var(--border-cyan);
+}
+
+[data-theme="light"] .comparison-table thead th.cmp-col-highlight {
+  color: var(--neon-purple);
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.12) 0%, rgba(6, 182, 212, 0.08) 100%);
+}
+
+.comparison-table tbody th,
+.comparison-table tbody td {
+  padding-block: 14px;
+  padding-inline: 16px;
+  border-block-end: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+.comparison-table tbody tr:last-child th,
+.comparison-table tbody tr:last-child td {
+  border-block-end: none;
+}
+
+.comparison-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-weight: 600;
+  min-inline-size: 132px;
+  border-inline-end: 1px solid var(--border-subtle);
+}
+
+.comparison-table tbody td {
+  color: var(--text-secondary);
+}
+
+.comparison-table tbody td.cmp-cell-highlight {
+  color: var(--text-primary);
+  font-weight: 600;
+  background: rgba(124, 58, 237, 0.07);
+}
+
+[data-theme="light"] .comparison-table tbody td.cmp-cell-highlight {
+  background: rgba(124, 58, 237, 0.05);
+}
+
+.comparison-table tbody tr:hover td {
+  background: var(--bg-card-hover);
+}
+
+.comparison-table tbody tr:hover th {
+  background: var(--bg-card-hover);
+}
+
+.comparison-table tbody tr:hover td.cmp-cell-highlight {
+  background: rgba(124, 58, 237, 0.14);
+}
+
+@container (width < 640px) {
+  .comparison-table-wrapper {
+    max-block-size: none;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .comparison-table,
+  .comparison-table thead,
+  .comparison-table tbody,
+  .comparison-table tr,
+  .comparison-table th,
+  .comparison-table td {
+    display: block;
+  }
+
+  .comparison-table thead {
+    display: none;
+  }
+
+  .comparison-table tbody tr {
+    margin-block-end: 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .comparison-table tbody tr:last-child {
+    margin-block-end: 0;
+  }
+
+  .comparison-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    inset-inline-start: auto;
+    z-index: 2;
+    background: var(--bg-surface-elevated);
+    border-inline-end: none;
+    border-block-end: 1px solid var(--border-medium);
+    min-inline-size: 0;
+  }
+
+  .comparison-table tbody td {
+    padding-block: 10px;
+    padding-inline: 14px;
+    border-block-end: 1px solid var(--border-subtle);
+  }
+
+  .comparison-table tbody td::before {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-block-end: 4px;
+  }
+
+  .comparison-table tbody td.cmp-cell-highlight::before {
+    color: var(--neon-cyan-light);
+  }
+
+  [data-theme="light"] .comparison-table tbody td.cmp-cell-highlight::before {
+    color: var(--neon-purple);
+  }
+
+  .comparison-table tbody td:nth-child(2)::before {
+    content: var(--label-2) ": ";
+  }
+
+  .comparison-table tbody td:nth-child(3)::before {
+    content: var(--label-3) ": ";
+  }
+
+  .comparison-table tbody td:nth-child(4)::before {
+    content: var(--label-4) ": ";
+  }
+}
